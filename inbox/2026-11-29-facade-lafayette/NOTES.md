@@ -1,7 +1,7 @@
 Titre proposé : Cet immeuble n'a pas d'appartements… il respire 🏢
 Format : Histoire vraie
 Série : France insolite
-Durée : ~58 s, ~165 mots, parce que trois étapes seulement (les fausses portes, le puits derrière, le tunnel du RER qu'il faut aérer) puis un Climax en vue en coupe ; plus court que chladni (~75 s), armée fantôme (~83 s) et aimant (~60 s), rien à rallonger.
+Durée : ~69 s, ~180 mots, parce que trois étapes seulement (les fausses portes, le puits derrière, le tunnel du RER qu'il faut aérer) puis un Climax en vue en coupe ; entre aimant (~60 s) et chladni (~75 s), rien à rallonger.
 Chiffres : le boulet de Foucault (5,85× la médiane, 46 s) gagne avec un objet qui remplit le cadre et bouge dès l'image 0 et une promesse paradoxale en une phrase ; les sujets de perception pure marchent moins. Ici : une façade ensoleillée en travelling continu + paradoxe (des portes, personne n'entre), lieu français reconnaissable. Moins de 6 vidéos par format jugées avec rétention : signal faible, on garde la diversité.
 Public : secrets Analytics absents (pas d'âge, pays ni rétention) ; on reste sur un lieu français simple, sans références locales difficiles (RER B et rue La Fayette expliqués par l'image).
 Diversité : urbanisme / ingénierie souterraine, début des années 1980, français (Paris 10e). Différent des 3 dernières Histoires vraies (chladni = acoustique début XIXe, armée fantôme = guerre 1944, aimant = électromagnétisme 1855) : autre catégorie (ingénierie urbaine), autre époque, autre décor (rue haussmannienne + vue en coupe), ton « insolite » ; série France insolite après La science qu'on peut voir.
