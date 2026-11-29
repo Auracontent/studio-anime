@@ -1,0 +1,320 @@
+{
+ "duration": 60.550583,
+ "frames30": 1817,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.364875
+  ],
+  [
+   4.351167,
+   5.478583
+  ],
+  [
+   6.425583,
+   7.124708
+  ],
+  [
+   7.752458,
+   8.214375
+  ],
+  [
+   8.666417,
+   9.372125
+  ],
+  [
+   10.027208,
+   10.712208
+  ],
+  [
+   11.172958,
+   12.403875
+  ],
+  [
+   13.265417,
+   14.222208
+  ],
+  [
+   14.417625,
+   15.325583
+  ],
+  [
+   15.653333,
+   16.27825
+  ],
+  [
+   17.07625,
+   18.795708
+  ],
+  [
+   19.333875,
+   20.226208
+  ],
+  [
+   21.183,
+   21.851792
+  ],
+  [
+   21.975792,
+   24.145833
+  ],
+  [
+   24.705292,
+   26.269875
+  ],
+  [
+   26.85175,
+   28.070625
+  ],
+  [
+   28.986208,
+   30.496708
+  ],
+  [
+   30.632667,
+   32.667792
+  ],
+  [
+   32.789542,
+   34.1305
+  ],
+  [
+   34.807458,
+   37.50675
+  ],
+  [
+   37.636667,
+   38.400667
+  ],
+  [
+   39.413458,
+   40.058375
+  ],
+  [
+   40.410292,
+   41.071417
+  ],
+  [
+   41.669583,
+   42.583
+  ],
+  [
+   42.712208,
+   43.475083
+  ],
+  [
+   44.495167,
+   45.189292
+  ],
+  [
+   45.519,
+   47.885833
+  ],
+  [
+   48.642833,
+   50.634083
+  ],
+  [
+   50.7945,
+   51.684833
+  ],
+  [
+   52.515125,
+   54.507792
+  ],
+  [
+   54.686333,
+   55.675208
+  ],
+  [
+   56.21225,
+   57.176208
+  ],
+  [
+   57.739083,
+   58.514
+  ],
+  [
+   58.867958,
+   59.895625
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet immeuble parisien a des fen\u00eatres,",
+   "s": 0.0,
+   "e": 2.02
+  },
+  {
+   "text": "des balcons,",
+   "s": 2.16,
+   "e": 2.84
+  },
+  {
+   "text": "des portes\u2026 et personne n'y entre jamais.",
+   "s": 2.84,
+   "e": 5.48
+  },
+  {
+   "text": "Regarde la porte :",
+   "s": 6.3,
+   "e": 7.64
+  },
+  {
+   "text": "pas de poign\u00e9e,",
+   "s": 7.64,
+   "e": 8.2
+  },
+  {
+   "text": "pas de digicode.",
+   "s": 8.66,
+   "e": 9.34
+  },
+  {
+   "text": "Elle est en fer,",
+   "s": 9.96,
+   "e": 11.14
+  },
+  {
+   "text": "peinte pour imiter le bois.",
+   "s": 11.14,
+   "e": 12.4
+  },
+  {
+   "text": "Et derri\u00e8re les fen\u00eatres,",
+   "s": 13.3,
+   "e": 14.06
+  },
+  {
+   "text": "il n'y a ni appartement,",
+   "s": 14.44,
+   "e": 15.28
+  },
+  {
+   "text": "ni escalier.",
+   "s": 15.74,
+   "e": 16.28
+  },
+  {
+   "text": "Il n'y a qu'un \u00e9norme puits,",
+   "s": 17.06,
+   "e": 18.94
+  },
+  {
+   "text": "qui descend sous la rue.",
+   "s": 18.94,
+   "e": 20.24
+  },
+  {
+   "text": "Tout en bas,",
+   "s": 21.12,
+   "e": 21.58
+  },
+  {
+   "text": "les trains du RER B roulent dans un tunnel.",
+   "s": 22.02,
+   "e": 24.04
+  },
+  {
+   "text": "Ils poussent de l'air chaud et poussi\u00e9reux,",
+   "s": 24.62,
+   "e": 26.34
+  },
+  {
+   "text": "qu'il faut bien \u00e9vacuer quelque part.",
+   "s": 26.34,
+   "e": 28.04
+  },
+  {
+   "text": "Sauf qu'au d\u00e9but des ann\u00e9es quatre-vingt,",
+   "s": 28.74,
+   "e": 30.5
+  },
+  {
+   "text": "impossible de planter une chemin\u00e9e nue au milieu d'une belle rue de Paris.",
+   "s": 30.5,
+   "e": 34.06
+  },
+  {
+   "text": "Alors la RATP a gard\u00e9 la fa\u00e7ade de l'ancien immeuble,",
+   "s": 34.78,
+   "e": 37.34
+  },
+  {
+   "text": "pour cacher le puits.",
+   "s": 37.34,
+   "e": 38.4
+  },
+  {
+   "text": "Les pompiers,",
+   "s": 39.36,
+   "e": 39.82
+  },
+  {
+   "text": "eux,",
+   "s": 39.86,
+   "e": 40.04
+  },
+  {
+   "text": "connaissent le secret :",
+   "s": 40.44,
+   "e": 41.64
+  },
+  {
+   "text": "un petit panneau indique \u00ab acc\u00e8s pompiers \u00bb.",
+   "s": 41.64,
+   "e": 44.44
+  },
+  {
+   "text": "Et ce n'est pas la seule :",
+   "s": 44.44,
+   "e": 45.52
+  },
+  {
+   "text": "Paris cache une dizaine de fausses fa\u00e7ades comme celle-ci.",
+   "s": 45.52,
+   "e": 48.54
+  },
+  {
+   "text": "Rue Quincampoix,",
+   "s": 48.54,
+   "e": 49.24
+  },
+  {
+   "text": "c'est m\u00eame un trompe-l'\u0153il peint sur une chemin\u00e9e.",
+   "s": 49.24,
+   "e": 51.7
+  },
+  {
+   "text": "Alors,",
+   "s": 52.42,
+   "e": 52.68
+  },
+  {
+   "text": "la prochaine fois que tu passes rue La Fayette,",
+   "s": 52.68,
+   "e": 54.64
+  },
+  {
+   "text": "regarde bien ces fen\u00eatres.",
+   "s": 54.64,
+   "e": 55.68
+  },
+  {
+   "text": "Elles ne regardent personne\u2026 mais l'immeuble,",
+   "s": 55.68,
+   "e": 58.3
+  },
+  {
+   "text": "lui,",
+   "s": 58.3,
+   "e": 58.46
+  },
+  {
+   "text": "respire toute la journ\u00e9e.",
+   "s": 58.88,
+   "e": 59.82
+  }
+ ]
+}
