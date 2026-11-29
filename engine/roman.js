@@ -243,6 +243,16 @@ const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, st
 const heldProp = (p, kind, hx, hy, side, u, light) => {
   const g = p.g;
   switch (kind) {
+    case "wallet": { // portefeuille brun (Pourkoipa original) : corps cuir, couture, billets verts qui dépassent
+      for (const k of [0, 1, 2]) p.poly(rrect(hx - 22 * u + k * 5 * u, hy - 34 * u - k * 3 * u, hx + 20 * u + k * 5 * u, hy - 8 * u - k * 3 * u, 2 * u), ["#8fbf72", "#b9d9a0", "#8fbf72"][k], 1.8 * u);
+      p.poly(rrect(hx - 26 * u, hy - 24 * u, hx + 26 * u, hy + 14 * u, 5 * u), "#8a4b22", 2.8 * u); p.stroke([[hx - 21 * u, hy - 19 * u], [hx + 21 * u, hy - 19 * u]], 1.4 * u, "#d8a060");
+      p.poly(rrect(hx - 7 * u, hy - 6 * u, hx + 7 * u, hy + 6 * u, 2 * u), "#e8c05a", 1.6 * u); break; }
+    case "photo": { // photo : cadre blanc, petite fille et gâteau d'anniversaire aux bougies
+      p.poly(rrect(hx - 26 * u, hy - 44 * u, hx + 26 * u, hy + 8 * u, 2 * u), "#fffdf2", 2.6 * u); p.poly(rrect(hx - 21 * u, hy - 39 * u, hx + 21 * u, hy + 0 * u, 1 * u), "#9fd4f0", 1.6 * u);
+      p.poly(rrect(hx - 12 * u, hy - 14 * u, hx + 18 * u, hy + 0 * u, 1 * u), "#e8a0b8", 1.6 * u); p.poly(rrect(hx - 8 * u, hy - 22 * u, hx + 14 * u, hy - 14 * u, 1 * u), "#fff4e0", 1.4 * u);
+      for (const k of [-1, 0, 1]) { p.stroke([[hx + 3 * u + k * 6 * u, hy - 22 * u], [hx + 3 * u + k * 6 * u, hy - 28 * u]], 1.6 * u, "#d23a32"); p.dot(hx + 3 * u + k * 6 * u, hy - 30 * u, 1.8 * u, "#ffd23a"); }
+      p.ell(hx - 14 * u, hy - 24 * u, 6 * u, 6.5 * u, "#c58e66", 1.6 * u); p.poly([[hx - 20 * u, hy - 18 * u], [hx - 8 * u, hy - 18 * u], [hx - 6 * u, hy - 1 * u], [hx - 22 * u, hy - 1 * u]], "#ffd23a", 1.4 * u); p.dot(hx - 14 * u, hy - 31 * u, 3 * u, "#2a1a12"); break; }
+    case "phone": { p.poly(rrect(hx - 10 * u, hy - 26 * u, hx + 10 * u, hy + 4 * u, 3 * u), "#271925", 2.4 * u); p.poly(rrect(hx - 7 * u, hy - 22 * u, hx + 7 * u, hy, 1.5 * u), "#9fe0ff", 0); p.stroke([[hx - 4 * u, hy - 16 * u], [hx + 4 * u, hy - 16 * u]], 1.4 * u, "#ffffff"); break; }
     case "bill": { const r = rrect(hx - 22 * u, hy - 14 * u, hx + 22 * u, hy + 10 * u, 3 * u); p.poly(r, "#b9d9a0", 2.2 * u); p.ell(hx, hy - 2 * u, 7 * u, 7 * u, "#8fbf72", 1.6 * u); p.stroke([[hx - 17 * u, hy - 9 * u], [hx - 11 * u, hy - 9 * u]], 1.6 * u); break; }
     case "paper": case "letter": { const r = [[hx - 20 * u, hy - 34 * u], [hx + 18 * u, hy - 36 * u], [hx + 20 * u, hy + 8 * u], [hx - 18 * u, hy + 10 * u]]; p.poly(r, kind === "letter" ? "#f3e6c8" : "#fbfbf6", 2.4 * u);
       for (let i = 0; i < 5; i++) p.stroke([[hx - 12 * u, hy - 24 * u + i * 7 * u], [hx + 12 * u, hy - 25 * u + i * 7 * u]], 1.4 * u, "#9a8f86"); break; }

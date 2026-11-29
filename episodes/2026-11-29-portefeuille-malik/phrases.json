@@ -1,0 +1,295 @@
+{
+ "duration": 53.740583,
+ "frames30": 1612,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.178042
+  ],
+  [
+   2.878333,
+   3.814958
+  ],
+  [
+   4.618417,
+   6.007333
+  ],
+  [
+   6.652042,
+   6.915833
+  ],
+  [
+   7.346667,
+   8.316833
+  ],
+  [
+   9.360417,
+   9.940125
+  ],
+  [
+   10.408583,
+   11.754
+  ],
+  [
+   12.517083,
+   14.023417
+  ],
+  [
+   14.993458,
+   15.8755
+  ],
+  [
+   16.752708,
+   17.130333
+  ],
+  [
+   17.61,
+   17.931583
+  ],
+  [
+   18.730125,
+   19.087042
+  ],
+  [
+   20.036958,
+   21.408958
+  ],
+  [
+   22.408208,
+   23.744583
+  ],
+  [
+   24.245292,
+   24.933167
+  ],
+  [
+   25.16725,
+   26.181625
+  ],
+  [
+   27.119417,
+   29.873625
+  ],
+  [
+   30.189125,
+   30.766792
+  ],
+  [
+   31.715625,
+   34.541083
+  ],
+  [
+   35.573042,
+   37.293167
+  ],
+  [
+   38.086208,
+   39.375667
+  ],
+  [
+   40.397833,
+   40.824875
+  ],
+  [
+   41.245958,
+   42.545375
+  ],
+  [
+   42.988667,
+   43.42875
+  ],
+  [
+   44.133625,
+   45.186042
+  ],
+  [
+   46.137292,
+   47.940375
+  ],
+  [
+   48.870833,
+   49.549083
+  ],
+  [
+   50.569417,
+   52.184417
+  ],
+  [
+   52.878958,
+   53.288875
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce portefeuille plein de billets tombe devant Malik,",
+   "s": 0.0,
+   "e": 2.14
+  },
+  {
+   "text": "et personne ne regarde.",
+   "s": 2.46,
+   "e": 3.6
+  },
+  {
+   "text": "Malik r\u00eave d'un v\u00e9lo depuis un an.",
+   "s": 4.46,
+   "e": 6.02
+  },
+  {
+   "text": "Ici,",
+   "s": 6.62,
+   "e": 6.82
+  },
+  {
+   "text": "il y a de quoi en acheter deux.",
+   "s": 7.28,
+   "e": 8.3
+  },
+  {
+   "text": "Le bus roule.",
+   "s": 9.26,
+   "e": 9.9
+  },
+  {
+   "text": "Il glisse le portefeuille dans son sac.",
+   "s": 10.38,
+   "e": 11.72
+  },
+  {
+   "text": "Son c\u0153ur cogne plus fort que le moteur.",
+   "s": 12.52,
+   "e": 14.0
+  },
+  {
+   "text": "Il descend \u00e0 son arr\u00eat.",
+   "s": 14.84,
+   "e": 15.88
+  },
+  {
+   "text": "Un pas,",
+   "s": 16.8,
+   "e": 17.08
+  },
+  {
+   "text": "deux pas,",
+   "s": 17.56,
+   "e": 17.94
+  },
+  {
+   "text": "trois pas.",
+   "s": 18.72,
+   "e": 19.12
+  },
+  {
+   "text": "Puis il s'arr\u00eate net sur le trottoir.",
+   "s": 19.9,
+   "e": 21.38
+  },
+  {
+   "text": "Dans le portefeuille,",
+   "s": 22.28,
+   "e": 23.06
+  },
+  {
+   "text": "il y a une photo :",
+   "s": 23.18,
+   "e": 24.2
+  },
+  {
+   "text": "une petite fille,",
+   "s": 24.2,
+   "e": 24.78
+  },
+  {
+   "text": "avec un g\u00e2teau d'anniversaire.",
+   "s": 24.78,
+   "e": 27.08
+  },
+  {
+   "text": "Alors Malik se retourne et court derri\u00e8re le bus.",
+   "s": 27.08,
+   "e": 28.72
+  },
+  {
+   "text": "Il tape sur la vitre,",
+   "s": 28.72,
+   "e": 29.88
+  },
+  {
+   "text": "le chauffeur freine.",
+   "s": 30.12,
+   "e": 30.74
+  },
+  {
+   "text": "Il monte,",
+   "s": 31.58,
+   "e": 32.06
+  },
+  {
+   "text": "essouffl\u00e9,",
+   "s": 32.06,
+   "e": 32.11
+  },
+  {
+   "text": "et tend le portefeuille au vieux monsieur qui cherchait partout.",
+   "s": 32.06,
+   "e": 34.52
+  },
+  {
+   "text": "Sauf que le vieux monsieur ne regarde m\u00eame pas les billets.",
+   "s": 35.3,
+   "e": 37.3
+  },
+  {
+   "text": "Il serre la photo contre son c\u0153ur.",
+   "s": 37.92,
+   "e": 39.34
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 40.2,
+   "e": 40.78
+  },
+  {
+   "text": "un v\u00e9lo rouge attend devant chez Malik,",
+   "s": 41.12,
+   "e": 42.52
+  },
+  {
+   "text": "avec un mot :",
+   "s": 42.92,
+   "e": 43.74
+  },
+  {
+   "text": "\u00ab Merci d'\u00eatre redescendu.",
+   "s": 43.74,
+   "e": 45.18
+  },
+  {
+   "text": "\u00bb Le plus lourd \u00e0 porter,",
+   "s": 45.18,
+   "e": 46.92
+  },
+  {
+   "text": "ce n'est pas un portefeuille.",
+   "s": 46.92,
+   "e": 47.96
+  },
+  {
+   "text": "C'est ce qu'on n'a pas rendu.",
+   "s": 47.96,
+   "e": 49.56
+  },
+  {
+   "text": "La prochaine fois que quelque chose tombe devant toi,",
+   "s": 50.42,
+   "e": 52.16
+  },
+  {
+   "text": "ramasse-le.",
+   "s": 52.16,
+   "e": 53.26
+  }
+ ]
+}
