@@ -94,6 +94,36 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   (chute, choc, vague, tonnerre, porte), final à ~−14 LUFS.
 - **Sous-titres** : 1-2 mots, Montserrat gras blanc contour prune, centrés à 70 % de la hauteur, chiffres et mots-clés en jaune (`tools/subs.py`).
 
+## Décors remplis : vrais objets 3D (ce qui rapproche le plus de la référence)
+Comparaison du 30/11/2026 entre nos planches et la référence : la plus grosse différence n'est pas les personnages, ce sont les **décors**.
+Chez la référence, chaque plan est une pièce **pleine d'objets** (comptoir, étagères, cadres, lampes, carrelage, chaises), aux couleurs
+franches ; chez nous, trop de murs plats qui remplissent l'image, d'immeubles en cubes vides, de plans tout verts et de flou au premier plan.
+- **Vrais modèles 3D** (`engine/models.js`, packs KayKit CC0 dans `engine/models/`, licences dans `LICENSES.md`) : ~400 objets
+  (meubles, cuisine et épicerie, taverne, cachot, cave : tonneaux, caisses, bougies, torches, bannières, bouteilles, coffres...).
+  **Avant d'habiller un décor, lis les planches `engine/models/catalogue-*.jpg`** (nom sous chaque objet) et `CATALOGUE.md`.
+  Dans `web/world.js` : `const MK = await loadModels(ctx);` puis `MK.put('donjon/barrel_large', x, 0, z, { yaw, s, tint, paint })`.
+  Ils sont encrés et ombrés comme le reste. Préfère-les aux boîtes faites main dès qu'un objet existe dans le catalogue.
+- **Intérieurs meublés en une ligne** (`engine/library/interieur.js`) : `buildInterieur(ctx, MK, { style, at, murs, sol, dehors })`,
+  styles `salon`, `cuisine`, `taverne`, `cachot`, `boutique`, `bureau`, `chambre`, `reserve`. Chaque pièce a 20 à 40 objets, des murs
+  à deux couleurs, une fenêtre lumineuse, une suspension allumée, et une scène centrale libre pour les personnages (`SPOTS`).
+  Change les couleurs (`murs: { haut, bas, liseré }`, `sol`, `solCol`) pour l'époque et l'ambiance, et ajoute les objets de l'histoire
+  avec `A.put(nom, x, z, opts)`. Démo et planche : `episodes/_demo-decors` (`node tools/render.mjs episodes/_demo-decors /tmp/decors "15,45,75,105"`).
+- **Préférer un intérieur** dès que l'histoire le permet (atelier, boutique, laboratoire, salle, cellule, cuisine, bureau, cave) : la moitié
+  au moins des plans de la référence se passent dans une pièce. Un extérieur est habillé pareil : tonneaux, caisses, étals, bancs, lampadaires,
+  bannières, torches, tables (modèles + `propKit`), **jamais une façade ou un mur nu qui remplit l'image**, jamais une rue d'immeubles-cubes vides.
+- **Densité** : dans chaque plan avec personnages, au moins **8 objets lisibles** dans le champ derrière eux, à des profondeurs différentes,
+  et des objets **sur** les meubles (bocaux sur le comptoir, livres sur l'étagère, bougie sur la table : `K.sur(...)` dans les styles).
+- **Couleurs** : chaque décor a 3 à 4 couleurs franches qui se répondent (mur, lambris, sol, objets) ; une seule couleur ne couvre jamais
+  plus de la moitié de l'image ; **le vert n'est jamais la couleur principale** (sol, collines, murs) : la végétation reste en touches.
+- **Lumières qu'on voit** : une lampe allumée, une fenêtre lumineuse, une torche ou une bougie dans les intérieurs (les styles le font seuls ;
+  `A.state({ lampes: 0..1 }, f)` pour les éteindre), et la lumière change avec l'histoire (moods).
+- **Peu de flou, peu de particules** : le fond reste lisible (`cinf` 3-5 en plan rapproché, 0-2 en plan large) ; l'objet flou au premier plan
+  (`fgCard`) 2 fois par vidéo au plus ; `motes` ≤ 0.3 ; jamais de grosses feuilles ou taches floues devant les personnages.
+- **Un sujet lisible dans chaque plan** : un personnage ou l'objet de l'histoire, assez grand. Jamais un plan sur un tuyau, une texture
+  ou un coin de mur qu'on ne reconnaît pas sans le son.
+- **Contrôle chiffré** : `python3 tools/decor_qa.py /tmp/stills` (étape 7) compare chaque image fixe à la référence (couleur dominante,
+  zones vides ou floues, détails, vert, saturation) et dit quoi corriger ; `tools/qa.py` refait la mesure sur la vidéo finie.
+
 ## Effets, ambiances, caméra et actions (moteur)
 Démo de tout ce qui suit : `episodes/_demo-fx/web/story.js` (tempête au phare, course de nuit suivie par la caméra, forge, chute,
 reliés par des transitions `whip`, `rise`, `push`, avec signes automatiques et bruitages automatiques).
@@ -139,7 +169,8 @@ Démo et planche : `episodes/_demo-style/web/story.js` (avant / après, visages,
 - **Contre-plongée et angle penché** : `frameOn(at, { low: 12-22, dutch: 3-6 })`. `low` pour un personnage fort, sûr de lui, menaçant ou un objet
   imposant (au moins 2 plans par vidéo) ; `dutch` pour la tension ou quand quelque chose cloche. La caméra ne passe jamais sous le sol.
 - **Objet au premier plan, flou** (la profondeur de la référence) : `fgCard(cam, T.fgProp('coin' | 'lantern' | 'letter' | 'leaves' | ...), { side, dist, drop, s })`
-  ajouté dans `actorsAt`, avec `dofAt = { focus: cam.dist, cinf: 6-8, near: 3 }` (`frameOn` renvoie `dist`). 2 à 4 fois par vidéo, sur l'objet de l'histoire.
+  ajouté dans `actorsAt`, avec `dofAt = { focus: cam.dist, cinf: 4-6, near: 3 }` (`frameOn` renvoie `dist`). 2 fois par vidéo au plus, sur l'objet de l'histoire
+  (au-delà, le flou mange le décor : voir « Décors remplis »).
 - **Montrer tout l'espace en un mouvement** : au moins un plan par vidéo où la caméra révèle le lieu en entier et le relie aux personnages.
   - `crane(centre, f, f0, n, { from: { r, h, yaw }, to: { r, h, yaw } })` : survol comme un drone, du très large au plus près (ou l'inverse).
   - **Vue en coupe** (`engine/library/coupe.js`, `buildCoupe(ctx, { at: [5000, 0, 0], layers, rooms, pipes, top })`) : la rue en haut, les couches
@@ -175,10 +206,15 @@ Démo et planche : `episodes/_demo-style/web/story.js` (avant / après, visages,
 ```
 engine/            moteur three.js (main.js piloté par l'épisode, motion.js = caméra + actions, paint.js, roman.js = casting,
                    fx3d.js = effets 3D, moods.js = ambiances, marks.js = signes de dessin animé)
-engine/library/    décors réutilisables : paris.js (rue + faux Paris), rails.js (voie dans les ocres + chantier d'hiver), coupe.js (vue en coupe : surface + couches du sol + salles cachées)
+engine/library/    décors réutilisables : paris.js (rue + faux Paris), rails.js (voie dans les ocres + chantier d'hiver), coupe.js (vue en coupe : surface + couches du sol + salles cachées),
+                   interieur.js (8 intérieurs meublés avec les vrais modèles 3D)
+engine/models.js   chargement des vrais modèles 3D (loadModels, MK.put)
+engine/models/     packs de modèles 3D KayKit CC0 (.glb + tailles .json), catalogue-*.jpg, CATALOGUE.md, LICENSES.md
+episodes/_demo-decors/  démonstration des intérieurs meublés ; episodes/_catalogue-modeles/ = rendu du catalogue
 episodes/<slug>/   un épisode : voice.wav, script.txt, words.json, phrases.json, audio.py, web/world.js, web/story.js
 inbox/<slug>/      dépôt de l'utilisateur : voice.wav (ou .mp3) + script.txt (+ sujet.txt facultatif)
-tools/             setup.sh, timing.py, render.mjs, sheet.py, synth.py, mix.py, subs.py, finish.sh, tts.py, qa.py (contrôle qualité),
+tools/             setup.sh, timing.py, render.mjs, sheet.py, synth.py, mix.py, subs.py, finish.sh, tts.py, qa.py (contrôle qualité), decor_qa.py (décors vs référence),
+                   models_pack.mjs + models_sheet.py (packs de modèles 3D et leur catalogue),
                    events.mjs + autosfx.py (bruitages automatiques)
 episodes/_demo-fx/ démonstration des effets, ambiances, caméras et actions (pas un épisode publié)
 brand/             logo, bannière, filigrane (make_brand.py)
@@ -197,6 +233,9 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    `episodes/<slug>/PROBLEME.md`, commite et arrête-toi (pas de vidéo vaut mieux qu'une vidéo désynchronisée).
 4. Décor : réutiliser une bibliothèque de `engine/library/` si elle convient, sinon en écrire une nouvelle dans le même style
    (`export function buildXxx(ctx)` qui retourne `{ DECK, clouds, state(S, f), onLight }`). `web/world.js` l'importe depuis `'../library/xxx.js'`.
+   **Pour une pièce, pars de `buildInterieur`** (`engine/library/interieur.js`) et ajoute les objets de l'histoire avec les vrais modèles 3D
+   (`engine/models.js`, catalogue `engine/models/catalogue-*.jpg`) ; dans une nouvelle bibliothèque aussi, utilise `MK.put(...)` pour tout objet du catalogue
+   (section « Décors remplis »). `buildWorld` est `async` : `const MK = await loadModels(ctx);`.
    **Habillage obligatoire** avec le kit d'objets `engine/library/props.js` (`const K = propKit(ctx, { seed })` dans `web/world.js`) :
    pour CHAQUE plan avec des personnages, place 8 à 15 objets **dans le champ, derrière eux** avec `K.backdrop(position, yaw du plan, { kinds, n })`
    ou à la main (`tree`, `poplar`, `bush`, `rock`, `bench`, `lamp`, `crate`, `barrel`, `sack`, `fence`, `stall`, `sign`, `pot`, `cafe`),
@@ -215,6 +254,8 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    et **le test sans le son** : en lisant seulement la planche, dans l'ordre, comprend-on l'histoire ? L'action de chaque phrase se voit-elle ?
    Vérifie aussi l'**attitude** : aucun visage neutre qui dure, au moins un plan qui montre tout l'espace (`crane` ou coupe),
    au moins deux contre-plongées, un objet flou au premier plan sur l'objet de l'histoire.
+   Puis **`python3 tools/decor_qa.py /tmp/stills`** : chaque image hors cible (une seule couleur, zones vides ou floues, pas assez de détails,
+   trop de vert, couleurs ternes) se corrige dans le décor ou le cadrage (section « Décors remplis ») ; 75 % des images au moins doivent être OK.
    Recommencer jusqu'à ce que la planche soit propre. La planche `stills.jpg` est commitée.
 8. `audio.py` (musique + bruitages qui comptent pour l'histoire : sting du pivot, son d'un objet précis ; modèle dans l'épisode des rails ;
    `from synth import *`, `music, sfx = init(DUR)`). **Les bruitages de mouvement sont automatiques** : `tools/events.mjs` lit story.js

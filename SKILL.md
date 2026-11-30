@@ -97,7 +97,8 @@ Make one row per shot: frames, words, setting, light, camera move, characters/po
 
 Keep the engine sections: toon materials, ink contract, `add`/`tbox`, sky, lights, cards, render targets/post, `applyLight`, `drawActors`, `swapForNd`, `renderFrame`. Replace the example world between `// ---------- world ----------` and `// ---------- cards ----------`, plus the story parts of `worldState()`.
 
-- Build from primitives with painted canvas textures (`paint.js`: planks, beams, rotten wood, stone, moss/ivy, grass, dirt, plaster, roof tiles, marble, banners, carved text). Write new painters in the same flat-with-dark-seams style.  
+- **Furnish with real 3D models first** (`engine/models.js`, ~400 CC0 KayKit objects, catalogue sheets `engine/models/catalogue-*.jpg`) and start rooms from `engine/library/interieur.js` (8 furnished interior styles). Every shot with characters needs 8+ readable objects behind them; see « Décors remplis » in CLAUDE.md.  
+- Build what the catalogue lacks from primitives with painted canvas textures (`paint.js`: planks, beams, rotten wood, stone, moss/ivy, grass, dirt, plaster, roof tiles, marble, banners, carved text). Write new painters in the same flat-with-dark-seams style.  
 - Use `tbox` for constant texel density, a 2-step toon gradient, and fog \= horizon colour.  
 - Background: hills (half-buried spheres), mountains (cones \+ snow caps), cypress/pine trees, distant houses, painted cloud billboards.  
 - Set pieces (collapses, falls, doors) are pivoted groups driven by 0..1 progress from `worldAt(f)`, with eased and staggered parts.  
