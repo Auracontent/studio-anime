@@ -4,7 +4,7 @@ Les défauts GRAVES (sous-titres non calés par Whisper, voix qui ne suit pas le
 dans out/QA.json ("blocking") : hf_upload.py met alors la vidéo en statut "review" et la publication automatique la saute.
 usage: python3 tools/qa.py episodes/<slug> [video.mp4]
 Ne bloque rien (code de sortie 0) : chaque point est OK, A REVOIR ou INFO, avec le chiffre mesuré et la cible.
-Mesures : durée, nombre de mots, ouverture (date en premier ?), plan de tournage présent, effets / ambiances utilisés,
+Mesures : durée, nombre de mots, ouverture (date en premier ?), plan de tournage présent, effets / ambiances utilisés, décors (tools/decor_qa.py),
 niveau de la musique et des bruitages sous la voix, images figées (moins de mouvement que le style), luminosité par seconde."""
 import sys, os, re, json, glob, subprocess, wave
 import numpy as np
@@ -80,6 +80,13 @@ if VID and os.path.exists(VID):
     lum = [fr[i * FPS][mask].mean() for i in range(len(fr) // FPS)]
     dark = [i for i, l in enumerate(lum) if l < 45]   # 45/255 = clearly too dark on a phone; aim for >= 60
     row('Secondes trop sombres', 'OK' if not dark else 'A REVOIR', f'{len(dark)}' + (f' (s {", ".join(map(str, dark[:12]))})' if dark else ''), 'luminosité moyenne ≥ 45/255, même la nuit')
+    # décors comparés à la référence (une image toutes les 2 s) : couleurs variées, détails, pas de zones vides / floues, pas de vert dominant
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import decor_qa
+        for n, o, v, t in decor_qa.check(decor_qa.load(VID))[0]: row(n, o, v, t)
+    except Exception as e:
+        row('Décor', 'INFO', f'non mesuré ({e})', 'tools/decor_qa.py')
 
 # ---------- rapport ----------
 os.makedirs(f'{EP}/out', exist_ok=True)

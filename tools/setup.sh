@@ -9,6 +9,14 @@ if [ ! -f engine/lib/three.module.js ]; then
   ( cd /tmp && rm -rf _three && mkdir _three && cd _three && npm pack three@0.160.0 >/dev/null 2>&1 && tar xzf three-0.160.0.tgz && cp package/build/three.module.js "$ROOT/engine/lib/" ) \
   || ( cd /tmp && rm -rf _t3 && git clone -q --depth 1 --filter=blob:none --sparse --branch r160 https://github.com/mrdoob/three.js _t3 && cd _t3 && git sparse-checkout set build && cp build/three.module.js "$ROOT/engine/lib/" )
 fi
+# 1b. GLTFLoader (modèles 3D de engine/models/) -> engine/lib/GLTFLoader.js + BufferGeometryUtils.js, imports réécrits vers ./three.module.js
+if [ ! -f engine/lib/GLTFLoader.js ]; then
+  J=/tmp/_three/package/examples/jsm
+  [ -f "$J/loaders/GLTFLoader.js" ] || ( cd /tmp && rm -rf _three && mkdir _three && cd _three && npm pack three@0.160.0 >/dev/null 2>&1 && tar xzf three-0.160.0.tgz ) \
+    || ( cd /tmp && rm -rf _t3 && git clone -q --depth 1 --filter=blob:none --sparse --branch r160 https://github.com/mrdoob/three.js _t3 && cd _t3 && git sparse-checkout set examples/jsm/loaders examples/jsm/utils && mkdir -p /tmp/_three/package && cp -r examples /tmp/_three/package/ )
+  sed -e "s#from 'three'#from './three.module.js'#" -e "s#'../utils/BufferGeometryUtils.js'#'./BufferGeometryUtils.js'#" "$J/loaders/GLTFLoader.js" > engine/lib/GLTFLoader.js
+  sed -e "s#from 'three'#from './three.module.js'#" "$J/utils/BufferGeometryUtils.js" > engine/lib/BufferGeometryUtils.js
+fi
 # 2. Bibliothèque Pen / têtes / visages de mromidev/claude-animated-shorts (MIT), types retirés -> engine/toonbase.js
 if [ ! -f engine/toonbase.js ]; then
   rm -rf /tmp/_cas && git clone -q --depth 1 https://github.com/mromidev/claude-animated-shorts /tmp/_cas
