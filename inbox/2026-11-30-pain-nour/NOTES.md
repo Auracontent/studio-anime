@@ -2,7 +2,7 @@
 
 Format : Vie quotidienne
 Série : aucune
-Durée : 55 s, ~170 mots, parce que deux étapes (la pâte qui ne lève pas, le pain raté qu'on refait) puis un Climax net (la file devant la boulangerie) ; plus court que les dernières VQ (62-75 s), un seul retournement et rien à rallonger.
+Durée : 70 s, ~185 mots, parce que deux étapes (la pâte qui ne lève pas, le pain raté qu'on refait) puis un Climax net (la file devant la boulangerie) ; dans la fourchette des dernières VQ (62-75 s), un seul retournement et rien à rallonger.
 Chiffres : le boulet de Foucault (75 % de rétention) s'ouvre sur un objet plein cadre qui bouge en lumière chaude ; les ouvertures « personnage debout qui ne fait rien » tombent à 54-55 %. J'ouvre sur le four et la pâte plein cadre, la flamme qui bouge, lumière chaude, l'enjeu dès la 1re phrase (14 mots). Les Vie quotidienne tiennent bien (mur 2,3× la médiane, vélo 1,4×) : je garde défi + retournement.
 Public : stats d'audience indisponibles (secrets Analytics absents) ; vocabulaire simple, boulangerie et village universels (France, Belgique, Suisse, Québec).
 Diversité : vie quotidienne (boulangerie, de la nuit à l'aube), émotion = confiance reçue / peur de décevoir -> fierté d'avoir tenu ; les dernières VQ : bureau (gratitude), école (persévérance), cuisine (honte), chantier (patience), descente (jalousie), marché (accueil), chambre/scène (amour fraternel), bus (honnêteté). Autre lieu (fournil), autre émotion, héroïne fille au travail, ton tendre puis fier. Fiction : ni date ni lieu réel, rien de présenté comme vrai ; pas de sujet grave (le patron a juste un mauvais rhume/la cheville foulée). Décor neuf : `engine/library/fournil.js` (four à pain, pétrin, étagères de farine, vitrine, rue du village au petit matin).
