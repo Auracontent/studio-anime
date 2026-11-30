@@ -3,7 +3,7 @@ Titre proposé : Ce carnet est encore dangereux… après cent ans 📓
 
 Format : Histoire vraie
 Série : France insolite
-Durée : ~65 s, ~210 mots.
+Durée : ~80 s, ~247 mots (au-dessus de 225, sous 270 : trois montées + explication).
 Moqueur : un visiteur de la bibliothèque (réplique dramatisée, non sourcée : « C'est juste du vieux papier, il ne risque rien. ») ; à la fin il signe, met des gants et le compteur crépite. Dramatisation de gestes, aucun chiffre inventé.
 Chiffres : stats.md : le boulet de Foucault (5,85× la médiane) = objet plein cadre qui bouge dès l'image 0 + paradoxe en une phrase ; les Vie quotidienne à moqueur ont la médiane haute. Ici : carnet en gros plan, page qui se tourne, lueur, moqueur. Rétention/abonnés indisponibles : signal faible.
 Public : secrets Analytics absents ; vocabulaire simple, lieu français connu (Paris, BnF).
@@ -21,7 +21,7 @@ Attention : la lueur verte/bleutée est une mise en scène pour les tubes de rad
 | Pierre garde un tube dans la poche du gilet, brûlure qui guérit en mois | vrai | Phys.org (AFP) | Musée Curie |
 | Demi-vie du radium-226 ≈ 1 600 ans (1 577 selon certaines sources) -> « mille six cents » arrondi | vrai | physique standard (BnF/IRSN) | Medium/Predict (1 577) ; on dit « mille six cents » |
 | « Plus de mille ans » de radioactivité | vrai (prudent) | BnF | Business Insider (1 500 ans) |
-Le visiteur et ses répliques : dramatisation. « À mains nues » : prudence, formulation générale (pas de précision sur les gants) -> garder « sans le savoir ».
+Le visiteur et ses répliques : dramatisation. « À mains nues » : prudence, formulation générale (pas de précision sur les gants) -> retiré du script.
 
 ## Plan visuel
 Héros : Marie Curie (robe sombre, chignon, tablier gris, `determined`). Secondaires : Pierre (barbe, gilet), le visiteur moqueur (veste rouge-orangé, lunettes, `smug`/`sly`). Objet clé : le carnet.
