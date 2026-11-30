@@ -47,7 +47,7 @@ const IMPACT_AT = (f) => { const h = HKH(f); return [h[0], h[2]]; };
 // ---------- l'étang : eau (fx3d) ----------
 const PONDSEA = { within: { c: POND.c, rx: POND.rx + 0.4, rz: POND.rz + 0.4 }, y: POND.y, size: 52, col: '#3f98ae', deep: '#1f5a7a', foam: '#f2fafc', foamAmt: 0.12, oil: '#ffd04a' };
 export const envAt = (f) => {
-  const l = locAt(f), S = shotAt(f), o = { motes: 0.12, wind: [5, 0] };
+  const l = locAt(f), S = shotAt(f), o = { motes: 0.05, wind: [5, 0] };   // peu de particules : l'image reste nette (référence)
   if (l === 'voilier') {
     const sx = shipX(f) - 7.2, n = Math.round(ramp(f, 630, 690) * 16), calmz = [];
     for (let i = 0; i < n; i++) { const age = i * 45, x = shipX(f - age) - 7.6, r = 1.5 + i * 0.05; if (f - age >= 600) calmz.push({ at: [x, SHIP_Z], r, soft: 0.8 }); }
@@ -75,7 +75,7 @@ export const envAt = (f) => {
     else if (id === 'grossissent') { sea.amp = lerp(0.12, 0.85, ramp(f, 1549, 1600)); sea.chop = lerp(0.3, 1.2, ramp(f, 1549, 1600)); }
     else if (id === 'film') sea.calm = [{ at: POUR, r: 0.4 + 7 * E.easeOut(ramp(f, 1605, 1715)), soft: 0.9 }];
   } else if (calmR(f) > 0.01) sea.calm = [{ at: POUR, r: calmR(f), soft: 1.3 }];
-  if (f >= 1175 && sea.oil) sea.oil = '#a8dcd4';   // film étendu : reflet clair, l'eau reste de l'eau (l'or brunissait tout l'étang sous la lumière dorée)
+  if (f >= 940 && sea.oil) sea.oil = '#a8dcd4';   // film étendu : reflet clair, l'eau reste de l'eau (l'or brunissait tout l'étang sous la lumière dorée)
   if (S.id === 'chapeau' && f >= 1976) o.spray = [{ at: [SV1_END[0] - 0.3, POND.y, SV1_END[2] - 1.1], f0: 1976, n: 60, power: 2.4, col: '#fff2c8' }];
   o.sea = sea;
   return o;
@@ -184,7 +184,7 @@ export const camAt = (f) => {
   return fl > 0 ? { ...c, flash: fl } : c;
 };
 const FGF = { fiole: 'flask', verse: 'flask' };
-export const dofAt = (f) => { const C = camAt(f), d = C.dist ?? 5, id = shotAt(f).id; return { focus: d, cinf: id === 'decor' || id === 'veut' || id === 'bateau' || id === 'canot' || id === 'rive' ? 0 : id === 'hook' ? 2 : (d < 5 ? 4 : d < 9 ? 2 : 1), ...(FGF[id] ? { near: 3 } : {}) }; };
+export const dofAt = (f) => { const C = camAt(f), d = C.dist ?? 5, id = shotAt(f).id; return { focus: d, cinf: id === 'decor' || id === 'veut' || id === 'bateau' || id === 'canot' || id === 'rive' ? 0 : id === 'hook' ? 1 : (d < 5 ? 3 : d < 9 ? 1.5 : 0.5), ...(FGF[id] ? { near: 3 } : {}) }; };
 
 // ---------- casting ----------
 export const setupCast = (T) => {
