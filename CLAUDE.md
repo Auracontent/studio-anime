@@ -55,12 +55,14 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   Varie aussi les visages : couleur de peau, moustache, barbe, cheveux, corpulence (`stout`), expressions.
 - **Nouveau décor quand l'histoire change de lieu.** Réutilise une bibliothèque seulement si l'histoire s'y passe vraiment ;
   sinon écris `engine/library/<lieu>.js` (château, port, désert, laboratoire, mine, village de montagne...). Chaque nouveau décor enrichit le studio.
-- **Casting v3 (par défaut, 30/11/2026) : plus proche de la référence, sans la copier.** Corps plus élancé (~3,1 têtes de haut : jambes
-  en bâton plus longues, tête un peu plus petite, membres plus fins), **yeux en billes noires brillantes** (paupières couleur de peau pour
-  `smug`, `heavy`, `slit`… ; grands yeux blancs seulement pour `shock`), contour un peu plus fin. Ce qui reste à nous et ne change pas :
-  **visages couleur de peau** (jamais de têtes blanches), sourcils épais, joues roses, encre prune, costumes colorés et détaillés.
-  Les personnages sont **éclairés par la scène** (le moteur teinte les cartes avec la lumière de l'ambiance ; `tint` d'un acteur la remplace,
-  `export const CARD_LIGHT = false` la coupe). Ancien look : `T.CAST.v3 = false` dans `setupCast` **et** `BODY.v3 = false` (de `motion.js`).
+- **Casting épuré (par défaut, choisi le 30/11/2026) : proche de la référence, sans copier ses personnages.** Ce qui rend les personnages
+  de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`, une pointe
+  de la couleur de peau de chacun reste), **petits yeux en points noirs**, sourcils fins et courts, petite bouche, pas de joues roses,
+  **jambes et bras en traits sombres et fins** (~3,1 têtes de haut), petites mains et petits pieds sombres, contour fin.
+  Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
+  Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),
+  `T.CAST.v4 = false` (traits plus épais), `T.CAST.v3 = false` + `BODY.v3 = false` (ancien corps). Les personnages sont **éclairés par la scène**
+  (le moteur teinte les cartes avec la lumière de l'ambiance ; `tint` d'un acteur la remplace, `export const CARD_LIGHT = false` la coupe).
   Joue les **expressions** franchement et change-les sur les mots forts (`shock`, `laugh`, `grin`, `nervous`, `pained`, `squint`, `stubborn`...),
   et oriente le regard (`look` -1..1) vers l'autre personnage ou l'objet important. **Le moqueur** a une attitude franche (`smug`, `sly`, `laugh`)
   et un costume qui le distingue du héros ; il est en gros plan sur sa réplique, et c'est sa tête qu'on voit au résultat (`shock`, `dazed`).
@@ -224,7 +226,7 @@ engine/library/    décors réutilisables : paris.js (rue + faux Paris), rails.j
 engine/models.js   chargement des vrais modèles 3D (loadModels, MK.put)
 engine/models/     packs de modèles 3D KayKit CC0 (.glb + tailles .json), catalogue-*.jpg, CATALOGUE.md, LICENSES.md
 episodes/_demo-decors/  démonstration des intérieurs meublés ; episodes/_demo-exterieurs/ = extérieurs + caméra calme ;
-                   episodes/_demo-reference/ = court exemple complet (moqueur, caméra calme, lumière par temps, casting v3) ;
+                   episodes/_demo-reference/ = court exemple complet (moqueur, caméra calme, lumière par temps, casting épuré) ;
                    episodes/_catalogue-modeles/ = rendu du catalogue
 episodes/<slug>/   un épisode : voice.wav, script.txt, words.json, phrases.json, audio.py, web/world.js, web/story.js
 inbox/<slug>/      dépôt de l'utilisateur : voice.wav (ou .mp3) + script.txt (+ sujet.txt facultatif)
