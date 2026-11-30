@@ -11,7 +11,7 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 | Elle est tombée dix fois… puis plus jamais 🚲 | Vie quotidienne | 45 s | 2439 | 1.43× | 1.8 % | vie quotidienne (école, cour de récréation), émotion = persévérance /  |
 | Pourquoi la SNCF CHAUFFE ses rails en hiver ? 🔥 | Histoire vraie | 55 s | 2347 | 1.38× | 2.2 % |  |
 | Ce canari s'évanouissait exprès pour sauver les mineurs 🐤 | Histoire vraie | 46 s | 2132 | 1.25× | 2.2 % | métier insolite / science, fin XIXe-XXe, universel (Grande-Bretagne) ; |
-| Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2124 | 1.25× | 2.0 % | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
+| Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2126 | 1.25× | 2.0 % | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
 | Il a oublié de ranger son labo… et ça a sauvé des millions d | Histoire vraie | 43 s | 1862 | 1.09× | 2.2 % | science / médecine, 1928, universel (Londres, hôpital St Mary's). Prem |
 | Il allumait la lumière chaque matin… personne ne l'a vu 💡 | Vie quotidienne | 40 s | 1818 | 1.07× | 3.6 % | vie quotidienne (bureau), émotion = gratitude/gentillesse invisible ;  |
 | Le faux Paris qui a détourné les bombes allemandes 💣 #ww1 #s | Histoire vraie | 61 s | 1796 | 1.05× | 2.4 % |  |
@@ -25,15 +25,15 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 | Ils ont payé pour tuer les rats… il y en a eu PLUS 🐀 | Histoire vraie | 42 s | 1300 | 0.76× | 3.2 % | argent / incitations (catégorie jamais traitée), 1902, universel avec  |
 | Tout Paris a prêté de l'argent à un coffre vide 🔒 | Histoire vraie | 50 s | 1291 | 0.76× | 2.3 % |  |
 | Pourquoi HUIT hommes tirent comme quatre 🪢 | Histoire vraie | 61 s | 1286 | 0.75× | 2.6 % | psychologie, fin XIXe / 1913 puis années 1970, universel avec un cherc |
-| Cet aimant tombe au ralenti… et rien ne le touche 🧲 | Histoire vraie | 59 s | 1275 | 0.75× | 3.4 % | physique (électromagnétisme), 1855, français (Foucault, Paris), famill |
+| Cet aimant tombe au ralenti… et rien ne le touche 🧲 | Histoire vraie | 59 s | 1276 | 0.75× | 3.4 % | physique (électromagnétisme), 1855, français (Foucault, Paris), famill |
 | Personne n'a trouvé le poids de ce bœuf… sauf la foule 🐂 | Histoire vraie | 43 s | 545 | 0.32× | 2.6 % |  |
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Cet immeuble n'a pas d'appartements… il respire 🏢 : 4 vues en 1.0 h
-- Il a trouvé un portefeuille plein… et il est redescendu du bus 👛 : 1604 vues en 19.2 h
-- Cet archet dessine dans le sable… sans le toucher 🎻 : 1274 vues en 25.0 h
+- Cet immeuble n'a pas d'appartements… il respire 🏢 : 131 vues en 1.7 h
+- Il a trouvé un portefeuille plein… et il est redescendu du bus 👛 : 1629 vues en 19.9 h
+- Cet archet dessine dans le sable… sans le toucher 🎻 : 1277 vues en 25.7 h
 
 **Histoire vraie** : 17 vidéos, médiane 1369 vues
 
-**Vie quotidienne** : 4 vidéos, médiane 2281 vues
+**Vie quotidienne** : 4 vidéos, médiane 2282 vues
