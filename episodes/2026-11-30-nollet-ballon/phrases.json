@@ -1,0 +1,384 @@
+{
+ "duration": 75.260583,
+ "frames30": 2258,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.55775
+  ],
+  [
+   0.818417,
+   1.900708
+  ],
+  [
+   2.230125,
+   3.299208
+  ],
+  [
+   3.985208,
+   4.894792
+  ],
+  [
+   5.152958,
+   5.9495
+  ],
+  [
+   6.092125,
+   6.69125
+  ],
+  [
+   7.752208,
+   8.671417
+  ],
+  [
+   9.127042,
+   11.526458
+  ],
+  [
+   12.3165,
+   13.167125
+  ],
+  [
+   13.775083,
+   15.512875
+  ],
+  [
+   16.4275,
+   17.557167
+  ],
+  [
+   18.131417,
+   19.524458
+  ],
+  [
+   20.278375,
+   20.845708
+  ],
+  [
+   21.037875,
+   21.581583
+  ],
+  [
+   22.06375,
+   24.548
+  ],
+  [
+   25.3975,
+   28.371292
+  ],
+  [
+   29.092542,
+   30.385375
+  ],
+  [
+   30.601917,
+   33.256167
+  ],
+  [
+   34.189667,
+   36.345667
+  ],
+  [
+   37.070167,
+   38.119583
+  ],
+  [
+   38.477542,
+   39.638875
+  ],
+  [
+   39.897042,
+   40.968375
+  ],
+  [
+   41.148625,
+   41.590958
+  ],
+  [
+   42.445708,
+   44.176708
+  ],
+  [
+   44.351333,
+   45.059083
+  ],
+  [
+   45.769,
+   47.07325
+  ],
+  [
+   47.430167,
+   49.763083
+  ],
+  [
+   50.425708,
+   53.340083
+  ],
+  [
+   54.132542,
+   55.022667
+  ],
+  [
+   55.353042,
+   56.257708
+  ],
+  [
+   56.48325,
+   56.911625
+  ],
+  [
+   57.875417,
+   60.2925
+  ],
+  [
+   61.2625,
+   61.672167
+  ],
+  [
+   62.003208,
+   63.27525
+  ],
+  [
+   63.865292,
+   64.919417
+  ],
+  [
+   65.6375,
+   66.470458
+  ],
+  [
+   66.922333,
+   68.4735
+  ],
+  [
+   69.286083,
+   72.009042
+  ],
+  [
+   72.409125,
+   73.871125
+  ],
+  [
+   74.010208,
+   74.628583
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce ballon tord l'eau du robinet\u2026 sans jamais la toucher.",
+   "s": 0.0,
+   "e": 3.36
+  },
+  {
+   "text": "Tu le frottes sur tes cheveux,",
+   "s": 3.8,
+   "e": 4.9
+  },
+  {
+   "text": "et le filet d'eau se courbe vers lui.",
+   "s": 4.9,
+   "e": 6.7
+  },
+  {
+   "text": "Il y a pr\u00e8s de trois si\u00e8cles,",
+   "s": 7.44,
+   "e": 8.68
+  },
+  {
+   "text": "un abb\u00e9 fran\u00e7ais en fait un spectacle devant le roi.",
+   "s": 9.14,
+   "e": 11.58
+  },
+  {
+   "text": "Un courtisan ricane :",
+   "s": 12.32,
+   "e": 13.41
+  },
+  {
+   "text": "\u00ab De la magie de foire,",
+   "s": 13.41,
+   "e": 14.72
+  },
+  {
+   "text": "rien de plus.",
+   "s": 14.86,
+   "e": 15.36
+  },
+  {
+   "text": "\u00bb L'abb\u00e9 Nollet ne r\u00e9pond pas.",
+   "s": 15.36,
+   "e": 17.56
+  },
+  {
+   "text": "Il demande cent quatre-vingts gardes.",
+   "s": 18.12,
+   "e": 19.58
+  },
+  {
+   "text": "Il les range main dans la main,",
+   "s": 20.22,
+   "e": 21.56
+  },
+  {
+   "text": "un fil reli\u00e9 \u00e0 un bocal charg\u00e9 d'\u00e9lectricit\u00e9.",
+   "s": 22.02,
+   "e": 25.18
+  },
+  {
+   "text": "Le courtisan rit plus fort :",
+   "s": 25.18,
+   "e": 26.49
+  },
+  {
+   "text": "\u00ab Ils vont rester plant\u00e9s l\u00e0,",
+   "s": 26.49,
+   "e": 27.86
+  },
+  {
+   "text": "bras ballants !",
+   "s": 27.86,
+   "e": 28.76
+  },
+  {
+   "text": "\u00bb Nollet touche le premier garde.",
+   "s": 28.76,
+   "e": 30.34
+  },
+  {
+   "text": "Et tous les soldats sautent exactement en m\u00eame temps.",
+   "s": 30.34,
+   "e": 33.26
+  },
+  {
+   "text": "Le courtisan parie une bourse que c'est un tour de passe-passe.",
+   "s": 34.12,
+   "e": 36.88
+  },
+  {
+   "text": "Alors Nollet recommence avec pr\u00e8s de deux cents moines,",
+   "s": 36.88,
+   "e": 39.64
+  },
+  {
+   "text": "reli\u00e9s par des fils de fer,",
+   "s": 39.64,
+   "e": 40.84
+  },
+  {
+   "text": "en cercle.",
+   "s": 41.12,
+   "e": 41.58
+  },
+  {
+   "text": "Le courtisan pr\u00e9vient toute la cour :",
+   "s": 42.32,
+   "e": 43.74
+  },
+  {
+   "text": "\u00ab Cette fois,",
+   "s": 43.74,
+   "e": 44.16
+  },
+  {
+   "text": "\u00e7a ne marchera jamais !",
+   "s": 44.16,
+   "e": 45.41
+  },
+  {
+   "text": "\u00bb Tu vois,",
+   "s": 45.41,
+   "e": 46.24
+  },
+  {
+   "text": "quand tu frottes le ballon,",
+   "s": 46.36,
+   "e": 47.06
+  },
+  {
+   "text": "il arrache de minuscules grains de charge \u00e0 tes cheveux.",
+   "s": 47.4,
+   "e": 49.76
+  },
+  {
+   "text": "Ces grains attirent les petites choses :",
+   "s": 50.38,
+   "e": 51.8
+  },
+  {
+   "text": "un bout de papier,",
+   "s": 51.8,
+   "e": 52.26
+  },
+  {
+   "text": "un cheveu,",
+   "s": 52.46,
+   "e": 52.9
+  },
+  {
+   "text": "un filet d'eau.",
+   "s": 52.9,
+   "e": 54.04
+  },
+  {
+   "text": "Le bocal les gardait,",
+   "s": 54.04,
+   "e": 55.02
+  },
+  {
+   "text": "puis les l\u00e2chait d'un coup dans le fil.",
+   "s": 55.28,
+   "e": 56.84
+  },
+  {
+   "text": "C'est la petite claque que tu re\u00e7ois sur une poign\u00e9e de porte,",
+   "s": 56.84,
+   "e": 59.86
+  },
+  {
+   "text": "en hiver.",
+   "s": 59.86,
+   "e": 60.18
+  },
+  {
+   "text": "Cette fois,",
+   "s": 61.04,
+   "e": 61.64
+  },
+  {
+   "text": "tous les moines bondissent ensemble.",
+   "s": 61.98,
+   "e": 63.14
+  },
+  {
+   "text": "Le courtisan perd sa bourse.",
+   "s": 63.8,
+   "e": 64.88
+  },
+  {
+   "text": "Nollet lui tend le fil.",
+   "s": 65.62,
+   "e": 66.38
+  },
+  {
+   "text": "Le courtisan saute plus haut que les gardes.",
+   "s": 67.02,
+   "e": 69.28
+  },
+  {
+   "text": "Et d'un moine \u00e0 l'autre,",
+   "s": 69.28,
+   "e": 70.5
+  },
+  {
+   "text": "personne n'a vu le moindre retard :",
+   "s": 70.5,
+   "e": 72.45
+  },
+  {
+   "text": "l'\u00e9lectricit\u00e9 allait trop vite pour qu'on la mesure.",
+   "s": 72.45,
+   "e": 74.52
+  }
+ ]
+}
