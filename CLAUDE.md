@@ -61,6 +61,10 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   **grosse tête ronde, corps en gélule dodu presque aussi large que la tête, jambes courtes** (~2,8 têtes de haut, revu le 30/11 :
   « trop mince »), **bras et jambes en traits sombres et fins**, petites mains et petits pieds sombres, contour fin.
   Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
+  **Casting v5 (30/11/2026, par défaut)** : visages blancs ombrés de bleu-gris, contour de tête épais, yeux blancs à petite pupille et paupière lourde
+  (air détendu par défaut), sourcils épais, grande bouche sur `laugh` / `grin`, torse fin et ajusté ombré sur un côté, grosse tête.
+  **Cheveux en volume** pour les personnages sans chapeau : `mop: 'mop' | 'quiff' | 'spiky'` avec `hair: '<couleur>'`.
+  **Gros plans plus serrés** : `headW` 0.36-0.42 sur une réaction ou une réplique, 0.22-0.24 pour un plan à deux. Retour à v4 : `T.CAST.v5 = false` (et `BODY` de motion.js).
   Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),
   `T.CAST.v4 = false` (traits plus épais), `T.CAST.v3 = false` + `BODY.v3 = false` (ancien corps). Les personnages sont **éclairés par la scène**
   (le moteur teinte les cartes avec la lumière de l'ambiance ; `tint` d'un acteur la remplace, `export const CARD_LIGHT = false` la coupe).

@@ -218,8 +218,29 @@ export const CAST = { v2: true, v3: true, v4: true, v5: true, pale: true };
 // small dark hands and feet, thinner outline. CAST.pale (default, chosen by the user on 2026-11-30): very light faces, a hint of each
 // character's skin tone kept; T.CAST.pale = false for full skin colours. Costumes, hats and props stay ours. Off: T.CAST.v4 = false.
 export const BODY3 = { head: 1.05, legs: 0.96, torso: 0.88 };
-export const BODY5 = { head: 1.08, legs: 1.06, torso: 0.82 };   // v5: slim fitted torso, legs a bit longer than v4   // 2026-11-30 (user review): bigger round head, plump torso, shorter legs
+export const BODY5 = { head: 0.98, legs: 1.04, torso: 0.8 };   // head:body ratio of a big head, drawn smaller overall so tall hats stay inside the 600x1000 card   // v5: slim fitted torso, legs a bit longer than v4   // 2026-11-30 (user review): bigger round head, plump torso, shorter legs
 const BLUSH = "#ff8f8f";
+// v5 volume hair (Pourkoipa original shapes): O.mop = 'mop' (round curly mass with a fringe) | 'quiff' (tall wave at the front) | 'spiky';
+// colour O.hair. A cloud of shaded lobes with the ink only on the outside, plus a few light strands.
+const mopHair = (p, O, H, cx, hc, light, ow, u, facing) => {
+  const col = O.hair || "#3a2418", dk = mul(col, [0.62, 0.6, 0.7]), hi = mix(col, "#ffffff", 0.32), f = facing || 0, a = H.a, b = H.b, L = [];
+  const lobe = (x, y, rx, ry) => L.push(ellPts(cx + x * a, hc + y * b, rx * a, ry * b, 0, 360, 0, 28));
+  if (O.mop === "quiff") { const d = f || 1; lobe(0, -0.6, 0.98, 0.42);                         // cap of hair
+    L.push([[cx - 0.95 * a, hc - 0.45 * b], [cx - 0.7 * d * a, hc - 1.0 * b], [cx - 0.1 * d * a, hc - 1.32 * b], [cx + 0.45 * d * a, hc - 1.42 * b], [cx + 0.85 * d * a, hc - 1.22 * b],
+      [cx + 0.7 * d * a, hc - 1.0 * b], [cx + 0.98 * d * a, hc - 0.72 * b], [cx + 0.95 * a, hc - 0.45 * b]].map(([x, y]) => [x, y]));   // tall front wave
+    lobe(0.62 * d, -1.18, 0.28, 0.2); }
+  else if (O.mop === "spiky") { for (let i = 0; i <= 7; i++) { const t = i / 7, an = Math.PI * (1.06 + 0.88 * t), r0 = 0.9, r1 = 1.28;
+      L.push([[cx + Math.cos(an - 0.13) * r0 * a, hc + Math.sin(an - 0.13) * r0 * b - 0.1 * b], [cx + Math.cos(an) * r1 * a, hc + Math.sin(an) * r1 * b - 0.12 * b], [cx + Math.cos(an + 0.13) * r0 * a, hc + Math.sin(an + 0.13) * r0 * b - 0.1 * b]]); }
+    lobe(0, -0.55, 0.86, 0.42); }
+  else { for (let i = 0; i <= 8; i++) { const t = i / 8, an = Math.PI * (1.02 + 0.96 * t); lobe(Math.cos(an) * 0.98, Math.sin(an) * 0.95 - 0.06, 0.26, 0.24); }
+    for (let i = 0; i < 4; i++) lobe(-0.5 + i * 0.33 + 0.08 * f, -0.5 + (i % 2) * 0.06, 0.2, 0.18);   // fringe
+    lobe(0, -0.72, 0.8, 0.36); }
+  for (const l of L) p.poly(l, null, ow * 2);                      // outer ink (inner strokes get covered next)
+  for (const l of L) p.shadedFill(l, col, dk, light, a, 0.4);
+  p.g.save(); p.g.globalAlpha = 0.8;
+  for (let i = -2; i <= 2; i++) p.stroke(ellPts(cx + i * 0.26 * a + 0.1 * a * f, hc - 0.72 * b, 0.16 * a, 0.2 * b, 200, 290, 0, 10), 2.2 * u, hi);
+  p.g.restore();
+};
 const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false, v4 = false, v5 = false) => {
   const u = W / 100, F = FACE[expr] || FACE.neutral, fx = cx + 6 * u * facing, ey = cy - 2 * u;
   for (const side of [-1, 1]) {
@@ -256,7 +277,7 @@ const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, st
     else if (v4) taper(p, [x - side * 6.5 * u, by + 4 * u + dI * 1.1 * u], [x + side * 6.5 * u, by + 4 * u + dO * 1.1 * u], 3.2 * u, 1.6 * u);   // v4: thin short brows
     else taper(p, [x - side * 10 * u, by + dI * 1.4 * u], [x + side * 10 * u, by + dO * 1.4 * u], 6.4 * u, 3 * u);
   }
-  const mx = cx + 7 * u * facing, my = cy + (v4 ? 22 : 25) * u, uM = u * (v5 ? 1.2 : v4 ? 1.0 : 1.3);
+  const mx = cx + 7 * u * facing, my = cy + (v4 ? 22 : 25) * u, uM = u * (v5 ? (["laugh", "grin", "teeth", "O", "smileWide"].includes(F.mouth) ? 1.55 : 1.25) : v4 ? 1.0 : 1.3);
   if (!v4 && ["smile", "grin", "laugh", "smile_closed", "relief", "lick"].includes(expr)) for (const s of [-1, 1]) {
     const g = p.g; g.save(); g.globalAlpha = 0.35; p.ell(fx + s * 27 * u, cy + 12 * u, 7.5 * u, 4.5 * u, BLUSH, 0); g.restore();
   }
@@ -511,7 +532,7 @@ export const romanFront = (p, key, opts = {}) => {
     p.gradFill(sk, O.tunic, mul(O.tunic, SH_CLOTH), light); p.poly(sk, null, ow * 0.8);
     if (O.armor) for (let i = -3; i <= 3; i++) { const x = tcx + i * 0.27 * T.a, st = [[x - 9 * u, torsoBot - 0.05 * HH], [x + 9 * u, torsoBot - 0.05 * HH], [x + 9 * u, torsoBot + 0.22 * HH], [x - 9 * u, torsoBot + 0.22 * HH]]; p.poly(st, old ? "#5e4632" : LEATHER, 1.6 * u); }
   }
-  p.gradFill(tp, O.tunic, mul(O.tunic, SH_CLOTH), light);
+  if (V5) p.shadedFill(tp, O.tunic, mul(O.tunic, [0.66, 0.68, 0.8]), light, T.a, 0.5); else p.gradFill(tp, O.tunic, mul(O.tunic, SH_CLOTH), light);
   p.clip(tp, () => {
     if (O.armor) {
       const top = chin - 0.1 * HH, bot = torsoBot - 0.25 * HH, n = 5;
@@ -618,7 +639,7 @@ export const romanFront = (p, key, opts = {}) => {
   p.rot = Ah ? [rad(Ah), cx, chin, cpx - cx, cpy - chin] : null;
   if (helmet) galea(p, H, cx, hc, light, thick, ow, old, u);
   const hp = blobPts(cx, hc, H);
-  if (O.hair && !helmet && !O.hat) { const hb = blobPts(cx, hc - 0.03 * HH, { ...H, a: H.a * 1.04, b: H.b * 1.05 }); p.poly(hb, O.hair, 0); }
+  if (O.hair && !helmet && !O.hat && !(O.mop && V5)) { const hb = blobPts(cx, hc - 0.03 * HH, { ...H, a: H.a * 1.04, b: H.b * 1.05 }); p.poly(hb, O.hair, 0); }
   p.shadedFill(hp, skin, V5 ? mul(skin, [0.8, 0.84, 0.94]) : V4 ? mul(skin, [0.9, 0.87, 0.92]) : mul(skin, SH_SKIN), light, H.a, V5 ? 0.42 : V4 ? 0.3 : 0.45, V4 ? 1.12 : 1.05, V4 ? 1.35 : 1.25);
   p.inkRing(hp, V5 ? ow * 1.45 : ow, thick);
   if (helmet) {
@@ -633,6 +654,7 @@ export const romanFront = (p, key, opts = {}) => {
   } else if (O.hat === "adrian" || O.hat === "kepi" || O.hat === "chauff" || O.hat === "bonnet" || O.hat === "minerH" || O.hat === "hardhat" || O.hat === "pickel" || O.hat === "kabuto" || O.hat === "chonmage" || O.hat === "divehood" || O.hat === "mongol" || O.hat === "chapeauplume" || O.hat === "toque" || O.hat === "bicorne" || O.hat === "colonial" || O.hat === "paille") headgear(p, O.hat, O, H, cx, hc, light, ow, u);
   else if (O.hat === "tophat") hatOn(p, { hat: "tophat", jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
   else if (O.cap) hatOn(p, { hat: "cap", cap: O.cap, jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
+  else if (O.mop && V5) mopHair(p, O, H, cx, hc, light, ow, u, facing);
   else if (O.hair) hatOn(p, { hat: "hair", hair: O.hair, jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
   else if (O.helmet && nohelmet) { // bald old head with white side tufts
     for (const s of [-1, 1]) p.ell(cx + s * 0.9 * H.a, hc - 0.1 * H.b, 0.22 * H.a, 0.3 * H.b, "#f4f1ea", 3 * u);

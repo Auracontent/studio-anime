@@ -12,18 +12,18 @@ const HERO = [-1.4, 0, -1.0], MOQ = [1.6, 0, -0.4];
 const barrelAt = (f) => { const k = E.smooth(ramp(f, 10, 260)); return [HERO[0] + 0.9 + k * 1.2, 0, HERO[2] - 0.3]; };
 const heroAt = (f) => { const b = barrelAt(f); return [b[0] - 0.9, 0, b[2] + 0.3]; };
 const CAMS = [
-  { f: 0, ...frameOn(heroAt(0), { headW: 0.27, yaw: 18, low: 14 }) },                                   // accroche : le héros pousse un tonneau
+  { f: 0, ...frameOn(heroAt(0), { headW: 0.36, yaw: 18, low: 14 }) },                                   // accroche : le héros pousse un tonneau
   { f: 70, pos: [0.5, 2.0, 9.5], look: [0.5, 2.4, -5], fov: 50, dist: 10, move: 14 },              // décor : toute la place
-  { f: 140, ...frameOn(MOQ, { headW: 0.32, yaw: -16, low: 8 }), move: 8, punch: [158] },           // moqueur : gros plan, réplique
-  { f: 210, ...frameTwo(heroAt(250), MOQ, { headW: 0.22, yaw: 6, low: 6 }), move: 10, punch: [240, 272] }, // montées
-  { f: 300, ...frameOn(heroAt(300), { headW: 0.3, yaw: 24 }), move: 8 },                                  // « Tu vois, »
-  { f: 360, ...frameTwo(heroAt(400), MOQ, { headW: 0.2, yaw: -6, low: 10 }), move: 12, punch: [372] },  // résultat : retombe sur le moqueur
+  { f: 140, ...frameOn(MOQ, { headW: 0.42, yaw: -16, low: 8 }), move: 8, punch: [158] },           // moqueur : gros plan, réplique
+  { f: 210, ...frameTwo(heroAt(250), MOQ, { headW: 0.23, yaw: 6, low: 6 }), move: 10, punch: [240, 272] }, // montées
+  { f: 300, ...frameOn(heroAt(300), { headW: 0.38, yaw: 24 }), move: 8 },                                  // « Tu vois, »
+  { f: 360, ...frameTwo(heroAt(400), MOQ, { headW: 0.22, yaw: -6, low: 10 }), move: 12, punch: [372] },  // résultat : retombe sur le moqueur
 ];
 export const camAt = (f) => shake(calm(CAMS, f), f, 372, 0.05, 10);
 export const dofAt = (f) => ({ focus: calm(CAMS, f).dist ?? 5, cinf: shotAt(f).id === 'decor' ? 0 : 3 });
 export const worldAt = (f) => ({ lampes: 1, barrel: barrelAt(f), roll: -E.smooth(ramp(f, 10, 260)) * 12 });
 export const setupCast = (T) => { const O = T.OUTFITS;
-  O.refHero = { tunic: '#e8483a', skin: '#e8b48a', cap: '#2f4f7f', hair: '#4a3222', apron: '#f4f1e6', belt: true };
+  O.refHero = { tunic: '#e8483a', skin: '#e8b48a', hair: '#d8642a', mop: 'quiff', lapels: '#f4f1e6', belt: '#3a2a22' };
   O.refMoq = { tunic: '#7a3aa8', skin: '#c98b62', hat: 'tophat', moustache: '#2b211c', lapels: true, buttons: true, thin: true, legs: 1.15 }; };
 const R = (T, who, o, pos, extra = {}) => ({ key: who + JSON.stringify(o), draw: (p) => T.romanFront(p, who, o), x: pos[0], y: pos[1], z: pos[2], ...extra });
 const life = (f, seed, o = {}) => { const I = idle(f, seed); return { seed, blink: blinkAt(f, seed), bob: q(I.bob, 3), tilt: q(I.tilt, 0), headTilt: q(I.headTilt, 0), ...o }; };
