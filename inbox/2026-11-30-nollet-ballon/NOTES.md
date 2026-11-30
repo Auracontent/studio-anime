@@ -3,7 +3,7 @@ Titre proposé : Ce ballon tord l'eau… sans la toucher 🎈
 
 Format : Histoire vraie
 Série : La science qu'on peut voir
-Durée : ~70 s, ~215 mots (hook, moqueur, trois montées : gardes, pari, moines ; « Tu vois, » ; résultat).
+Durée : ~85 s, ~258 mots (au-dessus de la cible 225 mais sous 270 : trois montées + explication).
 Moqueur : un courtisan (réplique dramatisée, non sourcée : « De la magie de foire, rien de plus. ») ; il perd sa bourse et saute au bout du fil. Dramatisation de gestes, pas de date ni chiffre inventé.
 Chiffres : stats.md : le boulet de Foucault (5,85× la médiane) = objet qui bouge dès l'image 0 + paradoxe en une phrase ; Vie quotidienne à moqueur médiane plus haute. Ici : filet d'eau qui se tord dès l'image 0 + moqueur. Rétention/abonnés indisponibles : signal faible.
 Public : secrets Analytics absents ; vocabulaire simple (ballon, poignée de porte), référence française (roi, Versailles) sans jargon local.
