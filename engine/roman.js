@@ -213,7 +213,7 @@ export const CAST = { v2: true, v3: true, v4: true, pale: true };
 // smooth egg head with soft shading, small dot eyes, thin short brows, small mouth, no blush, near-black thin stick limbs,
 // small dark hands and feet, thinner outline. CAST.pale (default, chosen by the user on 2026-11-30): very light faces, a hint of each
 // character's skin tone kept; T.CAST.pale = false for full skin colours. Costumes, hats and props stay ours. Off: T.CAST.v4 = false.
-export const BODY3 = { head: 0.93, legs: 1.26, torso: 0.86 };
+export const BODY3 = { head: 1.05, legs: 0.96, torso: 0.88 };   // 2026-11-30 (user review): bigger round head, plump torso, shorter legs
 const BLUSH = "#ff8f8f";
 const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false, v4 = false) => {
   const u = W / 100, F = FACE[expr] || FACE.neutral, fx = cx + 6 * u * facing, ey = cy - 2 * u;
@@ -222,7 +222,7 @@ const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, st
     const kind = eyeKind(F.eye[(facing ? side === facing : side > 0) ? 1 : 0], lid);
     const open = kind === "dot" || kind === "small" || kind === "lid" || kind === "slit" || kind === "shock" || kind === "shockHalf" || kind === "heavy";
     if (open && v3 && kind !== "shock" && kind !== "shockHalf") {   // bead eyes: glossy black ovals, eyelids in skin colour
-      const rx = (kind === "small" ? 5.2 : 6.6) * u * (v4 ? 0.6 : 1), ry = (kind === "small" ? 7 : 9.2) * u * (v4 ? 0.6 : 1), bx = x + look * 3 * u, sc = ellPts(bx, ey + 1 * u, rx, ry, 0, 360, 0, 32);
+      const rx = (kind === "small" ? 5.2 : 6.6) * u * (v4 ? 0.8 : 1), ry = (kind === "small" ? 7 : 9.2) * u * (v4 ? 0.8 : 1), bx = x + look * 3 * u, sc = ellPts(bx, ey + 1 * u, rx, ry, 0, 360, 0, 32);
       p.poly(sc, INK, 0); p.dot(bx - (v4 ? 1.3 : 2) * u, ey - (v4 ? 1.8 : 3) * u, (v4 ? 1.3 : 2.1) * u, WHITE);
       const cover = kind === "lid" ? 0.42 : kind === "heavy" ? 0.52 : kind === "slit" ? 0.62 : 0;
       if (cover) { const yL = ey + 1 * u - ry + 2 * ry * cover; p.clip(sc, () => p.poly([[bx - rx - 2, ey - ry - 2], [bx + rx + 2, ey - ry - 2], [bx + rx + 2, yL], [bx - rx - 2, yL]], skin, 0)); p.stroke([[bx - rx - 1.5 * u, yL], [bx + rx + 1.5 * u, yL]], (v4 ? 2 : 2.6) * u); }
@@ -380,7 +380,7 @@ export const romanFront = (p, key, opts = {}) => {
   const H = headBlob(seed, (V2 ? 140 * (V3 ? BODY3.head : 1) : 118) * headK, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100;
   const torsoL = V3 ? (O.stout ? 0.94 : BODY3.torso) : V2 ? (O.stout ? 0.9 : 0.82) : (O.stout ? 1.12 : 1.08), legsL = (V3 ? BODY3.legs : V2 ? 1.08 : 1.38) * legsK * (sit ? 0.55 : 1), sole = 975;
   const limbK = V4 ? 0.62 : V3 ? 0.84 : 1;   // v3: thinner stick limbs ; v4: thin dark sticks
-  if (V4) Object.assign(H, { noise: 0, egg: -0.07, nTop: 2.05, nBot: 2.35, asym: 0.025 * (facing || 0), rot: 0 });   // v4: smooth regular egg head
+  if (V4) Object.assign(H, { noise: 0, egg: -0.03, nTop: 2.2, nBot: 2.35, asym: 0.025 * (facing || 0), rot: 0 });   // v4: smooth regular egg head
   const torsoBot = sole - legsL * HH - bob * HH, chin = torsoBot - torsoL * HH, hc = chin - H.b, hipY = torsoBot - 0.12 * HH;
   const thick = thickAngle(light), ow = (V4 ? 3.6 : V3 ? 4.4 : 5) * u, cx = 300;
   const legCol = V4 ? mix(O.tunic, INK, 0.84) : mix(O.tunic, INK, 0.62), armCol = V4 ? mix(O.tunic, INK, 0.78) : mix(O.tunic, INK, 0.5);
@@ -428,7 +428,8 @@ export const romanFront = (p, key, opts = {}) => {
   }
   // ---- upper body ----
   p.rot = tilt ? [rad(tilt), cx, hipY] : null;
-  const T = { a: ((V2 ? 0.34 : 0.4) * W) / 1.06 * (O.stout ? (V2 ? 1.22 : 1.12) : 1) * (O.thin ? 0.85 : 1), b: 0.5 * (torsoBot - (chin - 0.25 * HH)), nTop: 2.2, nBot: 2.6, egg: O.stout ? 0.17 : 0.12, asym: 0.04 * facing, rot: 0, noise: 0.006, seed: seed + 7 };
+  // v4: plump pill torso, nearly as wide as the head
+  const T = { a: ((V4 ? 0.45 : V2 ? 0.34 : 0.4) * W) / 1.06 * (O.stout ? (V4 ? 1.1 : V2 ? 1.22 : 1.12) : 1) * (O.thin ? (V4 ? 0.82 : 0.85) : 1), b: 0.5 * (torsoBot - (chin - 0.25 * HH)), nTop: V4 ? 2.5 : 2.2, nBot: V4 ? 2.3 : 2.6, egg: V4 ? (O.stout ? 0.1 : 0.05) : O.stout ? 0.17 : 0.12, asym: 0.04 * facing, rot: 0, noise: 0.006, seed: seed + 7 };
   const tcx = cx + 3 * u * facing, tcy = torsoBot - T.b, tp = blobPts(tcx, tcy, T);
   const S = (side) => [tcx + side * 0.85 * T.a, chin + 0.12 * HH];
   const arm = (side, pose) => {

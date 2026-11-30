@@ -58,7 +58,8 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
 - **Casting épuré (par défaut, choisi le 30/11/2026) : proche de la référence, sans copier ses personnages.** Ce qui rend les personnages
   de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`, une pointe
   de la couleur de peau de chacun reste), **petits yeux en points noirs**, sourcils fins et courts, petite bouche, pas de joues roses,
-  **jambes et bras en traits sombres et fins** (~3,1 têtes de haut), petites mains et petits pieds sombres, contour fin.
+  **grosse tête ronde, corps en gélule dodu presque aussi large que la tête, jambes courtes** (~2,8 têtes de haut, revu le 30/11 :
+  « trop mince »), **bras et jambes en traits sombres et fins**, petites mains et petits pieds sombres, contour fin.
   Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
   Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),
   `T.CAST.v4 = false` (traits plus épais), `T.CAST.v3 = false` + `BODY.v3 = false` (ancien corps). Les personnages sont **éclairés par la scène**
