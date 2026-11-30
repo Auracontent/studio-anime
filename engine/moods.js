@@ -29,6 +29,10 @@ export const MOODS = {
   // interior at night by lamp or fire: warm key from the side, deep blue ambient
   lampe: { ...base, az: 160, el: 22, sky: '#5a5aa0', ground: '#3a2a2a', hemi: 0.95, sun: '#ffbe70', sunI: 2.6, fog: '#2a2440', fogNear: 30, fogFar: 200,
     skyTop: '#151a3a', skyHor: '#3a3a70', sat: 1.18, gain: '#fff0dc', lift: '#120e1a', vig: 0.28, shadowTint: '#3a2a6a', shadowAmt: 0.26, ao: 0.75, exposure: 1.15, gamma: 1.35 },
+  // explanation (« Tu vois, »): the reference drops into a luminous blue for the explanation, then the payoff comes back in warm light.
+  // Brighter than nuit: everything stays readable, characters and the key object pop in front of the blue.
+  explication: { ...base, az: 210, el: 34, sky: '#7a8ae0', ground: '#3a3a6a', hemi: 1.35, sun: '#c8d4ff', sunI: 2.0, fog: '#3a4a98', fogNear: 60, fogFar: 600,
+    skyTop: '#1a2470', skyHor: '#4a5ab8', sunDisc: '#eef2ff', sunSize: 0.002, sat: 1.18, gain: '#e6ecff', lift: '#0c1030', vig: 0.3, shadowTint: '#3a3a9a', shadowAmt: 0.26, ao: 0.75, exposure: 1.12, gamma: 1.25 },
   // winter / cold: white-blue light, pale sky
   froid: { ...base, az: 150, el: 26, sky: '#d8e4f4', ground: '#9aa4b4', hemi: 1.2, sun: '#e8f0ff', sunI: 2.2, fog: '#d8e2ee', fogNear: 60, fogFar: 600,
     skyTop: '#7a9ad0', skyHor: '#e8eef6', sat: 1.0, gain: '#f2f6ff', vig: 0.22, shadowTint: '#4a5a8a' },
@@ -47,4 +51,23 @@ export const blendMood = (a, b, t) => {
     else out[key] = k < 0.5 ? x : y;
   }
   return out;
+};
+
+/** Light that follows the 6 beats of the script (CLAUDE.md « Idées et scripts » + « Lumière qui suit l'histoire »).
+ *  beats: [['accroche', 0], ['decor', 75], ['moqueur', 330], ['montees', 560], ['explication', 1150], ['resultat', 1500]] (name, first frame),
+ *  total: last frame. Default moods: warm day for the hook, setting and mocker; the three escalations slide from day to sunset (tension);
+ *  « Tu vois, » in luminous blue (explication); the payoff in golden light (dore). 12-frame crossfades between beats.
+ *  over: replace a beat's mood, e.g. { decor: 'lampe', moqueur: 'lampe' } for an interior at night, { montees: ['matin', 'tempete'] }.
+ *  export const lightFor = (S, f) => beatMood(BEATS, f, TOTAL);  */
+export const BEAT_MOODS = { accroche: 'jour', decor: 'jour', moqueur: 'jour', montees: ['jour', 'soir'], explication: 'explication', resultat: 'dore' };
+export const beatMood = (beats, f, total = Infinity, over = {}, fade = 12) => {
+  const B = { ...BEAT_MOODS, ...over };
+  let i = 0; for (let k = 0; k < beats.length; k++) if (f >= beats[k][1]) i = k;
+  const at = (k, ff) => {   // mood of beat k at frame ff (a two-mood beat blends across its span)
+    const m = B[beats[k][0]] ?? 'jour', a = beats[k][1], b = k + 1 < beats.length ? beats[k + 1][1] : total;
+    if (!Array.isArray(m)) return typeof m === 'string' ? mood(m) : m;
+    return blendMood(m[0], m[1], Math.max(0, Math.min(1, (ff - a) / Math.max(1, b - a))));
+  };
+  const cur = at(i, f), t = (f - beats[i][1]) / fade;
+  return i > 0 && t < 1 ? blendMood(at(i - 1, beats[i][1] - 1), cur, t * t * (3 - 2 * t)) : cur;
 };

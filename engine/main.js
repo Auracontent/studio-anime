@@ -209,7 +209,16 @@ function applyLight(L, f) {
   inkU.sat.value = L.sat; inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
   inkU.ao.value = L.ao ?? 0.7; inkU.aoR.value = L.aoR ?? 1.35; inkU.shTint.value.set(L.shadowTint || '#5d4a7a'); inkU.shAmt.value = L.shadowAmt ?? 0.22;
   if (WORLD.onLight) WORLD.onLight(L, f);
+  // characters are lit by the scene (2026-11-30): the flat cards take a soft tint from the sun and sky colours of the mood
+  // (warm at sunset, blue at night, amber by lamp light). An actor's own `tint` wins; export const CARD_LIGHT = false to turn it off.
+  if (STORY.CARD_LIGHT !== false) {
+    const k = (L.sunI ?? 2) * 0.5, h = (L.hemi ?? 1) * 0.5, sc = new THREE.Color(L.sun), hc = new THREE.Color(L.sky);
+    cardLight.setRGB(sc.r * k + hc.r * h, sc.g * k + hc.g * h, sc.b * k + hc.b * h);
+    const m = Math.max(cardLight.r, cardLight.g, cardLight.b) || 1; cardLight.multiplyScalar(1 / m).lerp(WHITE, 0.62);
+    cardLight.multiplyScalar(Math.min(1, Math.max(0.72, ((L.sunI ?? 2) * 0.35 + (L.hemi ?? 1) * 0.5) / 1.6)));
+  } else cardLight.set('#ffffff');
 }
+const cardLight = new THREE.Color('#ffffff'), WHITE = new THREE.Color('#ffffff');
 function placeSun(L, focus) {
   // sun direction from azimuth/elevation in world space
   const az = rx(L.az), el = rx(L.el); tmpV.set(Math.cos(el) * Math.cos(az), Math.sin(el), Math.cos(el) * Math.sin(az));
@@ -228,7 +237,7 @@ function drawActors(list, cam) {
     c.mesh.visible = true; c.mesh.position.set(a.x + (a.dx || 0), a.y + (a.dy || 0), a.z);
     const s = a.s || 1; c.mesh.scale.set(s * (a.sx ?? 1) * (a.flip ? -1 : 1), s * (a.sy ?? 1), s);   // sx / sy: squash and stretch (motion.js hop)
     c.mesh.rotation.set(0, Math.atan2(cam.position.x - a.x, cam.position.z - a.z) + (a.yaw || 0), a.roll || 0);
-    c.mat.color.set(a.tint || '#ffffff'); c.mat.opacity = a.alpha ?? 1;
+    if (a.tint) c.mat.color.set(a.tint); else c.mat.color.copy(cardLight); c.mat.opacity = a.alpha ?? 1;
     c.mesh.castShadow = a.shadow !== false;
     c.mesh.renderOrder = a.order || 2;
     if (a.blob !== false && a.y < (a.ground ?? DECK) + 0.5) {   // contact shadow: shrinks when the character is in the air, stretches along a fallen body

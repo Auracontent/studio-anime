@@ -55,10 +55,18 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   Varie aussi les visages : couleur de peau, moustache, barbe, cheveux, corpulence (`stout`), expressions.
 - **Nouveau décor quand l'histoire change de lieu.** Réutilise une bibliothèque seulement si l'histoire s'y passe vraiment ;
   sinon écris `engine/library/<lieu>.js` (château, port, désert, laboratoire, mine, village de montagne...). Chaque nouveau décor enrichit le studio.
-- **Casting v2 (par défaut).** Grosse tête, vrais yeux (blanc + pupille + reflet), sourcils épais, joues roses sur les sourires :
-  le moteur le fait seul (`T.CAST.v2`). Visages couleur de peau (identité Pourkoipa, jamais de visages blancs).
+- **Casting épuré (par défaut, choisi le 30/11/2026) : proche de la référence, sans copier ses personnages.** Ce qui rend les personnages
+  de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`, une pointe
+  de la couleur de peau de chacun reste), **petits yeux en points noirs**, sourcils fins et courts, petite bouche, pas de joues roses,
+  **grosse tête ronde, corps en gélule dodu presque aussi large que la tête, jambes courtes** (~2,8 têtes de haut, revu le 30/11 :
+  « trop mince »), **bras et jambes en traits sombres et fins**, petites mains et petits pieds sombres, contour fin.
+  Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
+  Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),
+  `T.CAST.v4 = false` (traits plus épais), `T.CAST.v3 = false` + `BODY.v3 = false` (ancien corps). Les personnages sont **éclairés par la scène**
+  (le moteur teinte les cartes avec la lumière de l'ambiance ; `tint` d'un acteur la remplace, `export const CARD_LIGHT = false` la coupe).
   Joue les **expressions** franchement et change-les sur les mots forts (`shock`, `laugh`, `grin`, `nervous`, `pained`, `squint`, `stubborn`...),
-  et oriente le regard (`look` -1..1) vers l'autre personnage ou l'objet important.
+  et oriente le regard (`look` -1..1) vers l'autre personnage ou l'objet important. **Le moqueur** a une attitude franche (`smug`, `sly`, `laugh`)
+  et un costume qui le distingue du héros ; il est en gros plan sur sa réplique, et c'est sa tête qu'on voit au résultat (`shock`, `dazed`).
 - **Les personnages agissent, ensemble.** Dans la plupart des plans : le héros et 1 ou 2 autres, à 0,8-1 m les uns des autres
   (ils peuvent se chevaucher en profondeur), qui se regardent, réagissent **et font quelque chose** : porter, pousser, courir, sauter,
   tomber, se protéger (poses et actions plus bas). Un plan où tout le monde est debout les bras le long du corps est un plan raté. Les objets de l'histoire sont **tenus en main**
@@ -69,25 +77,28 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   et même là varie les accessoires (écharpe, brassard, casquette).
 - **Rendu** : le moteur ajoute une occlusion ambiante douce (coins, pied des murs, contact au sol) et teinte les ombres (violet par défaut).
   Réglables par ambiance dans `LIGHTS` : `ao` (0.7), `aoR` (1.35), `shadowTint` ('#5d4a7a', ou brun chaud '#6a4a3a' pour un coucher de soleil), `shadowAmt` (0.22).
-- **Lumière : une ambiance par acte.** Le plein jour chaud reste la base (soleil haut, ocres, saturation ~1.15, luminosité moyenne ~110/255),
-  mais la lumière **raconte** : elle change quand l'histoire change (calme -> problème -> solution). Utilise `engine/moods.js` :
-  `jour`, `matin`, `dore` (la récompense), `soir`, `nuit` (bleu lumineux, jamais noir), `tempete`, `lampe` (intérieur, feu), `froid`,
-  et `blendMood(a, b, t)` pour passer de l'une à l'autre. Dès que l'histoire parle de danger, de nuit, de mer, de feu, d'hiver, montre-le.
-- **Caméra** : toujours en mouvement, glissements continus et assez rapides, **pas de coupe sèche** : pour changer de lieu ou d'époque,
-  la caméra voyage avec `transition()` (panoramique éclair `whip`, montée au ciel `rise`, plongée `drop`, élan vers l'avant `push`) ;
-  le flash blanc de 6 images reste possible pour un choc ou un saut dans le temps, pas comme transition par défaut.
-  Les plans au ras du sol et les travellings le long d'un objet marchent très bien. Quand quelque chose bouge, **la caméra le suit**
-  (`follow`, `track`), tourne autour d'un lieu pour le révéler (`orbit`) et tremble sur les chocs (`shake`). Varie l'échelle :
-  au moins un plan large spectaculaire (le lieu, le danger) et au moins un gros plan sur l'objet clé.
-- **Durée** : celle de la voix, **choisie par le rédacteur pour chaque histoire**, entre **45 s et 2 min 30** (≈ 115 à 390 mots).
-  Il n'y a **pas de durée par défaut** : une histoire simple avec un seul retournement tient en 45 s-1 min ; une histoire avec deux ou trois
-  étapes de Progression en 1 min 10-1 min 40 ; seule une histoire riche (plusieurs rebondissements vrais, un Climax spectaculaire) va jusqu'à 2 min 30.
-  La règle : **on s'arrête quand l'histoire est finie**, jamais de remplissage pour « faire long », jamais de coupe qui la rend incompréhensible.
-  Les durées doivent donc **varier d'une vidéo à l'autre** : si les 3 dernières ont presque la même durée (± 10 s), vérifie que celle-ci
-  en a vraiment besoin. Jamais plus de 2 min 55 (au-delà de 3 min, YouTube ne la traite plus comme un Short). 1080x1920, 30 i/s.
-  Une vidéo longue ne tient que si **chaque instant** relance : changement de plan toutes les 2-4 s, nouveau lieu ou nouvelle ambiance à chaque acte,
-  au moins 3 décors ou zones différentes, et le moteur des relances du script (section « Idées et scripts »). Surveille le % regardé dans `stats.md` :
-  compare-le **selon la durée** : si les vidéos de plus de 1 min 30 tombent sous 35 % alors que les courtes tiennent, raccourcis les suivantes.
+- **Lumière qui suit l'histoire** (comme la référence : midi, coucher de soleil, bleu nuit pour l'explication). Le plein jour chaud reste la base
+  (soleil haut, ocres, saturation ~1.15, luminosité moyenne ~110/255), et la lumière change **à chaque temps du script** :
+  `lightFor = (S, f) => beatMood(BEATS, f, TOTAL)` de `engine/moods.js`, avec `BEATS = [['accroche', 0], ['decor', …], ['moqueur', …], ['montees', …],
+  ['explication', …], ['resultat', …]]` (première image de chaque temps, d'après `phrases.json`) : jour chaud pour l'accroche, le décor et le moqueur,
+  du jour vers le coucher de soleil pendant les trois montées, **bleu lumineux (`explication`) pour « Tu vois, »**, lumière dorée (`dore`) pour le résultat.
+  Remplacer un temps : `beatMood(BEATS, f, TOTAL, { decor: 'lampe', montees: ['soir', 'tempete'] })`. Autres ambiances : `matin`, `soir`, `nuit`
+  (bleu lumineux, jamais noir), `tempete`, `lampe` (intérieur, feu), `froid` ; `blendMood(a, b, t)` pour passer de l'une à l'autre.
+  Les personnages prennent la couleur de la lumière tout seuls (le moteur teinte leurs cartes : chaud au coucher, bleu la nuit, ambré à la lampe).
+- **Caméra : calme, comme la référence** (mesuré sur ses Shorts : la caméra est presque immobile la plupart du temps ; nos anciens épisodes
+  bougeaient 15 à 25 px par image en continu). Chaque plan **tient** son cadre avec un zoom lent qui avance, et on passe d'un cadre au suivant
+  par **une impulsion courte** qui part vite et freine en 8 à 10 images, jamais par une longue glissade. Outil : `calm(CAMS, f)` de `engine/motion.js`
+  (`CAMS = [{ f, ...frameOn(...), move, punch: [images], cut }]`) : `move` 6-8 pour une réaction, 10 par défaut, 14-18 pour une grande révélation ;
+  `punch` = petite poussée de 6 % sur un mot fort (la réplique du moqueur, la révélation). Un mouvement long (`crane`, `orbit`, `follow`, `track`)
+  seulement quand il montre quelque chose (le lieu entier une fois, un objet qui avance, une course), 3 fois par vidéo au plus.
+  **0 ou 1 coupe sèche** : on change de lieu par `transition()` (`whip`, `push`, `rise`, `drop`) ou un fondu de 6-8 images ; le flash blanc pour un choc.
+  Caméra **basse** (à hauteur d'épaules ou plus bas), plans larges et plans à deux ; angle penché (`dutch` 4-5°) sur la tension et les chutes ;
+  secousse (`shake`) sur les chocs. `tools/camstats.mjs episodes/<slug>` mesure tout ça sans rendu (aussi lancé par `qa.py`) :
+  ≥ 60 % d'images calmes, ≤ 15 % d'images rapides, ≤ 3 mouvements de plus d'une seconde, ≤ 2 coupes sèches.
+- **Durée** : **55 à 75 s** (≈ 165 à 225 mots ; médiane de la référence 64 s, fourchette 56-78 s). Une histoire riche peut aller jusqu'à
+  **90 s**, jamais plus : nos vidéos de plus de 1 min 30 font moins de vues que la médiane (boutons piétons, 123 s : 0,76×).
+  La règle reste : **on s'arrête quand l'histoire est finie**, sans remplissage. 1080x1920, 30 i/s.
+  Surveille le % regardé dans `stats.md` selon la durée et ajuste la fourchette si nos chiffres disent autre chose.
 - **Son** : **musique rapide et rythmée (110 à 130 BPM)**, jamais une nappe lente sous toute la vidéo ; elle peut ralentir ou se couper
   une seconde juste avant le Climax, puis repartir plus fort. Musique à **−12 dB** sous la voix et bruitages ≤ −8 dB (toujours via `tools/mix.py`, réglables avec `MUSIC_DB` / `SFX_DB`) :
   la voix doit rester claire sur un haut-parleur de téléphone. Sting sur le pivot (« Sauf que… »), bruitage sur chaque action visible
@@ -108,6 +119,11 @@ franches ; chez nous, trop de murs plats qui remplissent l'image, d'immeubles en
   à deux couleurs, une fenêtre lumineuse, une suspension allumée, et une scène centrale libre pour les personnages (`SPOTS`).
   Change les couleurs (`murs: { haut, bas, liseré }`, `sol`, `solCol`) pour l'époque et l'ambiance, et ajoute les objets de l'histoire
   avec `A.put(nom, x, z, opts)`. Démo et planche : `episodes/_demo-decors` (`node tools/render.mjs episodes/_demo-decors /tmp/decors "15,45,75,105"`).
+- **Extérieurs remplis en une ligne** (`engine/library/exterieur.js`) : `buildExterieur(ctx, MK, { style, at, enseignes, sol })`, styles `village`
+  (place française : façades colorées, volets, auvents, terrasse, fontaine, étals, fanions), `western` (rue en terre, façades à fronton, porches,
+  abreuvoir, cactus, mesas), `port` (quai, maisons colorées, bateaux, bittes, caisses), `chateau` (cour : remparts, bannières, torches, puits, charrette).
+  Enseignes en français (`enseignes: ['BOULANGERIE', 'CAFÉ']`), `facade(x, z, yaw, { w, etages, col, enseigne, auvent, balcon, porche })` pour
+  ajouter une façade, `put(...)` pour un modèle. Démo : `episodes/_demo-exterieurs` (aussi un exemple de caméra `calm`).
 - **Préférer un intérieur** dès que l'histoire le permet (atelier, boutique, laboratoire, salle, cellule, cuisine, bureau, cave) : la moitié
   au moins des plans de la référence se passent dans une pièce. Un extérieur est habillé pareil : tonneaux, caisses, étals, bancs, lampadaires,
   bannières, torches, tables (modèles + `propKit`), **jamais une façade ou un mur nu qui remplit l'image**, jamais une rue d'immeubles-cubes vides.
@@ -134,7 +150,7 @@ Planche : `node tools/render.mjs episodes/_demo-fx /tmp/demo "30,44,70,125,200,2
   `sparks`, `embers`, `smoke`, `spray` (gerbe d'eau, d'éclats), `beams` (faisceau de phare, phares de voiture, rayon de soleil).
   `waveHeight(x, z, f, amp)` fait flotter un bateau ou un tonneau sur la même mer. Tout est déterministe (pas de `Math.random`).
 - **Ambiances** (`engine/moods.js`) : `lightFor` peut renvoyer `mood('nuit')`, `mood('jour', { el: 40 })` ou `blendMood('soir', 'tempete', t)`.
-- **Caméra** (`engine/motion.js`) : `follow(posAt, f, { headW, yaw, lag, lead })` suit un personnage qui marche, court, tombe ;
+- **Caméra** (`engine/motion.js`) : `calm(CAMS, f)` par défaut (plans tenus + impulsions, voir « Caméra : calme ») ; `follow(posAt, f, { headW, yaw, lag, lead })` suit un personnage qui marche, court, tombe ;
   `track(posAt, f, offset)` accompagne un objet (bateau, charrette, train) ; `orbit(centre, f, f0, { r, h, speed })` révèle un lieu ;
   `shake(cam, f, f0, amp, durée)` pour un choc, un éclair, une explosion.
 - **Actions** (`engine/motion.js`, à fusionner dans l'objet acteur) : `hop` (saut avec écrasement et étirement : `dy`, `sx`, `sy`),
@@ -207,13 +223,16 @@ Démo et planche : `episodes/_demo-style/web/story.js` (avant / après, visages,
 engine/            moteur three.js (main.js piloté par l'épisode, motion.js = caméra + actions, paint.js, roman.js = casting,
                    fx3d.js = effets 3D, moods.js = ambiances, marks.js = signes de dessin animé)
 engine/library/    décors réutilisables : paris.js (rue + faux Paris), rails.js (voie dans les ocres + chantier d'hiver), coupe.js (vue en coupe : surface + couches du sol + salles cachées),
-                   interieur.js (8 intérieurs meublés avec les vrais modèles 3D)
+                   interieur.js (8 intérieurs meublés avec les vrais modèles 3D), exterieur.js (village, western, port, château)
 engine/models.js   chargement des vrais modèles 3D (loadModels, MK.put)
 engine/models/     packs de modèles 3D KayKit CC0 (.glb + tailles .json), catalogue-*.jpg, CATALOGUE.md, LICENSES.md
-episodes/_demo-decors/  démonstration des intérieurs meublés ; episodes/_catalogue-modeles/ = rendu du catalogue
+episodes/_demo-decors/  démonstration des intérieurs meublés ; episodes/_demo-exterieurs/ = extérieurs + caméra calme ;
+                   episodes/_demo-reference/ = court exemple complet (moqueur, caméra calme, lumière par temps, casting épuré) ;
+                   episodes/_catalogue-modeles/ = rendu du catalogue
 episodes/<slug>/   un épisode : voice.wav, script.txt, words.json, phrases.json, audio.py, web/world.js, web/story.js
 inbox/<slug>/      dépôt de l'utilisateur : voice.wav (ou .mp3) + script.txt (+ sujet.txt facultatif)
 tools/             setup.sh, timing.py, render.mjs, sheet.py, synth.py, mix.py, subs.py, finish.sh, tts.py, qa.py (contrôle qualité), decor_qa.py (décors vs référence),
+                   camstats.mjs (calme de la caméra vs référence),
                    models_pack.mjs + models_sheet.py (packs de modèles 3D et leur catalogue),
                    events.mjs + autosfx.py (bruitages automatiques)
 episodes/_demo-fx/ démonstration des effets, ambiances, caméras et actions (pas un épisode publié)
@@ -252,7 +271,7 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    puis `python3 tools/sheet.py /tmp/stills episodes/<slug>/stills.jpg 8`. Lire la planche avec Read et corriger :
    caméra dans un décor, personnage coupé au bord, personnage trop petit, image sombre, train ou objet attendu invisible,
    et **le test sans le son** : en lisant seulement la planche, dans l'ordre, comprend-on l'histoire ? L'action de chaque phrase se voit-elle ?
-   Vérifie aussi l'**attitude** : aucun visage neutre qui dure, au moins un plan qui montre tout l'espace (`crane` ou coupe),
+   Lance `node tools/camstats.mjs episodes/<slug>` et corrige la caméra si un point est « A REVOIR ». Vérifie aussi l'**attitude** : aucun visage neutre qui dure, au moins un plan qui montre tout l'espace (`crane` ou coupe),
    au moins deux contre-plongées, un objet flou au premier plan sur l'objet de l'histoire.
    Puis **`python3 tools/decor_qa.py /tmp/stills`** : chaque image hors cible (une seule couleur, zones vides ou floues, pas assez de détails,
    trop de vert, couleurs ternes) se corrige dans le décor ou le cadrage (section « Décors remplis ») ; 75 % des images au moins doivent être OK.
@@ -279,11 +298,10 @@ La chaîne publie un format par créneau : **Histoire vraie à 12h17**, **Vie qu
 par l'heure de son lancement (`idees.yml` : 13h17 -> Vie quotidienne, 22h17 -> Histoire vraie), et `tools/publish.py` choisit la vidéo selon le créneau.
 - **Histoire vraie** (le format historique) : un fait réel et surprenant, vérifié, daté, sourcé (voir « Diversité des sujets »).
 - **Vie quotidienne** (nouveau) : une petite histoire **inventée** de la vie de tous les jours, qui touche une émotion que tout le monde connaît
-  (la honte, la fierté, la jalousie, l'injustice, la gentillesse qu'on ne voit pas, l'amitié, le regret, la persévérance) et qui finit
-  sur une leçon qui **parle au spectateur** (« toi »). Lieux de tous les jours : école, bureau, chantier, cuisine, marché, bus, café, famille.
-  - Structure : 1) une situation qu'on reconnaît tout de suite, avec un enjeu (« Tout le monde se moquait de lui parce que… ») ;
-    2) deux ou trois moments qui montent ; 3) le retournement (« Sauf que… ») ; 4) la leçon en une phrase, tournée vers toi,
-    qui renvoie à la première image.
+  (la honte, la fierté, la jalousie, l'injustice, la gentillesse qu'on ne voit pas, l'amitié, le regret, la persévérance).
+  Lieux de tous les jours : école, bureau, chantier, cuisine, marché, bus, café, famille.
+  - Structure : **la même que les histoires vraies** (section « Idées et scripts » : geste bizarre, moqueur, trois montées, « Tu vois, », retournement
+    qui retombe sur le moqueur). La leçon n'est **jamais dite** : on la comprend en voyant le moqueur se tromper. Pas de « retiens que », pas de « toi aussi ».
   - **Deux ou trois personnages, pas plus**, avec des prénoms simples et des rôles clairs (le nouveau, la cheffe, le grand frère...).
   - **C'est une fiction : ne jamais la présenter comme vraie.** Pas de date, pas de lieu réel précis, pas de « histoire vraie »,
     pas de faux chiffres ni de fausse étude. Pas de personne réelle. Pas de sujets graves traités à la légère (maladie, deuil, violence,
@@ -293,44 +311,47 @@ par l'heure de son lancement (`idees.yml` : 13h17 -> Vie quotidienne, 22h17 -> H
   - Tout le reste ne change pas : règle n°1 (on comprend sans le son), durée choisie selon l'histoire, une action visible par phrase, fin qui reboucle.
     Les émotions se jouent à l'image : expressions franches, signes automatiques (sueur, « ! », cœur), lumière qui passe du gris (`froid`, `soir`)
     au chaud (`dore`) au moment du retournement.
-- Les « Histoire vraie » peuvent elles aussi **parler au spectateur** : la dernière phrase relie le fait à sa vie
-  (« La prochaine fois qu'on te dit que c'est impossible… »).
+- **Pas de morale à la fin**, dans aucun format (ni « la prochaine fois que… », ni « retiens que… ») : la dernière phrase est la plus grosse révélation,
+  et la vidéo s'arrête sur son dernier mot. C'est ce qui fait revoir et commenter.
 
 ## Idées et scripts (workflow `idees.yml`)
-- Formule du script : accroche paradoxale dès la 1re phrase, 2-3 détails qui montent, pivot « Sauf que… » / « En fait… », chute ironique au dernier mot,
-  qui renvoie à la première phrase (boucle).
-  **Longueur choisie selon l'histoire** (la voix lit ~2,6 mots/s : 120 mots ≈ 46 s, 200 mots ≈ 1 min 17, 330 mots ≈ 2 min 07), phrases de 8-15 mots,
-  nombres écrits en lettres, aucun texte qui décrit ce qu'on voit déjà.
-- **Structure HPC : Hook, Progression, Climax** (la mécanique des Shorts qui font des dizaines de millions de vues, du type
-  « on apporte une glacière de neige dans le désert pour faire la première bataille de boules de neige » : un objectif clair et
-  presque impossible, puis on regarde comment il y arrive, étape par étape, jusqu'au moment où ça marche ou ça explose).
-  - **H, le Hook (0-5 s)** : pose un **objectif ou un défi impossible** que le spectateur voit, et qui lui fait se poser des questions tout seul :
-    « Comment il va faire ? », « Ça va marcher ? », « Pourquoi il fait ça ? ». Pas une info, une promesse (« Cet homme doit éclairer
-    toute la mer avec une seule lampe. »). La réponse n'arrive qu'au Climax.
-  - **P, la Progression (le cœur, ~75 % de la vidéo)** : on suit le héros **étape par étape** vers l'objectif, et on **voit** chaque étape
-    (il essaie, ça rate, il change de méthode, ça avance). Chaque étape fait monter l'enjeu ou ajoute un obstacle, et chaque étape
-    finit sur une mini-question (« Sauf que la lampe fondait le verre… »). Le spectateur doit sentir qu'on **avance vers le but** :
-    un chiffre qui monte, un objet qui se construit, une distance qui se réduit. Jamais de pause explicative qui arrête l'action.
-  - **C, le Climax (~15 % de la fin)** : le moment de vérité, le **plus spectaculaire visuellement** de la vidéo (ça marche, ça explose,
-    la foule voit enfin), la réponse au Hook, puis une chute courte qui reboucle sur la 1re image. Rien après le Climax qui traîne.
-  Proportions, quelle que soit la durée : Hook ≈ 5 s, contexte le strict minimum, Progression ≈ 70-75 % (1 étape par tranche de 20-25 s),
-  Climax et chute ≈ 15 %. **C'est le nombre d'étapes vraies et intéressantes qui fixe la durée**, pas l'inverse.
-- **Le rédacteur choisit la durée** avant d'écrire : il liste les étapes vraiment fortes de l'histoire (sources à l'appui), en déduit la durée
-  (une seule étape → ~50 s ; deux → ~1 min 10 ; trois → ~1 min 35 ; quatre et plus → jusqu'à 2 min 30), regarde la durée des 3 dernières
-  vidéos pour ne pas toujours faire pareil, et écrit dans `NOTES.md` une ligne « Durée : <secondes visées> s, parce que <nombre d'étapes et raison> ».
-  **Une relance toutes les 20 à 30 s** : une question laissée ouverte (« Mais personne ne savait encore pourquoi… »), un chiffre choc,
-  un « et ce n'est pas le pire » ; jamais de résumé, jamais de phrase de remplissage. Le spectateur doit toujours attendre quelque chose.
-  Pas de « tu vas voir », pas d'annonce du plan : on raconte.
-- **La 1re phrase fait 15 mots au plus, au présent, et dit le paradoxe avec l'objet qu'on voit** (« Ce boulet qui se balance sans rien toucher prouve que la Terre tourne. » : 75 % des gens restent).
-  Pour « Vie quotidienne » aussi : l'enjeu dès la 1re phrase (« Tout le monde se moquait de lui parce que… »), pas une description (« Tous les matins, quelqu'un allume… » : 55 %).
-  La « Vie quotidienne » suit aussi HPC : le Hook est le défi du héros (« Il a une semaine pour… »), la Progression ses essais, le Climax le retournement.
-- **Rythme : rapide, sans temps mort.** Pas de phrase qui ne fait pas avancer l'histoire, pas de silence dans la voix (consigne de jeu
-  `brand/style.txt`), un plan qui change toutes les 2-4 s, sous-titres mot par mot (déjà automatiques).
-- **La 1re phrase ne commence jamais par une date ni par du contexte** (« En 1823… », « Au XIXe siècle… ») : la surprise d'abord,
-  la date ensuite. Ex. : « Ce phare voit plus loin… parce qu'on lui a enlevé du verre. C'était en 1823. »
-- Écris des phrases **qu'on peut montrer** : un verbe d'action concret par phrase (porter, couler, exploser, couper, courir), pas des idées abstraites.
-- Sujets qui marchent : un fait vrai qui a l'air faux, avec une cause physique qu'on peut montrer, un lieu français reconnaissable si possible.
-- Écrire `inbox/<slug>/script.txt` (texte à lire seul) et `inbox/<slug>/NOTES.md` (ligne « Format : Histoire vraie » ou « Format : Vie quotidienne », ligne « Série : France insolite | La science qu'on peut voir | Les grandes arnaques | aucune », sources pour une histoire vraie, conseils d'enregistrement : voix Riko de Google AI Studio,
+La structure qui fait les dizaines de millions de vues de la référence (mesurée sur ses Shorts) et qui marche déjà chez nous :
+« Tout le monde riait de son mur… jusqu'à la tempête » est notre 2e vidéo, et les « Vie quotidienne », bâties sur un moqueur, ont une médiane
+de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque script suit ces 6 temps** :
+1. **L'accroche (0-3 s)** : une phrase simple de **9 à 14 mots**, au présent, sur **un geste qui n'a pas de sens** et qu'on peut montrer en une image
+   (« Cet homme verse de l'huile sur la mer en pleine tempête. »). La raison reste cachée. Jamais une date, jamais du contexte en premier.
+2. **Le décor (3-12 s)** : qui, où, **un seul chiffre exact**, et ce qui est en jeu. La caméra glisse sur le lieu pendant que la voix parle.
+3. **Le moqueur (12-20 s)** : quelqu'un se moque du héros (un patron, la foule, un rival, un journaliste, un expert) avec **une réplique courte et
+   sarcastique**, dite par le narrateur (« Son voisin ricane : “Tu vas aussi arroser le désert ?” »), en gros plan sur le moqueur.
+   **Le héros reste calme et n'explique rien.** S'il n'y a pas de vrai moqueur dans l'histoire vraie, ce sont « les gens », « les journaux »,
+   « ses collègues » — jamais un moqueur inventé et présenté comme réel : on dit ce que les sources disent (doute, refus, rire, procès).
+4. **Trois montées (20-40 s)** : la situation devient plus bizarre **trois fois**, et le moqueur est un peu plus sûr de lui à chaque fois
+   (il rit plus fort, parie, prévient tout le monde). Une petite question reste ouverte à chaque fois.
+5. **« Tu vois, » (une seule fois)** : le narrateur dit « Tu vois, » puis explique le truc en **3 à 5 phrases courtes**, avec une chose que le
+   spectateur a déjà vécue (« comme quand tu souffles sur ta soupe »). Le héros n'explique jamais lui-même.
+6. **Le résultat (10 dernières secondes)** : on **voit** le résultat, et il **retombe sur le moqueur** (sa tête, son pari perdu, son silence).
+   La dernière phrase est **la plus grosse révélation**, courte, et la vidéo s'arrête sur son dernier mot : **pas de morale après**.
+   Elle peut rappeler l'objet de la première image (la boucle visuelle du moteur fait le reste).
+- **Façon de raconter** : comme un ami qui raconte un truc incroyable à un autre ; tutoiement du spectateur ; présent ; phrases de 8 à 15 mots
+  (médiane ~13), nombres écrits en lettres ; **pas de date ni de titre**, et **un seul nom propre de personne au plus** (« un ingénieur écossais »
+  plutôt que nom + prénom + titre) ; si une date est utile, une seule, après l'accroche (« il y a deux cents ans »). Aucune phrase qui décrit
+  ce qu'on voit déjà. Une exagération drôle par vidéo. Variante possible : « Imagine que tu… » (deuxième personne) pour un phénomène universel.
+- **Longueur** : 55 à 75 s, **165 à 225 mots** (notre voix lit ~3 mots/s, mesuré sur 28 épisodes). Une histoire avec beaucoup d'étapes vraies
+  peut aller jusqu'à 90 s (270 mots), jamais plus. Écris dans `NOTES.md` une ligne « Durée : <secondes visées> s, <mots> mots ».
+- **Faits vérifiés, deux sources** : pour une histoire vraie, chaque fait dit dans le script (nom, lieu, chiffre, ce qui s'est passé, l'explication)
+  a **deux sources indépendantes** (encyclopédie, musée, université, journal sérieux, livre ; un blog qui en copie un autre compte pour une).
+  `NOTES.md` contient un tableau `fait | vrai / contesté / légende | source 1 | source 2`. Un fait contesté devient la version prudente
+  (« près de mille », « vers 1840 ») ou disparaît ; si le cœur de l'histoire est une légende, on change d'histoire. Les répliques et petits gestes
+  peuvent être dramatisés ; les dates, chiffres et résultats jamais.
+- **Écris des phrases qu'on peut montrer** : un verbe d'action concret par phrase (porter, couler, exploser, couper, courir), pas des idées abstraites.
+- **Sujets qui marchent** : un fait vrai qui a l'air faux, un geste qu'on peut dessiner en une image, des gens qui s'en moquent, un résultat qu'on voit,
+  une explication simple qu'un enfant de 12 ans comprend ; un lieu français reconnaissable si possible.
+- **Avant d'écrire**, vérifie que l'histoire passe les 6 tests : une image (le geste se dessine en un plan), un vrai rire ou doute à l'époque,
+  un résultat visible, une explication en une phrase, un cœur documenté (pas une légende), et **frais** (pas déjà racontée de la même façon
+  par une grande chaîne : sinon, autre angle).
+- Écrire `inbox/<slug>/script.txt` (texte à lire seul) et `inbox/<slug>/NOTES.md` (ligne « Format : Histoire vraie » ou « Format : Vie quotidienne »,
+  ligne « Série : France insolite | La science qu'on peut voir | Les grandes arnaques | aucune », ligne « Moqueur : qui, et sa réplique »,
+  le tableau des faits et sources pour une histoire vraie, conseils d'enregistrement : voix Riko de Google AI Studio,
   et un **plan visuel** : pour chaque phrase, l'action qu'on verra, l'ambiance et l'effet ; l'image d'accroche des 2 premières secondes ; le héros).
 
 ## Retouches (workflow `claude.yml`, quand on te mentionne avec @claude)

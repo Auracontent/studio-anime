@@ -28,7 +28,8 @@ If an audio file is already attached, skip to Stage 4\. If a script was also giv
 Give exactly 10 ideas in one reply, numbered, and ask the user to reply with a number (or "more"). Each idea gets:
 
 - **Title** (5-8 words, curiosity-driven, e.g. "The Soldier Who Never Left").  
-- **Hook line**: the first spoken sentence, a paradox stated as fact ("A man sold the Eiffel Tower. Twice.").  
+- **Hook line**: the first spoken sentence, an act that makes no sense, drawable in one picture ("A man pours oil on a stormy sea.").  
+- **The mocker**: who laughed at it, and why it looked wrong.  
 - **The twist** in one line (the ironic payoff that ends the video).  
 - **Why it animates well**: the 2-3 big visual moments (a collapse, a reveal, a chase).  
 - **True or legend**: say plainly whether it is documented history, a disputed account or folklore.
@@ -44,13 +45,16 @@ What makes an idea "perfect" for this format:
 
 ## Stage 3: Script (after they pick)
 
-Write the narration only (no stage directions in the spoken text), sized at about 3.7 words/s: 20 s ≈ 75 words, 30 s ≈ 110, 60 s ≈ 220\. Formula:
+Write the narration only (no stage directions in the spoken text), 55-75 s (French voice ~3 words/s: 165-225 words; 90 s / 270 words at most). In this repo the script is in French and follows the **6 beats of « Idées et scripts » in CLAUDE.md** (they win over this summary):
 
-1. **Hook** (sentence 1, no setup): the absurd fact.  
-2. **Setting** in 1-2 lines: when, where, who, a concrete detail.  
-3. **Escalation**, 2-4 beats, each bigger. Others doubt or mock. Use one exaggeration joke.  
-4. **Mystery or pivot**: "But when..." / "You see," introduces the real mechanism, often with an everyday analogy.  
-5. **Twist / payoff**: short, ironic, and the last words of the video. Use plain spoken English, contractions, sentences around 8-15 words, and numbers written as words. Never describe what the viewer already sees.
+1. **Hook** (0-3 s, 9-14 words, present tense): an act that makes no sense, drawable in one picture; the reason stays hidden. No date, no setup.  
+2. **Setting** (3-12 s): who, where, ONE exact number, what is at stake.  
+3. **The mocker** (12-20 s): someone laughs at the hero with a short sarcastic line (close-up). The hero stays calm and never explains.  
+4. **Escalation ×3** (20-40 s): it gets weirder three times; the mocker gets cockier each time.  
+5. **« Tu vois, »** (once): the narrator explains the trick in 3-5 short lines with something the viewer has done before.  
+6. **Payoff** (last 10 s): the result is SHOWN and lands on the mocker; the last line is the biggest reveal; no moral after it.
+
+Told like a friend explaining to a friend, present tense, sentences of 8-15 words, numbers as words, no dates or titles, one person's name at most, one exaggeration joke. Never describe what the viewer already sees. Every fact has two independent sources.
 
 Then reply with:
 
@@ -117,7 +121,7 @@ Keep the engine sections: toon materials, ink contract, `add`/`tbox`, sky, light
 
 ### 4.5 Motion: smooth and alive (`web/motion.js`)
 
-- **Cameras**: `camFromKeys(keys, f, {kicks})`. Use smootherstep glides (18-45 f), `easeOut` for reveals and whips, and `path` via-points (Catmull-Rom) for curved moves. Every hold creeps and nothing is static for 4+ frames. Use 3-5° rolls on drama and 7-frame flip-shakes on impacts.  
+- **Cameras**: `calm(CAMS, f)` (motion.js) by default: each framing HOLDS with a slow creeping push-in, and the move to the next framing is a short ease-out burst (6-18 frames, `move`) with `punch` push-ins on strong words. Long glides (`crane`, `orbit`, `follow`, `track`, `camFromKeys` with `path`) only when they show something, 3 per video at most. Low camera, 3-5° rolls on drama and 7-frame flip-shakes on impacts. Check with `node tools/camstats.mjs episodes/<slug>`.  
 - **Continuity**: prefer continuous moves (pull back from a close-up into the wide, rack focus, crane through the deck, push into an object). Hard cut only on place or time jumps, with a flash.  
 - **Characters never freeze**: apply `idle(f, seed)` to every card, `blinkAt` blinks, and head bobs on stressed words.  
 - **Actions**: anticipation → `back` overshoot → `spring` settle. A stamp is a 2-frame dip \+ dust puff \+ kick. Laughs are an alternating tilt \+ bob.  

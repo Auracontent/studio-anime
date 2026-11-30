@@ -20,7 +20,15 @@ def row(name, ok, value, target, note=''):
 script = open(f'{EP}/script.txt', encoding='utf-8').read().strip() if os.path.exists(f'{EP}/script.txt') else ''
 words = len(re.findall(r"[\wÀ-ÿ'’-]+", script))
 if script:
-    row('Longueur du script', 'OK' if 105 <= words <= 400 else 'A REVOIR', f'{words} mots', '115-390 mots selon l\'histoire (45 s-2 min 30)')
+    row('Longueur du script', 'OK' if 160 <= words <= 270 else 'A REVOIR', f'{words} mots', '165-225 mots (55-75 s), 270 au plus')
+    sents = [x.strip() for x in re.split(r'(?<=[.!?…])\s+', script) if x.strip()]
+    n1 = len(re.findall(r"[\wÀ-ÿ'’-]+", sents[0])) if sents else 0
+    row('Accroche (1re phrase)', 'OK' if 7 <= n1 <= 15 else 'A REVOIR', f'{n1} mots', '9-14 mots : un geste qui n\'a pas de sens, sans date ni contexte')
+    tv = len(re.findall(r'\btu vois\b', script, re.I))
+    row('« Tu vois, » (explication)', 'OK' if tv == 1 else 'A REVOIR', f'{tv} fois', 'une seule fois, avant le résultat')
+    last = sents[-1] if sents else ''
+    moral = bool(re.search(r"\b(la prochaine fois|retiens|moralité|la leçon|souviens-toi|n'oublie (jamais|pas)|toi aussi)\b", ' '.join(sents[-2:]), re.I))
+    row('Fin sans morale', 'A REVOIR' if moral else 'OK', f'« {last[:70]}{"…" if len(last) > 70 else ""} »', 'la dernière phrase est la plus grosse révélation, pas une leçon')
     first = re.split(r'(?<=[.!?…])\s', script)[0]
     date_first = bool(re.match(r"^\s*(en|le|au|dans les|vers)?\s*(l'an\s+)?(mille|deux mille|\d{3,4}|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)", first, re.I))
     row('Ouverture', 'A REVOIR' if date_first else 'OK', f'« {first[:70]}{"…" if len(first) > 70 else ""} »',
@@ -39,6 +47,12 @@ if story:
     row('Caméra / actions (motion.js)', 'OK' if acts else 'INFO', ', '.join(acts) or 'aucune', 'suivre ce qui bouge, une action par plan')
     row('Poses d\'action', 'OK' if poses else 'INFO', ', '.join(poses) or 'aucune', 'les personnages FONT quelque chose')
     row('Ambiances (moods.js)', 'OK' if len(moods) >= 2 else 'INFO', ', '.join(moods) or 'LIGHTS maison', 'une ambiance par acte')
+    # caméra calme comme la référence (tools/camstats.mjs lit camAt sans rendu)
+    try:
+        subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'camstats.mjs'), EP], capture_output=True, timeout=300)
+        for r in json.load(open(f'{EP}/camstats.json'))['rows']: row('Caméra : ' + r['point'], r['etat'], r['mesure'], r['cible'])
+    except Exception as e:
+        row('Caméra', 'INFO', f'non mesurée ({e})', 'tools/camstats.mjs')
 
 if os.path.exists(f'{EP}/phrases.json'):
     src = json.load(open(f'{EP}/phrases.json')).get('source', '?')
@@ -63,7 +77,7 @@ if VID and os.path.exists(VID):
 # ---------- image ----------
 if VID and os.path.exists(VID):
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', VID], capture_output=True, text=True).stdout.strip() or 0)
-    row('Durée', 'OK' if 40 <= dur <= 155 else 'A REVOIR', f'{dur:.1f} s', '45 s-2 min 30 selon l\'histoire')
+    row('Durée', 'OK' if 52 <= dur <= 92 else 'A REVOIR', f'{dur:.1f} s', '55-75 s (référence : médiane 64 s), 90 s au plus')
     if dur > 178: blocking.append(f'vidéo trop longue ({dur:.0f} s) : au-delà de 3 min ce n\'est plus un Short')
     W, H, FPS = 72, 128, 10
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', VID, '-vf', f'fps={FPS},scale={W}:{H},format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout

@@ -52,10 +52,13 @@ export const q = (x, n = 2) => Math.round(x * 10 ** n) / 10 ** n;
  *  0.24-0.28 = two characters side by side (frameTwo, stand them 0.8-1 m apart), <= 0.10 = wide / establishing only.
  *  yaw: degrees around the character (0 = camera on +z looking -z, 90 = camera on +x). frameY: head height in the frame (0 top, 1 bottom).
  *  s: card scale (1 = 2.25 m tall card; cast v2 head ~0.63 m wide, centre ~1.48 m). Use as a key: { f: 120, ...frameOn([2,0,-36], { headW: 0.26 }) } */
+/** Body proportions of the cast, the same numbers as roman.js (CAST.v3 / BODY3). Set BODY.v3 = false with T.CAST.v3 = false (old v2 body). */
+export const BODY = { v3: true, head: 1.05, legs: 0.96, torso: 0.88 };
 export const frameOn = (at, { headW = 0.30, yaw = 0, fov = 40, frameY = 0.38, s = 1, aspect = 9 / 16, lift = -0.08, low = 0, dutch = 0, legs = 1, head = 1, sit = false } = {}) => {
   // legs / head / sit: same values as the outfit (O.legs, O.head) and the actor (sit) so the head stays where it is aimed at
-  const HH = 0.592 * head, HC = (1.48 + HH * (1.08 * legs * (sit ? 0.55 : 1) + 1.32) - 0.592 * 2.4) * s + (at[1] || 0);
-  const HW = 0.63 * s * head, t = Math.tan((fov * Math.PI) / 360);   // cast v2 head: 0.63 m wide, centre 1.48 m
+  const B = BODY.v3 ? BODY : { head: 1, legs: 1.08, torso: 0.82 }, hk = head * B.head;
+  const HH = 0.592 * hk, HC = (1.48 + HH * (B.legs * legs * (sit ? 0.55 : 1) + B.torso + 0.5) - 0.592 * 2.4) * s + (at[1] || 0);
+  const HW = 0.63 * s * hk, t = Math.tan((fov * Math.PI) / 360);   // cast v2 head: 0.63 m wide (x BODY.head), centre 1.48 m for the v2 body
   const d = HW / (headW * 2 * t * aspect), Hv = 2 * d * t, a = (yaw * Math.PI) / 180;
   // low: contre-plongée in degrees (camera below the head, looking up: the character looks big, sure of himself, dangerous).
   // dutch: camera roll in degrees (tension, something is wrong). Both keep the head where frameY puts it.
@@ -187,4 +190,26 @@ export const transition = (type, A, B, f, f0, n = 10, { dir = 1, angle } = {}) =
   if (type === 'push') { const C = first ? A : B, k = first ? inK : 1 - outK, d = [C.look[0] - C.pos[0], C.look[1] - C.pos[1], C.look[2] - C.pos[2]];
     return { ...C, pos: C.pos.map((v, i) => v + d[i] * 0.55 * k), fov: C.fov * (1 - 0.35 * k), mblur: [0, 0], zoomBlur: 0.9 * speed, swap: !first }; }
   return first ? A : B;
+};
+
+// ===================== calm camera (2026-11-30): the reference grammar =====================
+/** The reference camera is still most of the time: each shot HOLDS with a slow creeping push-in, and moving from one framing to the next
+ *  is a short burst that starts fast and brakes in ~10 frames (ease-out), never a long glide. 0-1 hard cut per video.
+ *  keys: [{ f, pos, look, fov, roll?, dist?, move?, cut?, punch?: [frames], creep? }, ...] sorted by f (a frameOn / frameTwo result + f).
+ *    move  : frames of the burst from the previous framing (default 10; 6-8 for a snappy reaction, 14-18 for a big reveal)
+ *    cut   : true = no burst (use inside a transition() or with a flash only)
+ *    punch : frames of punch words: a quick 6 % push-in that lands in 8 frames (the reveal, the mocker's line, the payoff)
+ *    creep : push-in speed while holding, in fov fraction per frame (default 0.0015 ≈ 4.5 % per second)
+ *  export const camAt = (f) => calm(CAMS, f);   with  const CAMS = [{ f: 0, ...frameOn(A, { headW: 0.3 }) }, { f: 75, ...frameTwo(A, B), punch: [96] }, ...] */
+export const calm = (keys, f, { move = 10, creep = 0.0015 } = {}) => {
+  let i = 0; for (let k = 0; k < keys.length; k++) if (f >= keys[k].f) i = k;
+  const held = (K, t, upTo = Infinity) => {   // K held for t frames: creeping push-in + punches
+    let fov = K.fov * (1 - (K.creep ?? creep) * Math.max(0, t));
+    for (const p of K.punch || []) { const d = Math.min(K.f + t, upTo) - p; if (d >= 0) fov *= 1 - 0.06 * M.easeOut(d / 8); }
+    return { ...K, fov: Math.max(8, fov) };
+  };
+  const K = keys[i], n = K.move ?? move;
+  if (i === 0 || K.cut || f >= K.f + n) return held(K, f - K.f - (i === 0 || K.cut ? 0 : n));
+  const P = keys[i - 1], A = held(P, K.f - P.f), B = held(K, 0), t = M.easeOut((f - K.f) / n);
+  return { ...B, pos: lerp3(A.pos, B.pos, t), look: lerp3(A.look, B.look, t), fov: lerp(A.fov, B.fov, t), roll: lerp(A.roll || 0, B.roll || 0, t), dist: lerp(A.dist ?? 5, B.dist ?? 5, t) };
 };

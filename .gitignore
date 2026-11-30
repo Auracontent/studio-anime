@@ -19,3 +19,4 @@ engine/.ev_*/
 # pip install . (pyproject.toml)
 build/
 *.egg-info/
+episodes/*/camstats.json
