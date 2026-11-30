@@ -1,22 +1,22 @@
 # Nos chiffres (@Pourkoipa) — 2026-11-30
 
-96 abonnés, 24 vidéos, médiane 1706 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
+99 abonnés, 24 vidéos, médiane 1707 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
 
 Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :
 
 | Vidéo | Format | Durée | Vues | × médiane | J'aime+comm. | Diversité (NOTES.md) |
 |---|---|---|---|---|---|---|
-| Ce boulet ne bouge pas… c'est la Terre qui tourne 🌍 | Histoire vraie | 46 s | 9981 | 5.85× | 3.0 % | physique/science, 1851, français (Paris, Panthéon, Foucault). Différen |
-| Tout le monde riait de son mur… jusqu'à la tempête 🧱 | Vie quotidienne | 61 s | 3883 | 2.28× | 1.3 % | vie quotidienne (chantier), émotion = patience / fierté face à la moqu |
+| Ce boulet ne bouge pas… c'est la Terre qui tourne 🌍 | Histoire vraie | 46 s | 9982 | 5.85× | 3.0 % | physique/science, 1851, français (Paris, Panthéon, Foucault). Différen |
+| Tout le monde riait de son mur… jusqu'à la tempête 🧱 | Vie quotidienne | 61 s | 3883 | 2.27× | 1.3 % | vie quotidienne (chantier), émotion = patience / fierté face à la moqu |
 | Elle est tombée dix fois… puis plus jamais 🚲 | Vie quotidienne | 45 s | 2439 | 1.43× | 1.8 % | vie quotidienne (école, cour de récréation), émotion = persévérance /  |
-| Pourquoi la SNCF CHAUFFE ses rails en hiver ? 🔥 | Histoire vraie | 55 s | 2347 | 1.38× | 2.2 % |  |
+| Pourquoi la SNCF CHAUFFE ses rails en hiver ? 🔥 | Histoire vraie | 55 s | 2351 | 1.38× | 2.2 % |  |
 | Ce canari s'évanouissait exprès pour sauver les mineurs 🐤 | Histoire vraie | 46 s | 2132 | 1.25× | 2.2 % | métier insolite / science, fin XIXe-XXe, universel (Grande-Bretagne) ; |
-| Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2128 | 1.25× | 2.0 % | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
+| Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2130 | 1.25× | 2.0 % | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
 | Il a oublié de ranger son labo… et ça a sauvé des millions d | Histoire vraie | 43 s | 1862 | 1.09× | 2.2 % | science / médecine, 1928, universel (Londres, hôpital St Mary's). Prem |
 | Il allumait la lumière chaque matin… personne ne l'a vu 💡 | Vie quotidienne | 40 s | 1818 | 1.07× | 3.6 % | vie quotidienne (bureau), émotion = gratitude/gentillesse invisible ;  |
 | Le faux Paris qui a détourné les bombes allemandes 💣 #ww1 #s | Histoire vraie | 61 s | 1796 | 1.05× | 2.4 % |  |
 | Les TAXIS qui ont sauvé Paris en 1914 🚕 | Histoire vraie | 69 s | 1751 | 1.03× | 2.8 % |  |
-| Ce facteur a bâti un PALAIS avec des cailloux 🏰 | Histoire vraie | 53 s | 1706 | 1.0× | 4.4 % | métier insolite / art naïf, 1879-1912, français (Drôme). Différent des |
+| Ce facteur a bâti un PALAIS avec des cailloux 🏰 | Histoire vraie | 53 s | 1707 | 1.0× | 4.4 % | métier insolite / art naïf, 1879-1912, français (Drôme). Différent des |
 | Ces pigeons ont livré 100 000 lettres à Paris 🕊️ | Histoire vraie | 47 s | 1590 | 0.93× | 2.1 % | communication / invention (microfilm), hiver 1870-1871, français (sièg |
 | Cette armée de chars gonflables a trompé Hitler 🎈 | Histoire vraie | 67 s | 1369 | 0.8× | 4.4 % | guerre/tromperie, 1944-1945 (époque Seconde Guerre mondiale, pas la 14 |
 | Ce phare a vu plus loin avec MOINS de verre 💡 | Histoire vraie | 58 s | 1302 | 0.76× | 2.8 % | ingénierie/optique + mer, 1823, français (invention + lieu) ; diffère  |
@@ -30,10 +30,10 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Cet immeuble n'a pas d'appartements… il respire 🏢 : 234 vues en 4.3 h
-- Il a trouvé un portefeuille plein… et il est redescendu du bus 👛 : 1684 vues en 22.5 h
-- Cet archet dessine dans le sable… sans le toucher 🎻 : 1292 vues en 28.3 h
+- Cet immeuble n'a pas d'appartements… il respire 🏢 : 945 vues en 10.0 h
+- Il a trouvé un portefeuille plein… et il est redescendu du bus 👛 : 1893 vues en 28.2 h
+- Cet archet dessine dans le sable… sans le toucher 🎻 : 1308 vues en 34.0 h
 
 **Histoire vraie** : 17 vidéos, médiane 1369 vues
 
-**Vie quotidienne** : 4 vidéos, médiane 2283 vues
+**Vie quotidienne** : 4 vidéos, médiane 2284 vues
