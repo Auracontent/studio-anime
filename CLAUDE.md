@@ -63,6 +63,8 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
   **Casting v5 (30/11/2026, par défaut)** : visages blancs ombrés de bleu-gris, contour de tête épais, yeux blancs à petite pupille et paupière lourde
   (air détendu par défaut), sourcils épais, grande bouche sur `laugh` / `grin`, torse fin et ajusté ombré sur un côté, grosse tête.
+  **Grandes mains** (moufles couleur visage, contour, pouce) et **personnages 20 % plus grands** dans le monde (`T.CAST.scale` = `BODY.scale` = 1.2 ;
+  le moteur agrandit seul les cartes dessinées avec `romanFront`, `frameOn` en tient compte).
   **Cheveux en volume** pour les personnages sans chapeau : `mop: 'mop' | 'quiff' | 'spiky'` avec `hair: '<couleur>'`.
   **Gros plans plus serrés** : `headW` 0.36-0.42 sur une réaction ou une réplique, 0.22-0.24 pour un plan à deux. Retour à v4 : `T.CAST.v5 = false` (et `BODY` de motion.js).
   Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),

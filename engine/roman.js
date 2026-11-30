@@ -208,7 +208,7 @@ const headgear = (p, kind, O, H, cx, hc, light, ow, u) => {
 // (~3.1 head-heights tall instead of 2.9), thinner limbs, glossy black "bead" eyes instead of white googly eyes, thinner outline.
 // Pourkoipa identity kept: skin-coloured faces, thick brows, rosy cheeks, plum ink, colourful costumes.
 // Old look: T.CAST.v3 = false in setupCast (and BODY.v3 = false from motion.js, so frameOn aims at the right head height).
-export const CAST = { v2: true, v3: true, v4: true, v5: true, pale: true };
+export const CAST = { v2: true, v3: true, v4: true, v5: true, pale: true, scale: 1.2 };   // scale: v5 characters are 20 % taller in the world (main.js scales every card drawn with romanFront)
 // Cast v5 (2026-11-30, user review with reference thumbnails side by side: « encore très éloigné »). What still differed, now fixed:
 // white faces with cool grey-blue shading (not beige), a thicker head outline, white eyes with a small pupil and a heavy upper lid
 // (the relaxed, unimpressed look by default), thicker short brows, a bigger mouth, a slim fitted torso (narrower than the head, no skirt,
@@ -402,7 +402,7 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
 
 /** front-facing Roman-era character. opts: expr, blink, look, facing, seed, L/R arm poses, tilt, headTilt, bob, nohelmet, light */
 export const romanFront = (p, key, opts = {}) => {
-  const O = typeof key === "string" ? OUTFITS[key] : key;
+  const O = typeof key === "string" ? OUTFITS[key] : key; p.cast = true;   // tells main.js this card is a character (CAST.scale)
   const { expr = "neutral", blink = 0, look = 0, facing = 0, seed = 3, L = "hang", R = O.spear ? "spear" : "hang", tilt = 0, headTilt = 0,
     bob = 0, nohelmet = false, light = rad(-120), web = false, step = 0, run = false } = opts;
   const V5f = CAST.v2 && CAST.v3 && CAST.v4 && CAST.v5 && opts.v5 !== false;
@@ -507,6 +507,11 @@ export const romanFront = (p, key, opts = {}) => {
     if (a.hold) heldProp(p, a.hold, hx, hy, a.side, u * 1.7, light);
     const hr = (V4 ? 3.8 : V2 ? 5 : 5.5) * u * (a.fist ? 1.25 : 1);
     if (a.palm) { p.ell(hx, hy, 7 * u, 4.5 * u, skin, 1.8 * u); for (const k of [-1, 0, 1]) p.stroke([[hx + a.side * 4 * u + k * 3 * u, hy - 3 * u], [hx + a.side * 6 * u + k * 3.5 * u, hy - 8 * u]], 2 * u); }
+    else if (V5) { // v5: big mitten hands in the face colour, ink outline, a thumb on the inside
+      const [ax, ay] = a.pts[1], an = Math.atan2(hy - ay, hx - ax) * 180 / Math.PI, k = a.fist ? 1.15 : 1;
+      p.ell(hx + Math.cos(an * Math.PI / 180 + a.side * 1.4) * 5.5 * u, hy + Math.sin(an * Math.PI / 180 + a.side * 1.4) * 5.5 * u, 3.6 * u, 2.6 * u, skin, 1.8 * u, 0, 360, an + 60 * a.side);
+      p.ell(hx, hy, 8.2 * u * k, 6.6 * u * k, skin, 2.2 * u, 0, 360, an);
+      if (a.fist) p.stroke([[hx - 3 * u, hy - 1.5 * u], [hx + 3 * u, hy - 1.5 * u]], 1.4 * u); }
     else { p.dot(hx, hy, hr, V4 ? armCol : V2 ? skin : INK); if (V2 && !V4) p.ell(hx, hy, hr, hr, null, 1.8 * u); if (a.fist) p.stroke([[hx - 2.5 * u, hy - 1 * u], [hx + 2.5 * u, hy - 1 * u]], 1.4 * u); }
     if (a.finger) { const dx = a.pts[2][0] - a.pts[1][0], dy = a.pts[2][1] - a.pts[1][1], l = Math.hypot(dx, dy); p.stroke([[hx, hy], [hx + dx / l * 14 * u, hy + dy / l * 14 * u]], 2.6 * u); }
     if (a.thumb) p.stroke([[hx, hy], [hx + Math.sign(hx - cx) * 6 * u, hy - 12 * u]], 2.6 * u);
