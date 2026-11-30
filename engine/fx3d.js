@@ -5,7 +5,7 @@
 // story.js may export   envAt(f) => ({ ... })   with any of these keys (all optional):
 //   rain:   0..1          density of rain streaks around the camera          wind: [x, z]  m/s, slants rain / snow / smoke
 //   snow:   0..1          falling flakes around the camera                   motes: 0..1   floating dust in the light (interiors, sunbeams)
-//   sea:    { y, amp, col, deep, foam, size, chop, calm, oil }   animated waves (amp in m: 0.15 calm, 0.6 rough, 1.2 storm) — hide the set's flat water
+//   sea:    { y, amp, col, deep, foam, size, chop, calm, oil, within }   within: { c:[x,z], rx, rz } keeps the waves inside a pond (an ellipse)   animated waves (amp in m: 0.15 calm, 0.6 rough, 1.2 storm) — hide the set's flat water
 //           chop: 0..1 small fast ripples on top of the waves (a pond in the wind) ; calm: [{ at:[x,z], r, soft, left }] zones where the water goes flat
 //           (an oil film, a ship's wake: radius r, soft edge `soft`, `left` = remaining amplitude 0..1, default 0.04) ; oil: tint of the calm zones ('#e8b830')
 //   lightning: [f0, f1, ...]  frames of strikes: white flash + brighter sky for ~8 frames
@@ -150,7 +150,8 @@ export function createFX3D(ctx) {
       for (let i = 0; i < P.count; i++) {
         const lx = P.getX(i), lz = P.getZ(i), wx = ox + lx * size, wz = oz + lz * size;
         let m = 1; for (const c of CZ) { const d = Math.hypot(wx - c.at[0], wz - c.at[1]), so = c.soft ?? 0.8, k = Math.min(1, Math.max(0, (d - (c.r - so)) / so)), kk = k * k * (3 - 2 * k); m = Math.min(m, (c.left ?? 0.04) + (1 - (c.left ?? 0.04)) * kk); }
-        const edge = Math.min(1, (0.5 - Math.max(Math.abs(lx), Math.abs(lz))) * 8), y = (wave(wx, wz, t, amp) + chop * 0.16 * Math.max(amp, 0.25) * (Math.sin(wx * 2.9 + t * 4.1 + Math.sin(wz * 1.3) * 1.5) * 0.6 + Math.sin(wz * 3.7 - t * 3.3 + wx * 0.9) * 0.45 + Math.sin((wx + wz) * 5.3 + t * 6.2) * 0.25)) * edge * m;
+        const edge = Math.min(1, (0.5 - Math.max(Math.abs(lx), Math.abs(lz))) * 8); let y = (wave(wx, wz, t, amp) + chop * 0.16 * Math.max(amp, 0.25) * (Math.sin(wx * 2.9 + t * 4.1 + Math.sin(wz * 1.3) * 1.5) * 0.6 + Math.sin(wz * 3.7 - t * 3.3 + wx * 0.9) * 0.45 + Math.sin((wx + wz) * 5.3 + t * 6.2) * 0.25)) * edge * m;
+        if (S.within) { const W = S.within, e = Math.hypot((wx - W.c[0]) / W.rx, (wz - W.c[1]) / W.rz); if (e > 1) { const k = Math.min(1, (e - 1) * 6); y = y * (1 - k) - 1.2 * k; } }   // sea.within = POND : no waves poking through the bank outside the pond
         P.setY(i, y);  // the plane is scaled in x/z only, so y stays in metres
         const crest = Math.max(0, y / Math.max(amp, 1e-3) - 0.45) * 2.2, k = 0.5 + 0.5 * (y / Math.max(amp, 1e-3));
         let r = cB.r + (cA.r - cB.r) * k, g = cB.g + (cA.g - cB.g) * k, bl = cB.b + (cA.b - cB.b) * k; const fo = Math.min(1, crest * (S.foamAmt ?? 1));

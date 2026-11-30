@@ -17,7 +17,7 @@
 // Le moteur encre et ombre ces modèles comme le reste du monde (contours, occlusion, ombres violettes) : rien d'autre à faire.
 import { GLTFLoader } from './lib/GLTFLoader.js';
 
-export const PACKS = ['meubles', 'cuisine', 'donjon'];
+export const PACKS = ['meubles', 'cuisine', 'donjon', 'campagne'];   // campagne : village, arbres, rochers, moulin (KayKit Medieval Hexagon, CC0)
 const cache = {};
 
 async function loadPack(THREE, name) {

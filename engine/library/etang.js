@@ -83,6 +83,22 @@ export function buildEtang(ctx, MK, o = {}) {
     MK.put('donjon/box_small', 7.4, 0, -0.4, { s: 1.0, yaw: 15 });
     MK.put('donjon/stool', 5.4, 0, -0.5, { s: 1.0 }); MK.put('donjon/barrel_small', -9.8, 0, -1.5, { s: 1.0 }); MK.put('donjon/box_stacked', -11.4, 0, -0.5, { s: 1.0, yaw: 25 });
   }
+  // vrais modèles de campagne (pack « campagne ») : village au loin, arbres d'automne, rochers, plantes d'eau, muret de pierre
+  if (MK && MK.has('campagne/tree_single_A')) {
+    const AUT = ['#ffb070', '#ffc488', '#ff9a60'], put = (n, x, y, z, op = {}) => MK.put('campagne/' + n, x, y, z, { parent: g, ...op });
+    for (const [n, x, z, yaw] of [['building_home_A_blue', -19, -26, 15], ['building_home_B_blue', -12, -28, -10], ['building_church_blue', 1, -30, 0],
+      ['building_tavern_blue', 10, -26, -20], ['building_windmill_blue', 21, -29, 30], ['building_well_blue', 17, -20.5, 0], ['building_market_blue', -26, -20, 60]]) put(n, x, 0, z, { yaw, tint: '#fff2e0' });
+    for (const [n, x, z, s] of [['tree_single_A', -15, -20.5, 1], ['tree_single_B', 13.5, -21.5, 1.1], ['tree_single_A', -25.5, -9, 1.2], ['tree_single_B', 25, -11, 1], ['tree_single_A', 6, -23, 0.9],
+      ['trees_B_medium', -33, -30, 1.3], ['trees_A_medium', 33, -27, 1.3], ['trees_B_large', 0, -40, 1.6]]) {
+      const t = put(n, x, 0, z, { s, yaw: x * 37 % 360, tint: AUT[Math.abs(Math.round(x)) % 3] }); K.push({ t, ph: r() * 6, amp: 0.02 + r() * 0.015 }); }
+    for (const [n, x, z, s] of [['hills_B_trees', -40, -52, 2.2], ['hills_C_trees', 38, -50, 2.2], ['hills_A_trees', -5, -62, 2.6]]) put(n, x, 0, z, { s, tint: '#ffbf80' });
+    for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2 + 0.2; if (Math.sin(a) > 0.55) continue;   // rochers sur la rive (pas devant les personnages)
+      put('rock_single_' + 'ABCDE'[i % 5], pcx + Math.cos(a) * (rx + 1.4), 0, pcz + Math.sin(a) * (rz + 1.4), { yaw: i * 47, s: 0.8 + (i % 3) * 0.2 }); }
+    for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2 + 0.5; if (Math.sin(a) > 0.5) continue;
+      put('waterplant_' + 'ABC'[i % 3], pcx + Math.cos(a) * (rx - 0.6), POND.y - 0.25, pcz + Math.sin(a) * (rz - 0.5), { yaw: i * 61, tint: '#ffd090' }); }
+    for (let i = 0; i < 7; i++) put('fence_stone_straight', -18 + i * 5.2 + 2.6, 0, -19.6, { yaw: 90 });   // muret derrière la rive d'en face
+    put('wheelbarrow', 11.2, 0, -18.3, { yaw: 40 }); put('sack', 10.4, 0, -18.6, {}); put('crate_A_big', -13.5, 0, -18.4, { yaw: 20 }); put('bucket_water', -12.6, 0, -18.0, {});
+  }
   // lanterne sur piquet (rive d'en face) et panneau
   for (const x of [-3, 12]) { add(new THREE.CylinderGeometry(0.05, 0.07, 2.4, 6), M('#2f3440'), x, 1.2, -17, g); add(box(0.32, 0.4, 0.32), new THREE.MeshBasicMaterial({ color: '#ffe8a0' }), x, 2.6, -17, g, NC); }
   // collines et maisons lointaines

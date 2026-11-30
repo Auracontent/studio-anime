@@ -123,6 +123,15 @@ franches ; chez nous, trop de murs plats qui remplissent l'image, d'immeubles en
   **Avant d'habiller un décor, lis les planches `engine/models/catalogue-*.jpg`** (nom sous chaque objet) et `CATALOGUE.md`.
   Dans `web/world.js` : `const MK = await loadModels(ctx);` puis `MK.put('donjon/barrel_large', x, 0, z, { yaw, s, tint, paint })`.
   Ils sont encrés et ombrés comme le reste. Préfère-les aux boîtes faites main dès qu'un objet existe dans le catalogue.
+- **Pack « campagne »** (`engine/models/campagne.glb`, KayKit Medieval Hexagon, CC0) : maisons, église, moulin, taverne, puits, marché, arbres
+  (`tree_single_A/B`, `trees_A/B_*`), rochers (`rock_single_A..E`), plantes d'eau, murets (`fence_stone_straight`), brouette, sacs, caisses, collines
+  boisées (`hills_*_trees`). `MK.put('campagne/building_windmill_blue', x, 0, z, { yaw, s, tint })`. Teinte `tint: '#ffb070'` pour des arbres d'automne.
+- **Rendu « LOOK » (par défaut depuis le 30/11/2026)** : ombrage doux en 4 tons, contours plus épais et réguliers, couleurs +6 %, moins de brume
+  et de vignettage. `export const LOOK = 'v0'` dans `story.js` pour l'ancien rendu. Garde `motes` ≤ 0.05 et `cinf` ≤ 3 : la référence est nette.
+- **Fonds peints (expérimental)** : `PLATES` + `plateAt(f)` dans `story.js` posent un décor peint derrière les personnages ; `episodes/<slug>/fonds.json`
+  poussé = workflow `fonds.yml` qui génère les images (`tools/fonds.py` : Pollinations sans clé, puis Cloudflare Workers AI avec les secrets
+  `CF_ACCOUNT_ID` / `CF_API_TOKEN`, puis Hugging Face). Test du 30/11 : les générateurs gratuits sans compte filigranent et ignorent le style
+  dessin animé ; à n'utiliser qu'avec Cloudflare configuré, et seulement si l'image colle au style. Le décor 3D reste la méthode par défaut.
 - **Intérieurs meublés en une ligne** (`engine/library/interieur.js`) : `buildInterieur(ctx, MK, { style, at, murs, sol, dehors })`,
   styles `salon`, `cuisine`, `taverne`, `cachot`, `boutique`, `bureau`, `chambre`, `reserve`. Chaque pièce a 20 à 40 objets, des murs
   à deux couleurs, une fenêtre lumineuse, une suspension allumée, et une scène centrale libre pour les personnages (`SPOTS`).

@@ -25,7 +25,11 @@ const camera = new THREE.PerspectiveCamera(40, W / H, 0.08, 1500);
 const rx = (a) => a * Math.PI / 180;
 
 // ---------- materials ----------
-const grad = (() => { const d = new Uint8Array([90, 90, 90, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 2, 1); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+// LOOK (2026-11-30, closer to the reference): soft 4-tone toon shading, bolder ink, a bit more colour, less haze and vignette.
+// An episode keeps the old look with `export const LOOK = 'v0'`.
+const LOOK1 = STORY.LOOK !== 'v0';
+const grad = (() => { const d = LOOK1 ? new Uint8Array([128, 128, 128, 255, 182, 182, 182, 255, 228, 228, 228, 255, 255, 255, 255, 255]) : new Uint8Array([90, 90, 90, 255, 255, 255, 255, 255]);
+  const t = new THREE.DataTexture(d, LOOK1 ? 4 : 2, 1); t.minFilter = t.magFilter = LOOK1 ? THREE.LinearFilter : THREE.NearestFilter; t.needsUpdate = true; return t; })();
 const toon = (opts) => new THREE.MeshToonMaterial({ gradientMap: grad, ...opts });
 const texM = (c, rx_ = 1, ry_ = 1, color = '#ffffff') => toon({ map: P.tex(c, rx_, ry_), color });
 const M = {
@@ -100,6 +104,26 @@ scene.fog = new THREE.Fog('#ffffff', 40, 600);
 const world = new THREE.Group(); scene.add(world);
 const ctx = { THREE, T, P, scene, world, camera, M, add, box, tbox, uvScale, texM, toon, grad, waterNd, ndMat, cardNd, rx, NOINK };
 const WORLD = await buildWorld(ctx);
+
+// ---------- painted plates (2.5D): a painted background image behind the characters instead of the 3D set ----------
+// story.js: export const PLATES = ['fonds/etang_a.jpg', ...] (files in episodes/<slug>/web/, made by tools/fonds.py) and
+// export const plateAt = (f) => ({ src: 'fonds/etang_a.jpg', zoom: 1.03, dx: 0, dy: 0, keepWorld: false }) or null.
+// The plate fills the frame (cover), stays fixed to the camera (zoom / dx / dy = a slow push or pan in the painting);
+// the 3D set is hidden unless keepWorld (the characters, their contact shadows, marks and fx3d stay).
+const plateTex = {};
+for (const src of STORY.PLATES || []) { try { const t = await new THREE.TextureLoader().loadAsync('/episode/' + src); t.colorSpace = THREE.SRGBColorSpace; plateTex[src] = t; } catch (e) { console.log('plate missing: ' + src); } }
+const plate = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ depthWrite: false, depthTest: false, fog: false, toneMapped: false }));
+plate.userData.sky = true; plate.renderOrder = -10; plate.visible = false; plate.frustumCulled = false;
+const placePlate = (f) => {
+  const P = STORY.plateAt ? STORY.plateAt(f) : null, tex = P && plateTex[P.src], on = !!tex;
+  plate.visible = on; world.visible = !on || !!P.keepWorld; sky.visible = !on;
+  if (!on) return;
+  if (plate.material.map !== tex) { plate.material.map = tex; plate.material.needsUpdate = true; }
+  const d = 900, h = 2 * d * Math.tan((camera.fov * Math.PI) / 360), w = h * camera.aspect, ia = tex.image.width / tex.image.height, z = P.zoom ?? 1;
+  let pw = w, ph = w / ia; if (ph < h) { ph = h; pw = h * ia; }
+  plate.scale.set(pw * z, ph * z, 1); plate.quaternion.copy(camera.quaternion);
+  plate.position.set((P.dx || 0) * w, (P.dy || 0) * h, -d).applyQuaternion(camera.quaternion).add(camera.position);
+};
 const clouds = WORLD.clouds || [];
 const FX3D = createFX3D({ ...ctx, H });
 // ---------- cards ----------
@@ -133,9 +157,9 @@ const fsCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), fsGeo = new THRE
 const fs = (mat) => { const s = new THREE.Scene(); s.add(new THREE.Mesh(fsGeo, mat)); return s; };
 const inkU = { col: { value: rtColor.texture }, nd: { value: rtNd.texture }, res: { value: new THREE.Vector2(W, H) }, px: { value: 1.6 }, fogCol: { value: new THREE.Color() },
   sat: { value: 1.08 }, lift: { value: new THREE.Color(0, 0, 0) }, gain: { value: new THREE.Color(1, 1, 1) }, vig: { value: 0.22 }, flash: { value: 0 },
-  ao: { value: 0.5 }, aoR: { value: 1 }, shTint: { value: new THREE.Color('#5d4a7a') }, shAmt: { value: 0.22 }, gam: { value: 1 } };
+  ao: { value: 0.5 }, aoR: { value: 1 }, farK: { value: 0.62 }, shTint: { value: new THREE.Color('#5d4a7a') }, shAmt: { value: 0.22 }, gam: { value: 1 } };
 const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }`,
-  fragmentShader: `uniform sampler2D col, nd; uniform vec2 res; uniform float px, sat, vig, flash, ao, aoR, shAmt, gam; uniform vec3 fogCol, lift, gain, shTint; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D col, nd; uniform vec2 res; uniform float px, sat, vig, flash, ao, aoR, shAmt, gam, farK; uniform vec3 fogCol, lift, gain, shTint; varying vec2 vUv;
   // screen-space ambient occlusion from the depth buffer: soft darkening in corners, under props, around feet (world only, not the 2D cards)
   float aoAt(vec2 uv){
     vec4 c = texture2D(nd, uv); if (dot(c.rgb,c.rgb) < .01) return 0.; float d = c.a; if (d <= 0.) return 0.;
@@ -148,7 +172,7 @@ const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `va
   }
   float edgeAt(vec2 uv, float r){
     vec4 c = texture2D(nd, uv); if (dot(c.rgb,c.rgb) < .01) return 0.; float d = c.a; vec3 n = c.rgb*2.-1.;
-    float e = 0.; float rr = r * clamp(7./d, .62, 1.25);
+    float e = 0.; float rr = r * clamp(7./d, farK, 1.25);
     for (int i=0;i<16;i++){ float a = float(i)*.785398 + (i>7 ? .39 : 0.); float k = i>7 ? .5 : 1.;
       vec2 o = vec2(cos(a), sin(a))*rr*k/res; vec4 s = texture2D(nd, uv+o);
       float ds = s.a; bool card = dot(s.rgb,s.rgb) < .01;
@@ -204,9 +228,9 @@ const tmpV = new THREE.Vector3();
 function applyLight(L, f) {
   hemi.color.set(L.sky); hemi.groundColor.set(L.ground); hemi.intensity = L.hemi;
   sun.color.set(L.sun); sun.intensity = L.sunI;
-  scene.fog.color.set(L.fog); scene.fog.near = L.fogNear; scene.fog.far = L.fogFar;
+  scene.fog.color.set(L.fog); scene.fog.near = L.fogNear * (LOOK1 ? 1.6 : 1); scene.fog.far = L.fogFar * (LOOK1 ? 1.6 : 1);
   skyU.top.value.set(L.skyTop); skyU.hor.value.set(L.skyHor); skyU.sunCol.value.set(L.sunDisc || '#000'); skyU.sunSize.value = L.sunSize || 0;
-  inkU.sat.value = L.sat; inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
+  inkU.sat.value = L.sat * (LOOK1 ? 1.06 : 1); inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
   inkU.ao.value = L.ao ?? 0.7; inkU.aoR.value = L.aoR ?? 1.35; inkU.shTint.value.set(L.shadowTint || '#5d4a7a'); inkU.shAmt.value = L.shadowAmt ?? 0.22;
   if (WORLD.onLight) WORLD.onLight(L, f);
   // characters are lit by the scene (2026-11-30): the flat cards take a soft tint from the sun and sky colours of the mood
@@ -320,6 +344,7 @@ function drawFrame(f, C, target) {
   camera.fov = C.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
   const W_ = worldAt(f); WORLD.state(W_, f);
   placeSun(L, new THREE.Vector3(...(C.shadowAt || C.look)));
+  if (!plate.parent) scene.add(plate); placePlate(f);
   const CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;   // v5 characters are drawn on their card first, then scaled up (cards that are not characters keep their size)
   const ACT = actorsAt(f, T).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
   const MK = STORY.MARKS === false ? [] : marksFor(ACT, (k) => (f - k >= 0 ? actorsAt(f - k, T) : []), camera, f);   // automatic cartoon marks (marks.js)
@@ -336,7 +361,7 @@ function drawFrame(f, C, target) {
   if (window.DEBUG_ND) { const dm = new THREE.MeshBasicMaterial({ map: rtNd.texture }); const ds = fs(dm); renderer.setRenderTarget(null); renderer.render(ds, fsCam); return false; }
   // ink + grade
   const D = dofAt(f);
-  inkU.px.value = 2.5; inkU.flash.value = window.DEBUG_E ? -1 : Math.max(C.flash || 0, FXO.flash || 0); inkU.vig.value = L.vig ?? 0.22;
+  inkU.px.value = LOOK1 ? 3.1 : 2.5; inkU.farK.value = LOOK1 ? 0.88 : 0.62; inkU.flash.value = window.DEBUG_E ? -1 : Math.max(C.flash || 0, FXO.flash || 0); inkU.vig.value = (L.vig ?? 0.22) * (LOOK1 ? 0.6 : 1);
   renderer.setRenderTarget(rtInk); renderer.render(inkScene, fsCam);
   // lens
   dofU.focus.value = D.focus; dofU.cinf.value = D.cinf; dofU.near.value = D.near ?? 1;
