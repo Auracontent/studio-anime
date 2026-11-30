@@ -225,20 +225,27 @@ const BLUSH = "#ff8f8f";
 const mopHair = (p, O, H, cx, hc, light, ow, u, facing) => {
   const col = O.hair || "#3a2418", dk = mul(col, [0.62, 0.6, 0.7]), hi = mix(col, "#ffffff", 0.32), f = facing || 0, a = H.a, b = H.b, L = [];
   const lobe = (x, y, rx, ry) => L.push(ellPts(cx + x * a, hc + y * b, rx * a, ry * b, 0, 360, 0, 28));
-  if (O.mop === "quiff") { const d = f || 1; lobe(0, -0.6, 0.98, 0.42);                         // cap of hair
-    L.push([[cx - 0.95 * a, hc - 0.45 * b], [cx - 0.7 * d * a, hc - 1.0 * b], [cx - 0.1 * d * a, hc - 1.32 * b], [cx + 0.45 * d * a, hc - 1.42 * b], [cx + 0.85 * d * a, hc - 1.22 * b],
-      [cx + 0.7 * d * a, hc - 1.0 * b], [cx + 0.98 * d * a, hc - 0.72 * b], [cx + 0.95 * a, hc - 0.45 * b]].map(([x, y]) => [x, y]));   // tall front wave
+  if (O.mop === "quiff") { const d = f || 1; lobe(0, -0.8, 0.98, 0.34);                         // cap of hair
+    L.push([[cx - 0.9 * a, hc - 0.66 * b], [cx - 0.7 * d * a, hc - 1.0 * b], [cx - 0.1 * d * a, hc - 1.32 * b], [cx + 0.45 * d * a, hc - 1.42 * b], [cx + 0.85 * d * a, hc - 1.22 * b],
+      [cx + 0.7 * d * a, hc - 1.0 * b], [cx + 0.98 * d * a, hc - 0.78 * b], [cx + 0.9 * a, hc - 0.66 * b]].map(([x, y]) => [x, y]));   // tall front wave
     lobe(0.62 * d, -1.18, 0.28, 0.2); }
   else if (O.mop === "spiky") { for (let i = 0; i <= 7; i++) { const t = i / 7, an = Math.PI * (1.06 + 0.88 * t), r0 = 0.9, r1 = 1.28;
       L.push([[cx + Math.cos(an - 0.13) * r0 * a, hc + Math.sin(an - 0.13) * r0 * b - 0.1 * b], [cx + Math.cos(an) * r1 * a, hc + Math.sin(an) * r1 * b - 0.12 * b], [cx + Math.cos(an + 0.13) * r0 * a, hc + Math.sin(an + 0.13) * r0 * b - 0.1 * b]]); }
     lobe(0, -0.55, 0.86, 0.42); }
   else { for (let i = 0; i <= 8; i++) { const t = i / 8, an = Math.PI * (1.02 + 0.96 * t); lobe(Math.cos(an) * 0.98, Math.sin(an) * 0.95 - 0.06, 0.26, 0.24); }
-    for (let i = 0; i < 4; i++) lobe(-0.5 + i * 0.33 + 0.08 * f, -0.5 + (i % 2) * 0.06, 0.2, 0.18);   // fringe
-    lobe(0, -0.72, 0.8, 0.36); }
+    for (let i = 0; i < 4; i++) lobe(-0.5 + i * 0.33 + 0.08 * f, -0.66 + (i % 2) * 0.05, 0.2, 0.16);   // fringe
+    lobe(0, -0.82, 0.8, 0.32); }
   for (const l of L) p.poly(l, null, ow * 2);                      // outer ink (inner strokes get covered next)
   for (const l of L) p.shadedFill(l, col, dk, light, a, 0.4);
-  p.g.save(); p.g.globalAlpha = 0.8;
-  for (let i = -2; i <= 2; i++) p.stroke(ellPts(cx + i * 0.26 * a + 0.1 * a * f, hc - 0.72 * b, 0.16 * a, 0.2 * b, 200, 290, 0, 10), 2.2 * u, hi);
+  if (O.mop !== "spiky") for (let i = 0; i < 3; i++) {   // three separate locks falling on the forehead
+    const x = cx + (-0.42 + i * 0.4 + 0.08 * f) * a, y = hc - 0.62 * b, w = 0.2 * a, tip = [x + (0.1 + 0.05 * f) * a, hc - (0.36 + 0.05 * (i % 2)) * b];
+    const s1 = curve([x - w, y], [x - 0.02 * a, y + 0.14 * b], tip, 8), s2 = curve(tip, [x + 0.12 * a, y + 0.08 * b], [x + w, y], 8);
+    p.shadedFill(s1.concat(s2), col, dk, light, a, 0.4); p.stroke(s1, ow * 0.6); p.stroke(s2, ow * 0.6);   // ink on the two lower edges only
+  }
+  const sc = mix(col, dk, 0.55);
+  for (let i = -1; i <= 1; i++) p.stroke(curve([cx + i * 0.36 * a, hc - 1.0 * b], [cx + i * 0.4 * a + 0.14 * a, hc - 0.85 * b], [cx + i * 0.34 * a + 0.06 * a, hc - 0.66 * b]), 1.4 * u, sc);   // strands
+  p.g.save(); p.g.globalAlpha = 0.75;
+  for (let i = -1; i <= 1; i++) p.stroke(ellPts(cx + i * 0.3 * a + 0.1 * a * f, hc - 0.78 * b, 0.14 * a, 0.16 * b, 200, 290, 0, 10), 2.2 * u, hi);
   p.g.restore();
 };
 const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false, v4 = false, v5 = false) => {
@@ -453,8 +460,8 @@ export const romanFront = (p, key, opts = {}) => {
       continue;
     }
     const ph = Math.PI * 2 * (step + (side > 0 ? 0.5 : 0)), up = Math.max(0, Math.sin(ph)) * (run ? 62 : 30) * (step ? 1 : 0);
-    const hx = cx + side * (V5 ? 11 : 16) * u, fx = cx + side * (V5 ? 16 : 22) * u + (run && step ? Math.cos(ph) * 26 * u : 0), fy = sole - 4 * u - up;   // run: long strides, feet swing forward and back
-    p.stroke(curve([hx, hipY], [(hx + fx) / 2 + side * 2 * u, (hipY + fy) / 2], [fx, fy]), (V2 ? 4.2 : 5.8) * u * thinK * limbK, legCol);
+    const hx = cx + side * (V5 ? 11 : 16) * u, fx = cx + side * (V5 ? 16 : 22) * u, knee = V5 ? 5 : 2 + (run && step ? Math.cos(ph) * 26 * u : 0), fy = sole - 4 * u - up;   // run: long strides, feet swing forward and back
+    p.stroke(curve([hx, hipY], [(hx + fx) / 2 + side * knee * u, (hipY + fy) / 2], [fx, fy]), (V2 ? 4.2 : 5.8) * u * thinK * limbK, legCol);
     const sandal = O.helmet ? LEATHER : "#5a3b2a";
     const fw = V4 ? 5.2 * u : 7.5 * u, fl = V4 ? 9 : 13;   // v4: small dark feet
     p.stroke([[fx - side * 3 * u, fy], [fx + side * fl * u, fy + 0.5 * u]], fw + 3, INK);
@@ -496,10 +503,14 @@ export const romanFront = (p, key, opts = {}) => {
       case "fist": return { pts: [s, [X(18), s[1] - 0.05 * HH], [X(12), s[1] - 0.52 * HH]], front: false, fist: true };
       case "show": return { pts: [s, [X(16), s[1] + 0.2 * HH], [tcx + side * 0.75 * T.a, s[1] - 0.05 * HH]], front: true };
       case "knuckles": return { pts: [s, [X(10), s[1] + 0.3 * HH], [X(16), torsoBot + 0.12 * HH]], front: false, fist: true };
-      default: return { pts: [s, [X(4), s[1] + 0.48 * HH], [X(3), chin + 1.04 * HH]], front: false };
+      default: return V5 ? { pts: [s, [X(12), s[1] + 0.42 * HH], [X(5), chin + 0.98 * HH]], front: false }   // v5: relaxed arm, the elbow bends out
+        : { pts: [s, [X(4), s[1] + 0.48 * HH], [X(3), chin + 1.04 * HH]], front: false };
     }
   };
-  const arms = [{ ...arm(-1, L), side: -1, hold: opts.holdL }, { ...arm(1, R), side: 1, hold: opts.holdR }];
+  // smooth pose changes (motion.js posesAt): opts.Lfrom / Rfrom = previous pose, Lk / Rk = progress (can overshoot past 1)
+  const armB = (side, to, from, k) => { const B = arm(side, to); if (!from || from === to || k === undefined || k === 1) return B;
+    const A = arm(side, from); return { ...B, pts: B.pts.map((q, j) => [A.pts[j][0] + (q[0] - A.pts[j][0]) * k, A.pts[j][1] + (q[1] - A.pts[j][1]) * k]) }; };
+  const arms = [{ ...armB(-1, L, opts.Lfrom, opts.Lk), side: -1, hold: opts.holdL }, { ...armB(1, R, opts.Rfrom, opts.Rk), side: 1, hold: opts.holdR }];
   const drawArm = (a) => {
     p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), (V2 ? 3.9 : 5.2) * u * thinK * limbK, armCol);
     if (O.cuffs) { const [x1, y1] = a.pts[1], [x2, y2] = a.pts[2], cxx = x1 + (x2 - x1) * 0.8, cyy = y1 + (y2 - y1) * 0.8; p.dot(cxx, cyy, 4.6 * u, O.cuffs); }   // coloured cuffs
@@ -550,6 +561,9 @@ export const romanFront = (p, key, opts = {}) => {
       for (let i = -2; i <= 2; i++) p.dot(tcx + i * 0.3 * T.a, torsoBot - 0.2 * HH, 2.4 * u, BRASS);
       if (old) for (let i = 0; i < 5; i++) p.ell(tcx + Math.sin(i * 1.7) * 0.7 * T.a, top + (bot - top) * ((i * 0.31) % 1), 6 * u, 3 * u, "#8a4b22", 0);
     } else {
+      if (V5) { const fc = mul(O.tunic, [0.62, 0.62, 0.74]);   // v5: a few cloth folds (armpits, hem)
+        for (const sd of [-1, 1]) p.stroke(curve([tcx + sd * 0.78 * T.a, chin + 0.24 * HH], [tcx + sd * 0.56 * T.a, chin + 0.38 * HH], [tcx + sd * 0.64 * T.a, chin + 0.54 * HH]), 1.8 * u, fc);
+        p.stroke(curve([tcx - 0.34 * T.a, torsoBot - 0.06 * HH], [tcx - 0.12 * T.a, torsoBot - 0.15 * HH], [tcx + 0.06 * T.a, torsoBot - 0.05 * HH]), 1.6 * u, fc); }
       if (O.pattern) { // fabric pattern under everything else: 'stripes' (horizontal), 'vstripes', 'checks', 'dots'
         const pc = O.patternCol || mix(O.tunic, INK, 0.28), top = chin - 0.3 * HH, bot = torsoBot + 0.1 * HH, L0 = tcx - 1.3 * T.a, R0 = tcx + 1.3 * T.a, st = 0.11 * HH;
         if (O.pattern === "stripes" || O.pattern === "checks") for (let y = top; y < bot; y += st * 2) p.poly([[L0, y], [R0, y], [R0, y + st], [L0, y + st]], pc, 0);

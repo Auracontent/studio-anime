@@ -68,6 +68,14 @@ export const frameOn = (at, { headW = 0.30, yaw = 0, fov = 40, frameY = 0.38, s 
   // dist: camera-to-subject distance, to feed dofAt ({ focus: cam.dist }) so the subject stays sharp
   return { pos: [at[0] + dh * Math.sin(a), HC + lift + up, at[2] + dh * Math.cos(a)], look: [at[0], HC - (0.5 - frameY) * Hv * Math.cos(e), at[2]], fov, roll: dutch, dist: d };
 };
+/** Arm poses that change smoothly instead of jumping: keys = [[f, L, R], ...] (L / R pose names, from frame f).
+ *  Returns { L, R, Lfrom, Rfrom, Lk, Rk } to spread into the actor options; each change takes n frames (default 7) with a small overshoot.
+ *  Example: life(f, 3, { ...posesAt([[0, 'hip', 'point'], [96, 'head', 'head'], [150, 'shrug', 'shrug']], f), expr }) */
+export const posesAt = (keys, f, n = 7) => {
+  let i = 0; for (let j = 0; j < keys.length; j++) if (keys[j][0] <= f) i = j;
+  const [f0, L, R] = keys[i], prev = keys[i - 1], t = clamp((f - f0) / n), k = t >= 1 ? 1 : Math.round(M.back(t, 2.2) * 20) / 20;   // quantised: fewer card redraws
+  return t >= 1 || !prev ? { L, R } : { L, R, Lfrom: prev[1], Rfrom: prev[2], Lk: k, Rk: k };
+};
 /** Two characters in one medium shot: frames their midpoint with each head ~headW wide. */
 export const frameTwo = (a, b, o = {}) => frameOn([(a[0] + b[0]) / 2, Math.min(a[1] || 0, b[1] || 0), (a[2] + b[2]) / 2], { headW: 0.26, frameY: 0.4, ...o });
 

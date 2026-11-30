@@ -64,7 +64,12 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   **Grandes mains** (moufles couleur visage, contour, pouce) et **personnages 20 % plus grands** dans le monde (`T.CAST.scale` = `BODY.scale` = 1.2 ;
   le moteur agrandit seul les cartes dessinées avec `romanFront`, `frameOn` en tient compte).
   **Cheveux en volume** pour les personnages sans chapeau : `mop: 'mop' | 'quiff' | 'spiky'` avec `hair: '<couleur>'`.
-  **Gros plans plus serrés** : `headW` 0.36-0.42 sur une réaction ou une réplique, 0.22-0.24 pour un plan à deux. Retour à v4 : `T.CAST.v5 = false` (et `BODY` de motion.js).
+  **Gros plans plus serrés** : `headW` 0.36-0.42 sur une réaction ou une réplique, 0.22-0.24 pour un plan à deux.
+  **Au moins un très gros plan par vidéo** (`headW` 0.55-0.65, la tête remplit l'écran) sur la réplique du moqueur ou sa tête au résultat.
+  **Poses souples** : `...posesAt([[f, L, R], ...], f)` (motion.js) dans les options d'un acteur : les bras passent d'une pose à l'autre en 7 images
+  avec un léger rebond, au lieu de sauter. Les bras au repos plient le coude, les genoux plient un peu.
+  **Volume** : mèches sur le front et traits de cheveux (`mop`), plis du vêtement (aisselles, bas), ombre douce d'un côté.
+  **Modèles 3D « peints »** par défaut (ombrage en 4 tons et grain de pinceau) ; `MK.put(..., { flat: true })` pour l'aspect lisse d'origine. Retour à v4 : `T.CAST.v5 = false` (et `BODY` de motion.js).
   Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),
   `T.CAST.v4 = false` (traits plus épais), `T.CAST.v3 = false` + `BODY.v3 = false` (ancien corps). Les personnages sont **éclairés par la scène**
   (le moteur teinte les cartes avec la lumière de l'ambiance ; `tint` d'un acteur la remplace, `export const CARD_LIGHT = false` la coupe).
