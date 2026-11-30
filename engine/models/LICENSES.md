@@ -16,3 +16,11 @@ Les fichiers ont été regroupés (un `.glb` par pack, un nœud par modèle), mi
 avec `tools/models_pack.mjs`. Pour ajouter un pack : n'utiliser que des modèles **CC0** (ou une licence qui autorise l'usage commercial
 sans condition), le packer avec `node tools/models_pack.mjs <dossier gltf> engine/models/<nom>.glb 0.85`, l'ajouter dans `PACKS`
 de `engine/models.js`, compléter ce tableau et regénérer le catalogue (voir `CATALOGUE.md`).
+
+Ajout du 30/11/2026 :
+
+| Fichier | Pack d'origine | Source |
+| --- | --- | --- |
+| `campagne.glb` | KayKit : Medieval Hexagon Pack 1.0 (décor nature, accessoires, bâtiments bleus et neutres ; sans les tuiles hexagonales) | https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+
+Licence CC0 (fichier LICENSE.txt du pack : « Creative Commons Zero, CC0 »). Échelle du pack × 4,5 (les modèles d'origine sont des miniatures de plateau).

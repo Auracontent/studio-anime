@@ -100,6 +100,26 @@ scene.fog = new THREE.Fog('#ffffff', 40, 600);
 const world = new THREE.Group(); scene.add(world);
 const ctx = { THREE, T, P, scene, world, camera, M, add, box, tbox, uvScale, texM, toon, grad, waterNd, ndMat, cardNd, rx, NOINK };
 const WORLD = await buildWorld(ctx);
+
+// ---------- painted plates (2.5D): a painted background image behind the characters instead of the 3D set ----------
+// story.js: export const PLATES = ['fonds/etang_a.jpg', ...] (files in episodes/<slug>/web/, made by tools/fonds.py) and
+// export const plateAt = (f) => ({ src: 'fonds/etang_a.jpg', zoom: 1.03, dx: 0, dy: 0, keepWorld: false }) or null.
+// The plate fills the frame (cover), stays fixed to the camera (zoom / dx / dy = a slow push or pan in the painting);
+// the 3D set is hidden unless keepWorld (the characters, their contact shadows, marks and fx3d stay).
+const plateTex = {};
+for (const src of STORY.PLATES || []) { try { const t = await new THREE.TextureLoader().loadAsync('/episode/' + src); t.colorSpace = THREE.SRGBColorSpace; plateTex[src] = t; } catch (e) { console.log('plate missing: ' + src); } }
+const plate = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ depthWrite: false, depthTest: false, fog: false, toneMapped: false }));
+plate.userData.sky = true; plate.renderOrder = -10; plate.visible = false; plate.frustumCulled = false;
+const placePlate = (f) => {
+  const P = STORY.plateAt ? STORY.plateAt(f) : null, tex = P && plateTex[P.src], on = !!tex;
+  plate.visible = on; world.visible = !on || !!P.keepWorld; sky.visible = !on;
+  if (!on) return;
+  if (plate.material.map !== tex) { plate.material.map = tex; plate.material.needsUpdate = true; }
+  const d = 900, h = 2 * d * Math.tan((camera.fov * Math.PI) / 360), w = h * camera.aspect, ia = tex.image.width / tex.image.height, z = P.zoom ?? 1;
+  let pw = w, ph = w / ia; if (ph < h) { ph = h; pw = h * ia; }
+  plate.scale.set(pw * z, ph * z, 1); plate.quaternion.copy(camera.quaternion);
+  plate.position.set((P.dx || 0) * w, (P.dy || 0) * h, -d).applyQuaternion(camera.quaternion).add(camera.position);
+};
 const clouds = WORLD.clouds || [];
 const FX3D = createFX3D({ ...ctx, H });
 // ---------- cards ----------
@@ -320,6 +340,7 @@ function drawFrame(f, C, target) {
   camera.fov = C.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
   const W_ = worldAt(f); WORLD.state(W_, f);
   placeSun(L, new THREE.Vector3(...(C.shadowAt || C.look)));
+  if (!plate.parent) scene.add(plate); placePlate(f);
   const CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;   // v5 characters are drawn on their card first, then scaled up (cards that are not characters keep their size)
   const ACT = actorsAt(f, T).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
   const MK = STORY.MARKS === false ? [] : marksFor(ACT, (k) => (f - k >= 0 ? actorsAt(f - k, T) : []), camera, f);   // automatic cartoon marks (marks.js)

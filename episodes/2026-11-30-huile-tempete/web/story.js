@@ -45,7 +45,7 @@ const HKH = (f) => handPos(f, FR, 0.5, 1.25, -1.0);          // la main qui tien
 const IMPACT_AT = (f) => { const h = HKH(f); return [h[0], h[2]]; };
 
 // ---------- l'étang : eau (fx3d) ----------
-const PONDSEA = { y: POND.y, size: 52, col: '#3f98ae', deep: '#1f5a7a', foam: '#f2fafc', foamAmt: 0.12, oil: '#ffd04a' };
+const PONDSEA = { within: { c: POND.c, rx: POND.rx + 0.4, rz: POND.rz + 0.4 }, y: POND.y, size: 52, col: '#3f98ae', deep: '#1f5a7a', foam: '#f2fafc', foamAmt: 0.12, oil: '#ffd04a' };
 export const envAt = (f) => {
   const l = locAt(f), S = shotAt(f), o = { motes: 0.12, wind: [5, 0] };
   if (l === 'voilier') {
