@@ -5,7 +5,9 @@
 // story.js may export   envAt(f) => ({ ... })   with any of these keys (all optional):
 //   rain:   0..1          density of rain streaks around the camera          wind: [x, z]  m/s, slants rain / snow / smoke
 //   snow:   0..1          falling flakes around the camera                   motes: 0..1   floating dust in the light (interiors, sunbeams)
-//   sea:    { y, amp, col, deep, foam, size }   animated waves (amp in m: 0.15 calm, 0.6 rough, 1.2 storm) — hide the set's flat water
+//   sea:    { y, amp, col, deep, foam, size, chop, calm, oil }   animated waves (amp in m: 0.15 calm, 0.6 rough, 1.2 storm) — hide the set's flat water
+//           chop: 0..1 small fast ripples on top of the waves (a pond in the wind) ; calm: [{ at:[x,z], r, soft, left }] zones where the water goes flat
+//           (an oil film, a ship's wake: radius r, soft edge `soft`, `left` = remaining amplitude 0..1, default 0.04) ; oil: tint of the calm zones ('#e8b830')
 //   lightning: [f0, f1, ...]  frames of strikes: white flash + brighter sky for ~8 frames
 //   sparks: [{ at:[x,y,z], f0, f1, rate, col, speed, size }]   bright particles shot upward, falling with gravity
 //   embers: [{ at, f0, f1, rate, col }]                          slow rising glowing dots (fire, forge, torches)
@@ -87,7 +89,7 @@ export function createFX3D(ctx) {
   const seaFar = new THREE.Mesh(new THREE.PlaneGeometry(6000, 6000), new THREE.MeshToonMaterial({ gradientMap: ctx.grad, color: '#2f8ea8' }));
   seaFar.rotation.x = -Math.PI / 2; seaFar.userData.nd = waterNd; seaFar.visible = false; root.add(seaFar);
 
-  const cA = new THREE.Color(), cB = new THREE.Color(), cF = new THREE.Color(), tmp = new THREE.Vector3(), right = new THREE.Vector3();
+  const cO = new THREE.Color(), cA = new THREE.Color(), cB = new THREE.Color(), cF = new THREE.Color(), tmp = new THREE.Vector3(), right = new THREE.Vector3();
   let flashOut = 0;
 
   function update(E, f, camera) {
@@ -142,15 +144,20 @@ export function createFX3D(ctx) {
     if (S) {
       const size = S.size ?? 160, step = size / SEG, ox = Math.round(cp.x / step) * step, oz = Math.round(cp.z / step) * step, amp = S.amp ?? 0.3;
       sea.position.set(ox, S.y ?? -0.8, oz); sea.scale.set(size, 1, size); seaFar.position.set(cp.x, (S.y ?? -0.8) - Math.max(0.6, amp * 1.4), cp.z);
+      const CZ = S.calm || [], chop = S.chop || 0, oilC = S.oil ? cO.set(S.oil) : null;
       cA.set(S.col || '#2f9ab4'); cB.set(S.deep || '#1d5f80'); cF.set(S.foam || '#f2fbff'); seaFar.material.color.copy(cB);
       const P = SEA.attributes.position;
       for (let i = 0; i < P.count; i++) {
         const lx = P.getX(i), lz = P.getZ(i), wx = ox + lx * size, wz = oz + lz * size;
-        const edge = Math.min(1, (0.5 - Math.max(Math.abs(lx), Math.abs(lz))) * 8), y = wave(wx, wz, t, amp) * edge;
+        let m = 1; for (const c of CZ) { const d = Math.hypot(wx - c.at[0], wz - c.at[1]), so = c.soft ?? 0.8, k = Math.min(1, Math.max(0, (d - (c.r - so)) / so)), kk = k * k * (3 - 2 * k); m = Math.min(m, (c.left ?? 0.04) + (1 - (c.left ?? 0.04)) * kk); }
+        const edge = Math.min(1, (0.5 - Math.max(Math.abs(lx), Math.abs(lz))) * 8), y = (wave(wx, wz, t, amp) + chop * 0.16 * Math.max(amp, 0.25) * (Math.sin(wx * 2.9 + t * 4.1 + Math.sin(wz * 1.3) * 1.5) * 0.6 + Math.sin(wz * 3.7 - t * 3.3 + wx * 0.9) * 0.45 + Math.sin((wx + wz) * 5.3 + t * 6.2) * 0.25)) * edge * m;
         P.setY(i, y);  // the plane is scaled in x/z only, so y stays in metres
         const crest = Math.max(0, y / Math.max(amp, 1e-3) - 0.45) * 2.2, k = 0.5 + 0.5 * (y / Math.max(amp, 1e-3));
-        const r = cB.r + (cA.r - cB.r) * k, g = cB.g + (cA.g - cB.g) * k, bl = cB.b + (cA.b - cB.b) * k, fo = Math.min(1, crest * (S.foamAmt ?? 1));
-        seaCol[i * 3] = r + (cF.r - r) * fo; seaCol[i * 3 + 1] = g + (cF.g - g) * fo; seaCol[i * 3 + 2] = bl + (cF.b - bl) * fo;
+        let r = cB.r + (cA.r - cB.r) * k, g = cB.g + (cA.g - cB.g) * k, bl = cB.b + (cA.b - cB.b) * k; const fo = Math.min(1, crest * (S.foamAmt ?? 1));
+        r += (cF.r - r) * fo; g += (cF.g - g) * fo; bl += (cF.b - bl) * fo;
+        if (oilC && m < 0.9) { const o = (1 - m) * 0.34, a = wx * 0.9 + wz * 0.7 + t * 0.4, sa = 0.5 + 0.5 * Math.sin(a), sb = 0.5 + 0.5 * Math.sin(a + 2.1);   // film d'huile : or irisé
+          r += (oilC.r * (0.9 + 0.1 * sa) - r) * o; g += (oilC.g * (0.82 + 0.18 * sb) - g) * o; bl += (oilC.b * (0.7 + 0.5 * sa * sb) - bl) * o; r *= 1.06; g *= 1.06; bl *= 1.04; }
+        seaCol[i * 3] = r; seaCol[i * 3 + 1] = g; seaCol[i * 3 + 2] = bl;
       }
       P.needsUpdate = true; SEA.attributes.color.needsUpdate = true; SEA.computeVertexNormals();
     }

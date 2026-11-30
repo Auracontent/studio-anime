@@ -1,0 +1,354 @@
+{
+ "duration": 73.110583,
+ "frames30": 2193,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.0854583
+  ],
+  [
+   0.279,
+   2.595292
+  ],
+  [
+   3.157042,
+   4.137125
+  ],
+  [
+   5.008875,
+   5.861042
+  ],
+  [
+   6.094958,
+   6.786667
+  ],
+  [
+   7.11525,
+   7.257
+  ],
+  [
+   7.499625,
+   9.487042
+  ],
+  [
+   9.949792,
+   11.696917
+  ],
+  [
+   12.77925,
+   13.583625
+  ],
+  [
+   13.936333,
+   15.288833
+  ],
+  [
+   15.563667,
+   17.054333
+  ],
+  [
+   17.923,
+   18.859
+  ],
+  [
+   19.754417,
+   21.371125
+  ],
+  [
+   22.037375,
+   23.06675
+  ],
+  [
+   23.225583,
+   24.31925
+  ],
+  [
+   24.552292,
+   25.226167
+  ],
+  [
+   25.947167,
+   27.633958
+  ],
+  [
+   28.318958,
+   28.489167
+  ],
+  [
+   28.794583,
+   29.988583
+  ],
+  [
+   30.800917,
+   32.60825
+  ],
+  [
+   33.631667,
+   35.578458
+  ],
+  [
+   36.662958,
+   37.666125
+  ],
+  [
+   37.826167,
+   38.316417
+  ],
+  [
+   39.262083,
+   40.439458
+  ],
+  [
+   41.457542,
+   43.547708
+  ],
+  [
+   44.878333,
+   45.0965
+  ],
+  [
+   45.70675,
+   47.082875
+  ],
+  [
+   47.612875,
+   49.208125
+  ],
+  [
+   49.570583,
+   50.895333
+  ],
+  [
+   51.809458,
+   53.578875
+  ],
+  [
+   54.424167,
+   54.54
+  ],
+  [
+   54.66125,
+   57.189208
+  ],
+  [
+   57.86075,
+   58.384417
+  ],
+  [
+   58.888875,
+   59.416667
+  ],
+  [
+   60.499083,
+   61.660625
+  ],
+  [
+   62.472667,
+   63.842542
+  ],
+  [
+   64.157917,
+   64.817583
+  ],
+  [
+   65.389375,
+   66.328792
+  ],
+  [
+   67.687125,
+   68.653208
+  ],
+  [
+   69.298333,
+   72.446958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme verse une cuill\u00e8re d'huile sur un \u00e9tang agit\u00e9,",
+   "s": 0.0,
+   "e": 2.52
+  },
+  {
+   "text": "et les vagues s'\u00e9teignent.",
+   "s": 2.52,
+   "e": 4.68
+  },
+  {
+   "text": "Nous sommes pr\u00e8s de Londres,",
+   "s": 4.68,
+   "e": 5.84
+  },
+  {
+   "text": "un jour de grand vent.",
+   "s": 6.04,
+   "e": 6.76
+  },
+  {
+   "text": "Benjamin Franklin tient une petite fiole.",
+   "s": 7.46,
+   "e": 9.9
+  },
+  {
+   "text": "Il veut calmer deux mille m\u00e8tres carr\u00e9s d'eau.",
+   "s": 9.9,
+   "e": 12.66
+  },
+  {
+   "text": "Les savants ricanent :",
+   "s": 12.66,
+   "e": 13.92
+  },
+  {
+   "text": "\u00ab Une cuill\u00e8re contre la mer ?",
+   "s": 13.92,
+   "e": 15.48
+  },
+  {
+   "text": "Les marins racontent n'importe quoi !",
+   "s": 15.48,
+   "e": 17.38
+  },
+  {
+   "text": "\u00bb Franklin ne r\u00e9pond pas.",
+   "s": 17.38,
+   "e": 18.84
+  },
+  {
+   "text": "Il se souvient d'un voyage en bateau.",
+   "s": 19.9,
+   "e": 21.36
+  },
+  {
+   "text": "Derri\u00e8re certains navires,",
+   "s": 22.02,
+   "e": 22.84
+  },
+  {
+   "text": "le sillage restait lisse,",
+   "s": 23.24,
+   "e": 24.28
+  },
+  {
+   "text": "comme repass\u00e9.",
+   "s": 24.48,
+   "e": 25.22
+  },
+  {
+   "text": "Les cuisiniers y avaient jet\u00e9 de l'eau grasse.",
+   "s": 25.96,
+   "e": 28.46
+  },
+  {
+   "text": "Il verse l'huile du c\u00f4t\u00e9 du vent.",
+   "s": 28.46,
+   "e": 29.98
+  },
+  {
+   "text": "Elle s'\u00e9tale en un voile qui avance sur l'eau.",
+   "s": 30.76,
+   "e": 33.54
+  },
+  {
+   "text": "Les savants rient plus fort :",
+   "s": 33.54,
+   "e": 34.61
+  },
+  {
+   "text": "\u00ab \u00c7a ne durera pas !",
+   "s": 34.61,
+   "e": 36.09
+  },
+  {
+   "text": "\u00bb Les petites rides disparaissent une \u00e0 une.",
+   "s": 36.09,
+   "e": 38.24
+  },
+  {
+   "text": "Le calme gagne l'\u00e9tang.",
+   "s": 39.16,
+   "e": 41.44
+  },
+  {
+   "text": "Un savant parie son chapeau que \u00e7a s'arr\u00eatera avant la berge.",
+   "s": 41.44,
+   "e": 43.54
+  },
+  {
+   "text": "Tu vois,",
+   "s": 44.74,
+   "e": 45.06
+  },
+  {
+   "text": "le vent ne pousse pas une eau lisse.",
+   "s": 45.74,
+   "e": 46.92
+  },
+  {
+   "text": "Il lui faut de petites rides pour s'accrocher,",
+   "s": 47.58,
+   "e": 49.52
+  },
+  {
+   "text": "comme tes doigts sur une nappe froiss\u00e9e.",
+   "s": 49.52,
+   "e": 51.64
+  },
+  {
+   "text": "Ces rides grossissent et deviennent des vagues.",
+   "s": 51.64,
+   "e": 53.52
+  },
+  {
+   "text": "L'huile forme un film si fin qu'il \u00e9touffe les rides.",
+   "s": 53.52,
+   "e": 57.16
+  },
+  {
+   "text": "Sans prise,",
+   "s": 57.7,
+   "e": 58.24
+  },
+  {
+   "text": "le vent glisse.",
+   "s": 58.9,
+   "e": 59.38
+  },
+  {
+   "text": "Le calme atteint l'autre rive.",
+   "s": 60.32,
+   "e": 61.62
+  },
+  {
+   "text": "Le savant se penche sur l'eau plate,",
+   "s": 62.52,
+   "e": 63.68
+  },
+  {
+   "text": "bouche ouverte,",
+   "s": 63.68,
+   "e": 65.24
+  },
+  {
+   "text": "et son chapeau tombe dedans.",
+   "s": 65.24,
+   "e": 66.32
+  },
+  {
+   "text": "Les marins avaient raison.",
+   "s": 67.72,
+   "e": 68.56
+  },
+  {
+   "text": "Au vingti\u00e8me si\u00e8cle,",
+   "s": 69.38,
+   "e": 70.14
+  },
+  {
+   "text": "des canots de sauvetage embarquaient encore des sacs d'huile.",
+   "s": 70.56,
+   "e": 72.42
+  }
+ ]
+}
