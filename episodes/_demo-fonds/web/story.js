@@ -10,7 +10,7 @@ const JY = 0.155, FR = [0.2, JY, -5.55], SV1 = [1.05, JY, -4.45];
 const CAMS = [{ f: 0, ...frameTwo(FR, SV1, { headW: 0.24, yaw: 4, low: 4 }) }];
 export const camAt = (f) => calm(CAMS, f % 60);
 export const dofAt = (f) => ({ focus: camAt(f).dist ?? 5, cinf: 2 });
-export const PLATES = ['fonds/etang_a.jpg', 'fonds/etang_b.jpg'];
+export const PLATES = ['fonds/etang_a.jpg'];
 export const plateAt = (f) => (f >= 60 ? { src: 'fonds/etang_a.jpg', zoom: 1 + 0.0006 * (f - 60) } : null);
 export const worldAt = () => ({ wind: 1, lampes: 1 });
 export const envAt = (f) => (f >= 60 ? { motes: 0.1 } : { motes: 0.1, sea: { y: -0.3, size: 52, amp: 0.2, chop: 0.6, col: '#3f98ae', deep: '#1f5a7a', foam: '#f2fafc', foamAmt: 0.1, within: { c: [0, -9], rx: 12.4, rz: 6.9 } } });
