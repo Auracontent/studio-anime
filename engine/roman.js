@@ -204,15 +204,25 @@ const headgear = (p, kind, O, H, cx, hc, light, ow, u) => {
 
 // ---------------- Cast v2 (Pourkoipa): bigger head, real eyes, thick brows, bigger mouth, props in hand ----------------
 // Episodes can switch back to the original look with T.CAST.v2 = false (in setupCast).
-export const CAST = { v2: true };
+// Cast v3 (2026-11-30, closer to the reference look without copying it): longer stick legs and a slightly smaller head
+// (~3.1 head-heights tall instead of 2.9), thinner limbs, glossy black "bead" eyes instead of white googly eyes, thinner outline.
+// Pourkoipa identity kept: skin-coloured faces, thick brows, rosy cheeks, plum ink, colourful costumes.
+// Old look: T.CAST.v3 = false in setupCast (and BODY.v3 = false from motion.js, so frameOn aims at the right head height).
+export const CAST = { v2: true, v3: true };
+export const BODY3 = { head: 0.93, legs: 1.26, torso: 0.86 };
 const BLUSH = "#ff8f8f";
-const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false) => {
+const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false) => {
   const u = W / 100, F = FACE[expr] || FACE.neutral, fx = cx + 6 * u * facing, ey = cy - 2 * u;
   for (const side of [-1, 1]) {
     const ex = (F.eye[0] === "shock" ? 18 : 17) * u, x = fx + side * ex;
     const kind = eyeKind(F.eye[(facing ? side === facing : side > 0) ? 1 : 0], lid);
     const open = kind === "dot" || kind === "small" || kind === "lid" || kind === "slit" || kind === "shock" || kind === "shockHalf" || kind === "heavy";
-    if (open) {
+    if (open && v3 && kind !== "shock" && kind !== "shockHalf") {   // bead eyes: glossy black ovals, eyelids in skin colour
+      const rx = (kind === "small" ? 5.2 : 6.6) * u, ry = (kind === "small" ? 7 : 9.2) * u, bx = x + look * 3 * u, sc = ellPts(bx, ey + 1 * u, rx, ry, 0, 360, 0, 32);
+      p.poly(sc, INK, 0); p.dot(bx - 2 * u, ey - 3 * u, 2.1 * u, WHITE);
+      const cover = kind === "lid" ? 0.42 : kind === "heavy" ? 0.52 : kind === "slit" ? 0.62 : 0;
+      if (cover) { const yL = ey + 1 * u - ry + 2 * ry * cover; p.clip(sc, () => p.poly([[bx - rx - 2, ey - ry - 2], [bx + rx + 2, ey - ry - 2], [bx + rx + 2, yL], [bx - rx - 2, yL]], skin, 0)); p.stroke([[bx - rx - 1.5 * u, yL], [bx + rx + 1.5 * u, yL]], 2.6 * u); }
+    } else if (open) {
       const rx = (kind === "shock" ? 13.5 : 11.5) * u, ry = (kind === "shock" ? 16 : 14) * u;
       const sc = ellPts(x, ey, rx, ry, 0, 360, 0, 40);
       p.poly(sc, WHITE, 0);
@@ -357,15 +367,16 @@ export const romanFront = (p, key, opts = {}) => {
   const { expr = "neutral", blink = 0, look = 0, facing = 0, seed = 3, L = "hang", R = O.spear ? "spear" : "hang", tilt = 0, headTilt = 0,
     bob = 0, nohelmet = false, light = rad(-120), web = false, step = 0, run = false } = opts;
   const lid = lidOf(blink), skin = O.skin ?? SKIN;
-  const V2 = CAST.v2 && opts.v2 !== false;
+  const V2 = CAST.v2 && opts.v2 !== false, V3 = V2 && CAST.v3 && opts.v3 !== false;
   // silhouette (2026-11): O.head (head size, 0.85-1.15), O.legs (leg length, 0.8-1.25), O.thin (lanky limbs and narrow torso).
   // A tall thin character next to a small round one reads at once, even without colour.
   const headK = Math.min(1.15, Math.max(0.8, O.head ?? 1)), legsK = Math.min(1.25, Math.max(0.75, O.legs ?? 1)), thinK = O.thin ? 0.78 : 1;
   const sit = !!opts.sit;
-  const H = headBlob(seed, (V2 ? 140 : 118) * headK, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100;
-  const torsoL = V2 ? (O.stout ? 0.9 : 0.82) : (O.stout ? 1.12 : 1.08), legsL = (V2 ? 1.08 : 1.38) * legsK * (sit ? 0.55 : 1), sole = 975;
+  const H = headBlob(seed, (V2 ? 140 * (V3 ? BODY3.head : 1) : 118) * headK, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100;
+  const torsoL = V3 ? (O.stout ? 0.94 : BODY3.torso) : V2 ? (O.stout ? 0.9 : 0.82) : (O.stout ? 1.12 : 1.08), legsL = (V3 ? BODY3.legs : V2 ? 1.08 : 1.38) * legsK * (sit ? 0.55 : 1), sole = 975;
+  const limbK = V3 ? 0.84 : 1;   // v3: thinner stick limbs
   const torsoBot = sole - legsL * HH - bob * HH, chin = torsoBot - torsoL * HH, hc = chin - H.b, hipY = torsoBot - 0.12 * HH;
-  const thick = thickAngle(light), ow = 5 * u, cx = 300;
+  const thick = thickAngle(light), ow = (V3 ? 4.4 : 5) * u, cx = 300;
   const legCol = mix(O.tunic, INK, 0.62), armCol = mix(O.tunic, INK, 0.5);
   const helmet = !!O.helmet && !nohelmet, old = O.helmet === "old";
   p.rot = null;
@@ -402,7 +413,7 @@ export const romanFront = (p, key, opts = {}) => {
     }
     const ph = Math.PI * 2 * (step + (side > 0 ? 0.5 : 0)), up = Math.max(0, Math.sin(ph)) * (run ? 62 : 30) * (step ? 1 : 0);
     const hx = cx + side * 16 * u, fx = cx + side * 22 * u + (run && step ? Math.cos(ph) * 26 * u : 0), fy = sole - 4 * u - up;   // run: long strides, feet swing forward and back
-    p.stroke(curve([hx, hipY], [(hx + fx) / 2 + side * 2 * u, (hipY + fy) / 2], [fx, fy]), (V2 ? 4.2 : 5.8) * u * thinK, legCol);
+    p.stroke(curve([hx, hipY], [(hx + fx) / 2 + side * 2 * u, (hipY + fy) / 2], [fx, fy]), (V2 ? 4.2 : 5.8) * u * thinK * limbK, legCol);
     const sandal = O.helmet ? LEATHER : "#5a3b2a";
     p.stroke([[fx - side * 3 * u, fy], [fx + side * 13 * u, fy + 0.5 * u]], 7.5 * u + 3, INK);
     p.stroke([[fx - side * 3 * u, fy], [fx + side * 13 * u, fy + 0.5 * u]], 7.5 * u, sandal);
@@ -447,7 +458,7 @@ export const romanFront = (p, key, opts = {}) => {
   };
   const arms = [{ ...arm(-1, L), side: -1, hold: opts.holdL }, { ...arm(1, R), side: 1, hold: opts.holdR }];
   const drawArm = (a) => {
-    p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), (V2 ? 3.9 : 5.2) * u * thinK, armCol);
+    p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), (V2 ? 3.9 : 5.2) * u * thinK * limbK, armCol);
     if (O.cuffs) { const [x1, y1] = a.pts[1], [x2, y2] = a.pts[2], cxx = x1 + (x2 - x1) * 0.8, cyy = y1 + (y2 - y1) * 0.8; p.dot(cxx, cyy, 4.6 * u, O.cuffs); }   // coloured cuffs
     const [hx, hy] = a.pts[2];
     if (a.hold) heldProp(p, a.hold, hx, hy, a.side, u * 1.7, light);
@@ -614,7 +625,7 @@ export const romanFront = (p, key, opts = {}) => {
     p.clip(bd, () => { for (let i = -3; i <= 3; i++) p.stroke([[cx + i * 9 * u, hc + 0.45 * H.b], [cx + i * 7 * u, hc + 1.35 * H.b]], 1.2 * u, "#c9c4bb"); });
     p.inkRing(bd, ow * 0.8, thick);
   }
-  (V2 ? faceV2 : faceFront)(p, cx, hc, W, expr, facing, look, lid, helmet || !!O.hat || !!O.cap, skin, O.beard ? O.beard : O.moustache, !!O.stout);
+  (V2 ? faceV2 : faceFront)(p, cx, hc, W, expr, facing, look, lid, helmet || !!O.hat || !!O.cap, skin, O.beard ? O.beard : O.moustache, !!O.stout, V3);
   if (O.brows) for (const s of [-1, 1]) p.ell(cx + 7 * u * facing + s * 14 * u, hc - 20 * u, 11 * u, 5 * u, O.brows, 2 * u);
   if (O.plume) { // feather on the hat / helmet: O.plumeAt = [dx, dy] in head units (default: side of the hat brim)
     const [pdx, pdy] = O.plumeAt || [0.62, -1.05], px = cx + pdx * H.a, py = hc + pdy * H.b, sd = Math.sign(pdx) || 1;
@@ -680,7 +691,7 @@ export const fxDust = (p, k, col = "#e8dcc4") => {
 export const fxDrip = (p) => p.ell(300, 500, 40, 64, "#9fd4ff", 10);
 export const fxWood = (p, seed) => { p.poly([[200, 420], [400, 400], [420, 560], [230, 600]], "#5b3d22", 14); p.stroke([[240, 450], [380, 440]], 6, "#3a2614"); p.ell(330, 520, 26, 18, "#4d7a32", 0); };
 
-export const headCenter = (seed = 3) => { const v = CAST.v2, H = headBlob(seed, v ? 140 : 118, 0), HH = 2 * H.b; return 975 - (v ? 1.08 : 1.38) * HH - (v ? 0.82 : 1.08) * HH - H.b; };
+export const headCenter = (seed = 3) => { const v = CAST.v2, v3 = v && CAST.v3, H = headBlob(seed, v ? 140 * (v3 ? BODY3.head : 1) : 118, 0), HH = 2 * H.b; return 975 - (v3 ? BODY3.legs : v ? 1.08 : 1.38) * HH - (v3 ? BODY3.torso : v ? 0.82 : 1.08) * HH - H.b; };
 
 /** Foreground prop card (use with motion.js fgCard): one big object drawn on its own card, to pass blurred in front of the lens.
  *  kind: any held prop (coin, bill, lantern, mug, flag, bomb, letter, ticket, stone, stick...) or 'leaves' (a branch framing the corner). */

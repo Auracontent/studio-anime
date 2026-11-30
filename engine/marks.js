@@ -76,7 +76,7 @@ export function marksFor(now, past, cam, f = 0) {
       const k = q(loop ? f / 30 + Math.abs((a.x * 0.37) % 1) : age / 30, 2);
       const P = { speed: [-dirX * 0.9, 1.0, 1.0], stars: fallen ? [Math.sign(-(a.roll || 0)) * 1.4, 0.95, 0.85] : [0, 2.1, 0.75], sweat: [0.45, 1.8, 0.42],
         bang: [0.5, 2.05, 0.5], question: [0.5, 2.05, 0.48], anger: [0.42, 2.0, 0.4], heart: [0.45, 2.05, 0.42], note: [0.45, 2.0, 0.45] }[kind];
-      const ms = P[2] * s, y = (a.y || 0) + (a.dy || 0) + P[1] * s;
+      const ms = P[2] * s, y = (a.y || 0) + (a.dy || 0) + (P[1] + (kind === 'speed' || fallen ? 0 : 0.1)) * s;   // +0.1 m: the v3 body is taller (head higher)
       out.push({ key: 'mk' + kind + k + (dirX > 0 ? 'r' : 'l'), draw: (pen) => DRAW[kind](pen, k, dirX), isMark: true,
         x: a.x + (a.dx || 0) + rx * P[0] * s + fx * 0.08, y: y - 1.08 * ms, z: a.z + rz * P[0] * s + fz * 0.08, s: ms, blob: false, shadow: false, order: 6, tint: a.tint });
     }
