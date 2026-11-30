@@ -184,6 +184,21 @@ const headgear = (p, kind, O, H, cx, hc, light, ow, u) => {
     p.ell(cx, hc - 1.42 * H.b, 0.8 * H.a, 0.14 * H.b, mul(col, [1.5, 1.5, 1.6]), ow);
     p.band([[cx - 0.82 * H.a, hc - 0.62 * H.b], [cx + 0.82 * H.a, hc - 0.62 * H.b]], "#f4f1ea", 0.2 * H.b, 1 * u, "round");
     for (let i = -3; i <= 3; i++) p.dot(cx + i * 0.22 * H.a, hc - 0.62 * H.b, 2.4 * u, "#1d1a24");
+  } else if (kind === "toqueB") { // toque de boulanger (Pourkoipa original) : haut bouffant blanc, bandeau, plis
+    const col = O.hatCol || "#fbf8ef", dk = mul(col, [0.78, 0.78, 0.86]);
+    p.ell(cx - 0.55 * H.a, hc - 1.28 * H.b, 0.5 * H.a, 0.42 * H.b, col, ow); p.ell(cx + 0.55 * H.a, hc - 1.28 * H.b, 0.5 * H.a, 0.42 * H.b, col, ow);
+    p.ell(cx, hc - 1.45 * H.b, 0.62 * H.a, 0.46 * H.b, col, ow);
+    const band = rrect(cx - 0.84 * H.a, hc - 1.0 * H.b, cx + 0.84 * H.a, hc - 0.55 * H.b, 6 * u);
+    p.shadedFill(band, col, dk, light, H.a, 0.4); p.poly(band, null, ow);
+    for (const k of [-0.4, 0, 0.4]) p.stroke([[cx + k * H.a, hc - 0.98 * H.b], [cx + k * H.a, hc - 0.6 * H.b]], 1.6 * u, dk);
+  } else if (kind === "foulard") { // foulard noué sur la tête (Pourkoipa original) : calotte colorée à pois, noeud sur le côté
+    const col = O.hatCol || "#e8483a", dk = mul(col, [0.66, 0.62, 0.66]);
+    const dome = ellPts(cx, hc - 0.3 * H.b, 1.06 * H.a, 0.86 * H.b, 180, 360, 0, 48);
+    p.shadedFill(dome, col, dk, light, H.a, 0.4); p.poly(dome, null, ow);
+    p.band([[cx - 1.04 * H.a, hc - 0.42 * H.b], [cx + 1.04 * H.a, hc - 0.42 * H.b]], dk, 0.16 * H.b, 1.4 * u);
+    for (let i = -2; i <= 2; i++) p.dot(cx + i * 0.34 * H.a, hc - 0.78 * H.b - Math.abs(i) * 0.04 * H.b, 2.6 * u, "#fff4e0");
+    p.poly([[cx + 0.9 * H.a, hc - 0.46 * H.b], [cx + 1.5 * H.a, hc - 0.7 * H.b], [cx + 1.4 * H.a, hc - 0.3 * H.b]], col, ow);
+    p.poly([[cx + 0.9 * H.a, hc - 0.46 * H.b], [cx + 1.4 * H.a, hc - 0.2 * H.b], [cx + 1.15 * H.a, hc + 0.05 * H.b]], col, ow);
   } else if (kind === "bicorne") { // bicorne (Pourkoipa original) : large croissant noir porté en bataille, cocarde tricolore
     const col = O.hatCol || "#1d1a24";
     const cr = [[cx - 1.75 * H.a, hc - 0.95 * H.b], [cx - 1.0 * H.a, hc - 1.55 * H.b], [cx, hc - 1.3 * H.b], [cx + 1.0 * H.a, hc - 1.55 * H.b], [cx + 1.75 * H.a, hc - 0.95 * H.b], [cx + 1.0 * H.a, hc - 0.62 * H.b], [cx, hc - 0.78 * H.b], [cx - 1.0 * H.a, hc - 0.62 * H.b]];
@@ -264,6 +279,16 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
       if (kind === "plat") cake.splice(2, 0, [hx + 22 * u, by - 20 * u], [hx + 12 * u, by - 18 * u], [hx + 4 * u, by - 7 * u], [hx - 8 * u, by - 9 * u], [hx - 14 * u, by - 18 * u]);
       p.poly(cake, "#e3a14a", 2.4 * u); p.stroke([[hx - w + 6 * u, by - 12 * u], [hx + w - 6 * u, by - 12 * u]], 2 * u, "#a8641e");
       if (kind !== "plat") p.ell(hx, by - top * u + 1 * u, 22 * u, 5 * u, "#f6d58a", 1.6 * u); break; }
+    case "pain": { // miche de pain (Pourkoipa original) : dôme doré, entailles claires
+      p.poly([[hx - 30 * u, hy + 4 * u], [hx - 28 * u, hy - 14 * u], [hx - 12 * u, hy - 26 * u], [hx + 12 * u, hy - 26 * u], [hx + 28 * u, hy - 14 * u], [hx + 30 * u, hy + 4 * u]], "#d89a4a", 2.6 * u);
+      for (const k of [-1, 0, 1]) p.stroke([[hx + k * 13 * u - 5 * u, hy - 20 * u], [hx + k * 13 * u + 5 * u, hy - 8 * u]], 2.6 * u, "#f6d58a"); break; }
+    case "pale": { // pain pâle et mou (le raté)
+      p.poly([[hx - 30 * u, hy + 4 * u], [hx - 26 * u, hy - 8 * u], [hx - 10 * u, hy - 14 * u], [hx + 12 * u, hy - 13 * u], [hx + 27 * u, hy - 8 * u], [hx + 30 * u, hy + 4 * u]], "#efe0bc", 2.6 * u); break; }
+    case "pate": { // boule de pâte farinée
+      p.ell(hx, hy - 8 * u, 28 * u, 18 * u, "#f6ecd0", 2.6 * u); p.dot(hx - 10 * u, hy - 14 * u, 3 * u, "#ffffff"); p.dot(hx + 8 * u, hy - 4 * u, 2.4 * u, "#ffffff"); break; }
+    case "pelle": { // pelle à four : long manche, plateau avec des pains
+      p.stroke([[hx, hy + 20 * u], [hx, hy - 60 * u]], 5 * u, "#8a5a30"); p.poly(rrect(hx - 34 * u, hy - 88 * u, hx + 34 * u, hy - 60 * u, 3 * u), "#c9905a", 2.6 * u);
+      for (const k of [-1, 1]) p.ell(hx + k * 16 * u, hy - 98 * u, 15 * u, 10 * u, "#d89a4a", 2.2 * u); break; }
     case "fork": { p.stroke([[hx, hy + 14 * u], [hx, hy - 30 * u]], 4 * u, "#c9ced6"); for (const k of [-1, 0, 1]) p.stroke([[hx + k * 5 * u, hy - 30 * u], [hx + k * 5 * u, hy - 44 * u]], 2.4 * u, "#c9ced6"); p.dot(hx, hy - 28 * u, 5 * u, "#e3a14a"); break; }
     case "magnet": { // aimant en fer à cheval (Pourkoipa original) : U rouge, bouts argentés, ouvert vers l'avant
       const path = [[hx + side * 30 * u, hy - 15 * u], [hx, hy - 15 * u], [hx - side * 12 * u, hy - 8 * u], [hx - side * 14 * u, hy], [hx - side * 12 * u, hy + 8 * u], [hx, hy + 15 * u], [hx + side * 30 * u, hy + 15 * u]];
@@ -597,7 +622,7 @@ export const romanFront = (p, key, opts = {}) => {
     p.band([[cx - H.a * 1.05, bandY], [cx + H.a * 1.05, bandY]], old ? "#a88a4a" : BRASS, 7 * u, 1.8 * u, "round");
     p.poly(rrect(cx - 4 * u, bandY - 0.55 * H.b, cx + 4 * u, bandY - 3 * u, 2 * u), old ? "#a88a4a" : BRASS, 1.5 * u);
     cheeks(p, H, cx, hc, light, ow, old, u);
-  } else if (O.hat === "adrian" || O.hat === "kepi" || O.hat === "chauff" || O.hat === "bonnet" || O.hat === "minerH" || O.hat === "hardhat" || O.hat === "pickel" || O.hat === "kabuto" || O.hat === "chonmage" || O.hat === "divehood" || O.hat === "mongol" || O.hat === "chapeauplume" || O.hat === "toque" || O.hat === "bicorne" || O.hat === "colonial" || O.hat === "paille") headgear(p, O.hat, O, H, cx, hc, light, ow, u);
+  } else if (O.hat === "adrian" || O.hat === "kepi" || O.hat === "chauff" || O.hat === "bonnet" || O.hat === "minerH" || O.hat === "hardhat" || O.hat === "pickel" || O.hat === "kabuto" || O.hat === "chonmage" || O.hat === "divehood" || O.hat === "mongol" || O.hat === "chapeauplume" || O.hat === "toque" || O.hat === "toqueB" || O.hat === "foulard" || O.hat === "bicorne" || O.hat === "colonial" || O.hat === "paille") headgear(p, O.hat, O, H, cx, hc, light, ow, u);
   else if (O.hat === "tophat") hatOn(p, { hat: "tophat", jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
   else if (O.cap) hatOn(p, { hat: "cap", cap: O.cap, jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
   else if (O.hair) hatOn(p, { hat: "hair", hair: O.hair, jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
