@@ -16,9 +16,10 @@ Les prompts décrivent NOS lieux ; jamais le nom d'un autre créateur ni « dans
 """
 import base64, io, json, os, sys, time, urllib.parse, urllib.request
 
-STYLE = ("stylized painted 3D environment, storybook illustration, soft warm light, rich colours, clean shapes, "
-         "lots of small props and details, vertical 9:16 composition, eye-level camera, empty foreground floor in the lower third "
-         "where characters will stand, no people, no characters, no animals, no text, no letters, no logo, no watermark")
+STYLE = ("stylized cartoon 3D render, toy-like low-poly shapes, smooth flat colours with soft cel shading, thin dark outlines, "
+         "cheerful saturated palette, clean simple surfaces, animated-film background art, vertical 9:16 composition, eye-level camera, "
+         "a wide flat empty floor across the lower third where characters will stand, no people, no characters, no animals, "
+         "no text, no letters, no logo, not photographic, not realistic")
 W, H = 1080, 1920
 UA = {"User-Agent": "pourkoipa-studio/1.0"}
 
