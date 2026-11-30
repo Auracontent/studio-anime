@@ -10,7 +10,7 @@ Générateurs gratuits, essayés dans cet ordre (le premier qui répond gagne) :
   1. Pollinations (image.pollinations.ai, FLUX) : aucune clé ; anonyme = 1 image toutes les ~15 s.
      POLLINATIONS_TOKEN (gratuit, auth.pollinations.ai) enlève l'attente et le filigrane éventuel.
   2. Cloudflare Workers AI (FLUX.1 schnell) : compte gratuit, ~200 images/jour ; secrets CF_ACCOUNT_ID + CF_API_TOKEN.
-  3. Hugging Face (FLUX.1 schnell) : HF_TOKEN (petits crédits gratuits par mois).
+  3. Hugging Face (FLUX.1 schnell, fournisseur choisi par HF) : HF_TOKEN (petits crédits gratuits par mois).
 Le style commun est ajouté à chaque prompt (STYLE) : décor peint, sans personnage, sans texte, sans logo.
 Les prompts décrivent NOS lieux ; jamais le nom d'un autre créateur ni « dans le style de » quelqu'un (règle 100 % original).
 """
@@ -24,13 +24,19 @@ UA = {"User-Agent": "pourkoipa-studio/1.0"}
 
 
 def pollinations(prompt, seed):
-    q = urllib.parse.quote(prompt, safe="")
-    url = f"https://image.pollinations.ai/prompt/{q}?width={W}&height={H}&seed={seed}&model=flux&nologo=true&private=true"
-    h = dict(UA)
-    if os.environ.get("POLLINATIONS_TOKEN"): h["Authorization"] = "Bearer " + os.environ["POLLINATIONS_TOKEN"]
-    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=180) as r:
-        if not r.headers.get("Content-Type", "").startswith("image"): raise RuntimeError("pas une image")
-        return r.read()
+    q, tok = urllib.parse.quote(prompt, safe=""), os.environ.get("POLLINATIONS_TOKEN")
+    # with a (free) key: the new gateway gen.pollinations.ai ; without: the legacy anonymous endpoint (slow, sometimes busy: 3 tries)
+    url = (f"https://gen.pollinations.ai/image/{q}?width={W}&height={H}&seed={seed}&model=flux&nologo=true&private=true" if tok
+           else f"https://image.pollinations.ai/prompt/{q}?width={W}&height={H}&seed={seed}&model=flux&nologo=true&private=true")
+    h = dict(UA, **({"Authorization": "Bearer " + tok} if tok else {}))
+    err = None
+    for k in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=240) as r:
+                if not r.headers.get("Content-Type", "").startswith("image"): raise RuntimeError("pas une image")
+                return r.read()
+        except Exception as e: err = e; time.sleep(25)
+    raise err
 
 
 def cloudflare(prompt, seed):
@@ -45,10 +51,9 @@ def cloudflare(prompt, seed):
 def huggingface(prompt, seed):
     tok = os.environ.get("HF_TOKEN")
     if not tok: raise RuntimeError("HF_TOKEN absent")
-    url = "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell"
-    body = json.dumps({"inputs": prompt, "parameters": {"width": 768, "height": 1344, "seed": seed}}).encode()
-    req = urllib.request.Request(url, data=body, headers={**UA, "Authorization": "Bearer " + tok, "Content-Type": "application/json", "Accept": "image/jpeg"})
-    with urllib.request.urlopen(req, timeout=180) as r: return r.read()
+    from huggingface_hub import InferenceClient   # provider chosen by Hugging Face (fal, together, nebius...), billed on the free monthly credits
+    img = InferenceClient(api_key=tok).text_to_image(prompt, model="black-forest-labs/FLUX.1-schnell", width=768, height=1344, seed=seed)
+    b = io.BytesIO(); img.save(b, format="JPEG", quality=92); return b.getvalue()
 
 
 def cover(data):
