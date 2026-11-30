@@ -53,9 +53,10 @@ export const q = (x, n = 2) => Math.round(x * 10 ** n) / 10 ** n;
  *  yaw: degrees around the character (0 = camera on +z looking -z, 90 = camera on +x). frameY: head height in the frame (0 top, 1 bottom).
  *  s: card scale (1 = 2.25 m tall card; cast v2 head ~0.63 m wide, centre ~1.48 m). Use as a key: { f: 120, ...frameOn([2,0,-36], { headW: 0.26 }) } */
 /** Body proportions of the cast, the same numbers as roman.js (CAST.v3 / BODY3). Set BODY.v3 = false with T.CAST.v3 = false (old v2 body). */
-export const BODY = { v3: true, head: 1.05, legs: 0.96, torso: 0.88 };
+export const BODY = { v3: true, head: 0.98, legs: 1.04, torso: 0.8, scale: 1.2 };   // scale = T.CAST.scale (v5 characters 20 % taller)   // = BODY5 of roman.js (cast v5); with T.CAST.v5 = false use legs 0.96, torso 0.88
 export const frameOn = (at, { headW = 0.30, yaw = 0, fov = 40, frameY = 0.38, s = 1, aspect = 9 / 16, lift = -0.08, low = 0, dutch = 0, legs = 1, head = 1, sit = false } = {}) => {
   // legs / head / sit: same values as the outfit (O.legs, O.head) and the actor (sit) so the head stays where it is aimed at
+  s *= BODY.v3 && BODY.scale ? BODY.scale : 1;
   const B = BODY.v3 ? BODY : { head: 1, legs: 1.08, torso: 0.82 }, hk = head * B.head;
   const HH = 0.592 * hk, HC = (1.48 + HH * (B.legs * legs * (sit ? 0.55 : 1) + B.torso + 0.5) - 0.592 * 2.4) * s + (at[1] || 0);
   const HW = 0.63 * s * hk, t = Math.tan((fov * Math.PI) / 360);   // cast v2 head: 0.63 m wide (x BODY.head), centre 1.48 m for the v2 body
@@ -66,6 +67,14 @@ export const frameOn = (at, { headW = 0.30, yaw = 0, fov = 40, frameY = 0.38, s 
   const e0 = (low * Math.PI) / 180, e = Math.min(e0, Math.asin(Math.min(1, Math.max(0, (HC + lift - (at[1] || 0) - 0.3) / d)))), dh = d * Math.cos(e), up = -d * Math.sin(e);
   // dist: camera-to-subject distance, to feed dofAt ({ focus: cam.dist }) so the subject stays sharp
   return { pos: [at[0] + dh * Math.sin(a), HC + lift + up, at[2] + dh * Math.cos(a)], look: [at[0], HC - (0.5 - frameY) * Hv * Math.cos(e), at[2]], fov, roll: dutch, dist: d };
+};
+/** Arm poses that change smoothly instead of jumping: keys = [[f, L, R], ...] (L / R pose names, from frame f).
+ *  Returns { L, R, Lfrom, Rfrom, Lk, Rk } to spread into the actor options; each change takes n frames (default 7) with a small overshoot.
+ *  Example: life(f, 3, { ...posesAt([[0, 'hip', 'point'], [96, 'head', 'head'], [150, 'shrug', 'shrug']], f), expr }) */
+export const posesAt = (keys, f, n = 7) => {
+  let i = 0; for (let j = 0; j < keys.length; j++) if (keys[j][0] <= f) i = j;
+  const [f0, L, R] = keys[i], prev = keys[i - 1], t = clamp((f - f0) / n), k = t >= 1 ? 1 : Math.round(M.back(t, 2.2) * 20) / 20;   // quantised: fewer card redraws
+  return t >= 1 || !prev ? { L, R } : { L, R, Lfrom: prev[1], Rfrom: prev[2], Lk: k, Rk: k };
 };
 /** Two characters in one medium shot: frames their midpoint with each head ~headW wide. */
 export const frameTwo = (a, b, o = {}) => frameOn([(a[0] + b[0]) / 2, Math.min(a[1] || 0, b[1] || 0), (a[2] + b[2]) / 2], { headW: 0.26, frameY: 0.4, ...o });

@@ -237,20 +237,60 @@ const headgear = (p, kind, O, H, cx, hc, light, ow, u) => {
 // (~3.1 head-heights tall instead of 2.9), thinner limbs, glossy black "bead" eyes instead of white googly eyes, thinner outline.
 // Pourkoipa identity kept: skin-coloured faces, thick brows, rosy cheeks, plum ink, colourful costumes.
 // Old look: T.CAST.v3 = false in setupCast (and BODY.v3 = false from motion.js, so frameOn aims at the right head height).
-export const CAST = { v2: true, v3: true, v4: true, pale: true };
+export const CAST = { v2: true, v3: true, v4: true, v5: true, pale: true, scale: 1.2 };   // scale: v5 characters are 20 % taller in the world (main.js scales every card drawn with romanFront)
+// Cast v5 (2026-11-30, user review with reference thumbnails side by side: « encore très éloigné »). What still differed, now fixed:
+// white faces with cool grey-blue shading (not beige), a thicker head outline, white eyes with a small pupil and a heavy upper lid
+// (the relaxed, unimpressed look by default), thicker short brows, a bigger mouth, a slim fitted torso (narrower than the head, no skirt,
+// no default belt) on longer thin legs (~2.9 heads tall). Costumes, hats, props and the plum ink stay ours. Off: T.CAST.v5 = false.
 // Cast v4 « épuré » (2026-11-30, after the user's review: the reference characters are nicer to look at because they are SIMPLER):
 // smooth egg head with soft shading, small dot eyes, thin short brows, small mouth, no blush, near-black thin stick limbs,
 // small dark hands and feet, thinner outline. CAST.pale (default, chosen by the user on 2026-11-30): very light faces, a hint of each
 // character's skin tone kept; T.CAST.pale = false for full skin colours. Costumes, hats and props stay ours. Off: T.CAST.v4 = false.
-export const BODY3 = { head: 1.05, legs: 0.96, torso: 0.88 };   // 2026-11-30 (user review): bigger round head, plump torso, shorter legs
+export const BODY3 = { head: 1.05, legs: 0.96, torso: 0.88 };
+export const BODY5 = { head: 0.98, legs: 1.04, torso: 0.8 };   // head:body ratio of a big head, drawn smaller overall so tall hats stay inside the 600x1000 card   // v5: slim fitted torso, legs a bit longer than v4   // 2026-11-30 (user review): bigger round head, plump torso, shorter legs
 const BLUSH = "#ff8f8f";
-const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false, v4 = false) => {
+// v5 volume hair (Pourkoipa original shapes): O.mop = 'mop' (round curly mass with a fringe) | 'quiff' (tall wave at the front) | 'spiky';
+// colour O.hair. A cloud of shaded lobes with the ink only on the outside, plus a few light strands.
+const mopHair = (p, O, H, cx, hc, light, ow, u, facing) => {
+  const col = O.hair || "#3a2418", dk = mul(col, [0.62, 0.6, 0.7]), hi = mix(col, "#ffffff", 0.32), f = facing || 0, a = H.a, b = H.b, L = [];
+  const lobe = (x, y, rx, ry) => L.push(ellPts(cx + x * a, hc + y * b, rx * a, ry * b, 0, 360, 0, 28));
+  if (O.mop === "quiff") { const d = f || 1; lobe(0, -0.8, 0.98, 0.34);                         // cap of hair
+    L.push([[cx - 0.9 * a, hc - 0.66 * b], [cx - 0.7 * d * a, hc - 1.0 * b], [cx - 0.1 * d * a, hc - 1.32 * b], [cx + 0.45 * d * a, hc - 1.42 * b], [cx + 0.85 * d * a, hc - 1.22 * b],
+      [cx + 0.7 * d * a, hc - 1.0 * b], [cx + 0.98 * d * a, hc - 0.78 * b], [cx + 0.9 * a, hc - 0.66 * b]].map(([x, y]) => [x, y]));   // tall front wave
+    lobe(0.62 * d, -1.18, 0.28, 0.2); }
+  else if (O.mop === "spiky") { for (let i = 0; i <= 7; i++) { const t = i / 7, an = Math.PI * (1.06 + 0.88 * t), r0 = 0.9, r1 = 1.28;
+      L.push([[cx + Math.cos(an - 0.13) * r0 * a, hc + Math.sin(an - 0.13) * r0 * b - 0.1 * b], [cx + Math.cos(an) * r1 * a, hc + Math.sin(an) * r1 * b - 0.12 * b], [cx + Math.cos(an + 0.13) * r0 * a, hc + Math.sin(an + 0.13) * r0 * b - 0.1 * b]]); }
+    lobe(0, -0.55, 0.86, 0.42); }
+  else { for (let i = 0; i <= 8; i++) { const t = i / 8, an = Math.PI * (1.02 + 0.96 * t); lobe(Math.cos(an) * 0.98, Math.sin(an) * 0.95 - 0.06, 0.26, 0.24); }
+    for (let i = 0; i < 4; i++) lobe(-0.5 + i * 0.33 + 0.08 * f, -0.66 + (i % 2) * 0.05, 0.2, 0.16);   // fringe
+    lobe(0, -0.82, 0.8, 0.32); }
+  for (const l of L) p.poly(l, null, ow * 2);                      // outer ink (inner strokes get covered next)
+  for (const l of L) p.shadedFill(l, col, dk, light, a, 0.4);
+  if (O.mop !== "spiky") for (let i = 0; i < 3; i++) {   // three separate locks falling on the forehead
+    const x = cx + (-0.42 + i * 0.4 + 0.08 * f) * a, y = hc - 0.62 * b, w = 0.2 * a, tip = [x + (0.1 + 0.05 * f) * a, hc - (0.36 + 0.05 * (i % 2)) * b];
+    const s1 = curve([x - w, y], [x - 0.02 * a, y + 0.14 * b], tip, 8), s2 = curve(tip, [x + 0.12 * a, y + 0.08 * b], [x + w, y], 8);
+    p.shadedFill(s1.concat(s2), col, dk, light, a, 0.4); p.stroke(s1, ow * 0.6); p.stroke(s2, ow * 0.6);   // ink on the two lower edges only
+  }
+  const sc = mix(col, dk, 0.55);
+  for (let i = -1; i <= 1; i++) p.stroke(curve([cx + i * 0.36 * a, hc - 1.0 * b], [cx + i * 0.4 * a + 0.14 * a, hc - 0.85 * b], [cx + i * 0.34 * a + 0.06 * a, hc - 0.66 * b]), 1.4 * u, sc);   // strands
+  p.g.save(); p.g.globalAlpha = 0.75;
+  for (let i = -1; i <= 1; i++) p.stroke(ellPts(cx + i * 0.3 * a + 0.1 * a * f, hc - 0.78 * b, 0.14 * a, 0.16 * b, 200, 290, 0, 10), 2.2 * u, hi);
+  p.g.restore();
+};
+const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false, v4 = false, v5 = false) => {
   const u = W / 100, F = FACE[expr] || FACE.neutral, fx = cx + 6 * u * facing, ey = cy - 2 * u;
   for (const side of [-1, 1]) {
     const ex = (F.eye[0] === "shock" ? 18 : 17) * u, x = fx + side * ex;
     const kind = eyeKind(F.eye[(facing ? side === facing : side > 0) ? 1 : 0], lid);
     const open = kind === "dot" || kind === "small" || kind === "lid" || kind === "slit" || kind === "shock" || kind === "shockHalf" || kind === "heavy";
-    if (open && v3 && kind !== "shock" && kind !== "shockHalf") {   // bead eyes: glossy black ovals, eyelids in skin colour
+    if (open && v5 && kind !== "shock" && kind !== "shockHalf") {   // v5: white eye, small pupil, heavy upper lid (relaxed by default)
+      const rx = (kind === "small" ? 6.4 : 7.8) * u, ry = (kind === "small" ? 7.4 : 9) * u, ex0 = x - side * 0.5 * u, sc = ellPts(ex0, ey + 1 * u, rx, ry, 0, 360, 0, 36);
+      p.poly(sc, WHITE, 0);
+      const cover = kind === "lid" ? 0.5 : kind === "heavy" ? 0.58 : kind === "slit" ? 0.68 : kind === "small" ? 0.2 : 0.34, yL = ey + 1 * u - ry + 2 * ry * cover;
+      p.clip(sc, () => { p.dot(ex0 + look * 3.2 * u, ey + 3 * u, 3.4 * u, INK);
+        p.poly([[ex0 - rx - 2, ey - ry - 2], [ex0 + rx + 2, ey - ry - 2], [ex0 + rx + 2, yL], [ex0 - rx - 2, yL]], skin, 0); });
+      p.poly(sc, null, 2 * u); p.stroke([[ex0 - rx - 1.2 * u, yL + 0.6 * u], [ex0, yL - 0.6 * u], [ex0 + rx + 1.2 * u, yL + 0.6 * u]], 3.4 * u);
+    } else if (open && v3 && kind !== "shock" && kind !== "shockHalf") {   // bead eyes: glossy black ovals, eyelids in skin colour
       const rx = (kind === "small" ? 5.2 : 6.6) * u * (v4 ? 0.8 : 1), ry = (kind === "small" ? 7 : 9.2) * u * (v4 ? 0.8 : 1), bx = x + look * 3 * u, sc = ellPts(bx, ey + 1 * u, rx, ry, 0, 360, 0, 32);
       p.poly(sc, INK, 0); p.dot(bx - (v4 ? 1.3 : 2) * u, ey - (v4 ? 1.8 : 3) * u, (v4 ? 1.3 : 2.1) * u, WHITE);
       const cover = kind === "lid" ? 0.42 : kind === "heavy" ? 0.52 : kind === "slit" ? 0.62 : 0;
@@ -269,10 +309,11 @@ const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, st
     } else eye(p, kind, x, ey, u * 1.35, side, look, skin);   // happy arcs, squeeze, dash (blink), spiral
     const [dI, dO] = side > 0 && F.browR ? F.browR : F.brow, by = ey - (brim ? 19 : 23) * u;
     if (kind === "shock" || kind === "shockHalf") p.arc(x, by - 6 * u, 10 * u, 3.5 * u, 200, 340, 4.6 * u);
+    else if (v5) taper(p, [x - side * 8 * u, by + 2 * u + dI * 1.3 * u], [x + side * 8 * u, by + 2 * u + dO * 1.3 * u], 5 * u, 2.6 * u);   // v5: thicker short brows
     else if (v4) taper(p, [x - side * 6.5 * u, by + 4 * u + dI * 1.1 * u], [x + side * 6.5 * u, by + 4 * u + dO * 1.1 * u], 3.2 * u, 1.6 * u);   // v4: thin short brows
     else taper(p, [x - side * 10 * u, by + dI * 1.4 * u], [x + side * 10 * u, by + dO * 1.4 * u], 6.4 * u, 3 * u);
   }
-  const mx = cx + 7 * u * facing, my = cy + (v4 ? 22 : 25) * u, uM = u * (v4 ? 1.0 : 1.3);
+  const mx = cx + 7 * u * facing, my = cy + (v4 ? 22 : 25) * u, uM = u * (v5 ? (["laugh", "grin", "teeth", "O", "smileWide"].includes(F.mouth) ? 1.55 : 1.25) : v4 ? 1.0 : 1.3);
   if (!v4 && ["smile", "grin", "laugh", "smile_closed", "relief", "lick"].includes(expr)) for (const s of [-1, 1]) {
     const g = p.g; g.save(); g.globalAlpha = 0.35; p.ell(fx + s * 27 * u, cy + 12 * u, 7.5 * u, 4.5 * u, BLUSH, 0); g.restore();
   }
@@ -414,17 +455,18 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
 
 /** front-facing Roman-era character. opts: expr, blink, look, facing, seed, L/R arm poses, tilt, headTilt, bob, nohelmet, light */
 export const romanFront = (p, key, opts = {}) => {
-  const O = typeof key === "string" ? OUTFITS[key] : key;
+  const O = typeof key === "string" ? OUTFITS[key] : key; p.cast = true;   // tells main.js this card is a character (CAST.scale)
   const { expr = "neutral", blink = 0, look = 0, facing = 0, seed = 3, L = "hang", R = O.spear ? "spear" : "hang", tilt = 0, headTilt = 0,
     bob = 0, nohelmet = false, light = rad(-120), web = false, step = 0, run = false } = opts;
-  const lid = lidOf(blink), skin = CAST.pale ? mix(O.skin ?? SKIN, '#fbf4ec', 0.82) : (O.skin ?? SKIN);   // CAST.pale: very light faces (option)
-  const V2 = CAST.v2 && opts.v2 !== false, V3 = V2 && CAST.v3 && opts.v3 !== false, V4 = V3 && CAST.v4 && opts.v4 !== false;
+  const V5f = CAST.v2 && CAST.v3 && CAST.v4 && CAST.v5 && opts.v5 !== false;
+  const lid = lidOf(blink), skin = CAST.pale ? mix(O.skin ?? SKIN, V5f ? '#f8f8fb' : '#fbf4ec', V5f ? 0.9 : 0.82) : (O.skin ?? SKIN);   // CAST.pale: very light faces (option)
+  const V2 = CAST.v2 && opts.v2 !== false, V3 = V2 && CAST.v3 && opts.v3 !== false, V4 = V3 && CAST.v4 && opts.v4 !== false, V5 = V4 && V5f, B3 = V5 ? BODY5 : BODY3;
   // silhouette (2026-11): O.head (head size, 0.85-1.15), O.legs (leg length, 0.8-1.25), O.thin (lanky limbs and narrow torso).
   // A tall thin character next to a small round one reads at once, even without colour.
   const headK = Math.min(1.15, Math.max(0.8, O.head ?? 1)), legsK = Math.min(1.25, Math.max(0.75, O.legs ?? 1)), thinK = O.thin ? 0.78 : 1;
   const sit = !!opts.sit;
-  const H = headBlob(seed, (V2 ? 140 * (V3 ? BODY3.head : 1) : 118) * headK, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100;
-  const torsoL = V3 ? (O.stout ? 0.94 : BODY3.torso) : V2 ? (O.stout ? 0.9 : 0.82) : (O.stout ? 1.12 : 1.08), legsL = (V3 ? BODY3.legs : V2 ? 1.08 : 1.38) * legsK * (sit ? 0.55 : 1), sole = 975;
+  const H = headBlob(seed, (V2 ? 140 * (V3 ? B3.head : 1) : 118) * headK, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100;
+  const torsoL = V3 ? (O.stout ? 0.94 : B3.torso) : V2 ? (O.stout ? 0.9 : 0.82) : (O.stout ? 1.12 : 1.08), legsL = (V3 ? B3.legs : V2 ? 1.08 : 1.38) * legsK * (sit ? 0.55 : 1), sole = 975;
   const limbK = V4 ? 0.62 : V3 ? 0.84 : 1;   // v3: thinner stick limbs ; v4: thin dark sticks
   if (V4) Object.assign(H, { noise: 0, egg: -0.03, nTop: 2.2, nBot: 2.35, asym: 0.025 * (facing || 0), rot: 0 });   // v4: smooth regular egg head
   const torsoBot = sole - legsL * HH - bob * HH, chin = torsoBot - torsoL * HH, hc = chin - H.b, hipY = torsoBot - 0.12 * HH;
@@ -464,8 +506,8 @@ export const romanFront = (p, key, opts = {}) => {
       continue;
     }
     const ph = Math.PI * 2 * (step + (side > 0 ? 0.5 : 0)), up = Math.max(0, Math.sin(ph)) * (run ? 62 : 30) * (step ? 1 : 0);
-    const hx = cx + side * 16 * u, fx = cx + side * 22 * u + (run && step ? Math.cos(ph) * 26 * u : 0), fy = sole - 4 * u - up;   // run: long strides, feet swing forward and back
-    p.stroke(curve([hx, hipY], [(hx + fx) / 2 + side * 2 * u, (hipY + fy) / 2], [fx, fy]), (V2 ? 4.2 : 5.8) * u * thinK * limbK, legCol);
+    const hx = cx + side * (V5 ? 11 : 16) * u, fx = cx + side * (V5 ? 16 : 22) * u, knee = V5 ? 5 : 2 + (run && step ? Math.cos(ph) * 26 * u : 0), fy = sole - 4 * u - up;   // run: long strides, feet swing forward and back
+    p.stroke(curve([hx, hipY], [(hx + fx) / 2 + side * knee * u, (hipY + fy) / 2], [fx, fy]), (V2 ? 4.2 : 5.8) * u * thinK * limbK, legCol);
     const sandal = O.helmet ? LEATHER : "#5a3b2a";
     const fw = V4 ? 5.2 * u : 7.5 * u, fl = V4 ? 9 : 13;   // v4: small dark feet
     p.stroke([[fx - side * 3 * u, fy], [fx + side * fl * u, fy + 0.5 * u]], fw + 3, INK);
@@ -475,7 +517,7 @@ export const romanFront = (p, key, opts = {}) => {
   // ---- upper body ----
   p.rot = tilt ? [rad(tilt), cx, hipY] : null;
   // v4: plump pill torso, nearly as wide as the head
-  const T = { a: ((V4 ? 0.45 : V2 ? 0.34 : 0.4) * W) / 1.06 * (O.stout ? (V4 ? 1.1 : V2 ? 1.22 : 1.12) : 1) * (O.thin ? (V4 ? 0.82 : 0.85) : 1), b: 0.5 * (torsoBot - (chin - 0.25 * HH)), nTop: V4 ? 2.5 : 2.2, nBot: V4 ? 2.3 : 2.6, egg: V4 ? (O.stout ? 0.1 : 0.05) : O.stout ? 0.17 : 0.12, asym: 0.04 * facing, rot: 0, noise: 0.006, seed: seed + 7 };
+  const T = { a: ((V5 ? 0.37 : V4 ? 0.45 : V2 ? 0.34 : 0.4) * W) / 1.06 * (O.stout ? (V5 ? 1.25 : V4 ? 1.1 : V2 ? 1.22 : 1.12) : 1) * (O.thin ? (V4 ? 0.82 : 0.85) : 1), b: 0.5 * (torsoBot - (chin - 0.25 * HH)), nTop: V5 ? 3.4 : V4 ? 2.5 : 2.2, nBot: V5 ? 4.2 : V4 ? 2.3 : 2.6, egg: V5 ? (O.stout ? 0.12 : 0.06) : V4 ? (O.stout ? 0.1 : 0.05) : O.stout ? 0.17 : 0.12, asym: 0.04 * facing, rot: 0, noise: 0.006, seed: seed + 7 };
   const tcx = cx + 3 * u * facing, tcy = torsoBot - T.b, tp = blobPts(tcx, tcy, T);
   const S = (side) => [tcx + side * 0.85 * T.a, chin + 0.12 * HH];
   const arm = (side, pose) => {
@@ -507,10 +549,14 @@ export const romanFront = (p, key, opts = {}) => {
       case "fist": return { pts: [s, [X(18), s[1] - 0.05 * HH], [X(12), s[1] - 0.52 * HH]], front: false, fist: true };
       case "show": return { pts: [s, [X(16), s[1] + 0.2 * HH], [tcx + side * 0.75 * T.a, s[1] - 0.05 * HH]], front: true };
       case "knuckles": return { pts: [s, [X(10), s[1] + 0.3 * HH], [X(16), torsoBot + 0.12 * HH]], front: false, fist: true };
-      default: return { pts: [s, [X(4), s[1] + 0.48 * HH], [X(3), chin + 1.04 * HH]], front: false };
+      default: return V5 ? { pts: [s, [X(12), s[1] + 0.42 * HH], [X(5), chin + 0.98 * HH]], front: false }   // v5: relaxed arm, the elbow bends out
+        : { pts: [s, [X(4), s[1] + 0.48 * HH], [X(3), chin + 1.04 * HH]], front: false };
     }
   };
-  const arms = [{ ...arm(-1, L), side: -1, hold: opts.holdL }, { ...arm(1, R), side: 1, hold: opts.holdR }];
+  // smooth pose changes (motion.js posesAt): opts.Lfrom / Rfrom = previous pose, Lk / Rk = progress (can overshoot past 1)
+  const armB = (side, to, from, k) => { const B = arm(side, to); if (!from || from === to || k === undefined || k === 1) return B;
+    const A = arm(side, from); return { ...B, pts: B.pts.map((q, j) => [A.pts[j][0] + (q[0] - A.pts[j][0]) * k, A.pts[j][1] + (q[1] - A.pts[j][1]) * k]) }; };
+  const arms = [{ ...armB(-1, L, opts.Lfrom, opts.Lk), side: -1, hold: opts.holdL }, { ...armB(1, R, opts.Rfrom, opts.Rk), side: 1, hold: opts.holdR }];
   const drawArm = (a) => {
     p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), (V2 ? 3.9 : 5.2) * u * thinK * limbK, armCol);
     if (O.cuffs) { const [x1, y1] = a.pts[1], [x2, y2] = a.pts[2], cxx = x1 + (x2 - x1) * 0.8, cyy = y1 + (y2 - y1) * 0.8; p.dot(cxx, cyy, 4.6 * u, O.cuffs); }   // coloured cuffs
@@ -518,6 +564,11 @@ export const romanFront = (p, key, opts = {}) => {
     if (a.hold) heldProp(p, a.hold, hx, hy, a.side, u * 1.7, light);
     const hr = (V4 ? 3.8 : V2 ? 5 : 5.5) * u * (a.fist ? 1.25 : 1);
     if (a.palm) { p.ell(hx, hy, 7 * u, 4.5 * u, skin, 1.8 * u); for (const k of [-1, 0, 1]) p.stroke([[hx + a.side * 4 * u + k * 3 * u, hy - 3 * u], [hx + a.side * 6 * u + k * 3.5 * u, hy - 8 * u]], 2 * u); }
+    else if (V5) { // v5: big mitten hands in the face colour, ink outline, a thumb on the inside
+      const [ax, ay] = a.pts[1], an = Math.atan2(hy - ay, hx - ax) * 180 / Math.PI, k = a.fist ? 1.15 : 1;
+      p.ell(hx + Math.cos(an * Math.PI / 180 + a.side * 1.4) * 5.5 * u, hy + Math.sin(an * Math.PI / 180 + a.side * 1.4) * 5.5 * u, 3.6 * u, 2.6 * u, skin, 1.8 * u, 0, 360, an + 60 * a.side);
+      p.ell(hx, hy, 8.2 * u * k, 6.6 * u * k, skin, 2.2 * u, 0, 360, an);
+      if (a.fist) p.stroke([[hx - 3 * u, hy - 1.5 * u], [hx + 3 * u, hy - 1.5 * u]], 1.4 * u); }
     else { p.dot(hx, hy, hr, V4 ? armCol : V2 ? skin : INK); if (V2 && !V4) p.ell(hx, hy, hr, hr, null, 1.8 * u); if (a.fist) p.stroke([[hx - 2.5 * u, hy - 1 * u], [hx + 2.5 * u, hy - 1 * u]], 1.4 * u); }
     if (a.finger) { const dx = a.pts[2][0] - a.pts[1][0], dy = a.pts[2][1] - a.pts[1][1], l = Math.hypot(dx, dy); p.stroke([[hx, hy], [hx + dx / l * 14 * u, hy + dy / l * 14 * u]], 2.6 * u); }
     if (a.thumb) p.stroke([[hx, hy], [hx + Math.sign(hx - cx) * 6 * u, hy - 12 * u]], 2.6 * u);
@@ -538,12 +589,12 @@ export const romanFront = (p, key, opts = {}) => {
     p.gradFill(dp, O.dress, mul(O.dress, SH_CLOTH), light); p.inkRing(dp, ow, thick);
   }
   // skirt / pteruges below the torso
-  if (!dress) {
+  if (!dress && !V5) {
     const sk = [[tcx - 0.92 * T.a, torsoBot - 0.2 * HH], [tcx + 0.92 * T.a, torsoBot - 0.2 * HH], [tcx + 1.0 * T.a, torsoBot + 0.3 * HH], [tcx - 1.0 * T.a, torsoBot + 0.3 * HH]];
     p.gradFill(sk, O.tunic, mul(O.tunic, SH_CLOTH), light); p.poly(sk, null, ow * 0.8);
     if (O.armor) for (let i = -3; i <= 3; i++) { const x = tcx + i * 0.27 * T.a, st = [[x - 9 * u, torsoBot - 0.05 * HH], [x + 9 * u, torsoBot - 0.05 * HH], [x + 9 * u, torsoBot + 0.22 * HH], [x - 9 * u, torsoBot + 0.22 * HH]]; p.poly(st, old ? "#5e4632" : LEATHER, 1.6 * u); }
   }
-  p.gradFill(tp, O.tunic, mul(O.tunic, SH_CLOTH), light);
+  if (V5) p.shadedFill(tp, O.tunic, mul(O.tunic, [0.66, 0.68, 0.8]), light, T.a, 0.5); else p.gradFill(tp, O.tunic, mul(O.tunic, SH_CLOTH), light);
   p.clip(tp, () => {
     if (O.armor) {
       const top = chin - 0.1 * HH, bot = torsoBot - 0.25 * HH, n = 5;
@@ -556,6 +607,9 @@ export const romanFront = (p, key, opts = {}) => {
       for (let i = -2; i <= 2; i++) p.dot(tcx + i * 0.3 * T.a, torsoBot - 0.2 * HH, 2.4 * u, BRASS);
       if (old) for (let i = 0; i < 5; i++) p.ell(tcx + Math.sin(i * 1.7) * 0.7 * T.a, top + (bot - top) * ((i * 0.31) % 1), 6 * u, 3 * u, "#8a4b22", 0);
     } else {
+      if (V5) { const fc = mul(O.tunic, [0.62, 0.62, 0.74]);   // v5: a few cloth folds (armpits, hem)
+        for (const sd of [-1, 1]) p.stroke(curve([tcx + sd * 0.78 * T.a, chin + 0.24 * HH], [tcx + sd * 0.56 * T.a, chin + 0.38 * HH], [tcx + sd * 0.64 * T.a, chin + 0.54 * HH]), 1.8 * u, fc);
+        p.stroke(curve([tcx - 0.34 * T.a, torsoBot - 0.06 * HH], [tcx - 0.12 * T.a, torsoBot - 0.15 * HH], [tcx + 0.06 * T.a, torsoBot - 0.05 * HH]), 1.6 * u, fc); }
       if (O.pattern) { // fabric pattern under everything else: 'stripes' (horizontal), 'vstripes', 'checks', 'dots'
         const pc = O.patternCol || mix(O.tunic, INK, 0.28), top = chin - 0.3 * HH, bot = torsoBot + 0.1 * HH, L0 = tcx - 1.3 * T.a, R0 = tcx + 1.3 * T.a, st = 0.11 * HH;
         if (O.pattern === "stripes" || O.pattern === "checks") for (let y = top; y < bot; y += st * 2) p.poly([[L0, y], [R0, y], [R0, y + st], [L0, y + st]], pc, 0);
@@ -563,7 +617,7 @@ export const romanFront = (p, key, opts = {}) => {
         if (O.pattern === "dots") for (let y = top + st, i = 0; y < bot; y += st * 1.4, i++) for (let x = L0 + (i % 2) * st * 0.7; x < R0; x += st * 1.4) p.dot(x, y, 0.22 * st, pc);
       }
       if (O.lapels) for (const s of [-1, 1]) p.poly([[tcx + s * 0.06 * T.a, chin + 0.02 * HH], [tcx + s * 0.62 * T.a, chin + 0.0 * HH], [tcx + s * 0.18 * T.a, chin + 0.55 * HH]], O.lapels, 2 * u);   // jacket lapels (V opening)
-      p.band([[tcx - 1.4 * T.a, torsoBot - 0.24 * HH], [tcx + 1.4 * T.a, torsoBot - 0.24 * HH]], O.apron ? "#5a3b2a" : "#e2c27a", 0.05 * HH, 1.2 * u);
+      if (!V5 || O.apron) p.band([[tcx - 1.4 * T.a, torsoBot - 0.24 * HH], [tcx + 1.4 * T.a, torsoBot - 0.24 * HH]], O.apron ? "#5a3b2a" : "#e2c27a", 0.05 * HH, 1.2 * u);
       if (O.toga) p.band([[tcx - 1.0 * T.a, chin - 0.1 * HH], [tcx + 1.1 * T.a, torsoBot - 0.1 * HH]], O.toga, 0.16 * HH, 1.6 * u);
       if (O.apron) p.poly([[tcx - 0.55 * T.a, torsoBot - 0.2 * HH], [tcx + 0.55 * T.a, torsoBot - 0.2 * HH], [tcx + 0.6 * T.a, torsoBot + 0.2 * HH], [tcx - 0.6 * T.a, torsoBot + 0.2 * HH]], O.apron, 1.6 * u);
       p.stroke([[tcx - 0.2 * T.a, chin + 0.02 * HH], [tcx, chin + 0.16 * HH], [tcx + 0.2 * T.a, chin + 0.02 * HH]], 2 * u);
@@ -650,9 +704,9 @@ export const romanFront = (p, key, opts = {}) => {
   p.rot = Ah ? [rad(Ah), cx, chin, cpx - cx, cpy - chin] : null;
   if (helmet) galea(p, H, cx, hc, light, thick, ow, old, u);
   const hp = blobPts(cx, hc, H);
-  if (O.hair && !helmet && !O.hat) { const hb = blobPts(cx, hc - 0.03 * HH, { ...H, a: H.a * 1.04, b: H.b * 1.05 }); p.poly(hb, O.hair, 0); }
-  p.shadedFill(hp, skin, V4 ? mul(skin, [0.9, 0.87, 0.92]) : mul(skin, SH_SKIN), light, H.a, V4 ? 0.3 : 0.45, V4 ? 1.12 : 1.05, V4 ? 1.35 : 1.25);
-  p.inkRing(hp, ow, thick);
+  if (O.hair && !helmet && !O.hat && !(O.mop && V5)) { const hb = blobPts(cx, hc - 0.03 * HH, { ...H, a: H.a * 1.04, b: H.b * 1.05 }); p.poly(hb, O.hair, 0); }
+  p.shadedFill(hp, skin, V5 ? mul(skin, [0.8, 0.84, 0.94]) : V4 ? mul(skin, [0.9, 0.87, 0.92]) : mul(skin, SH_SKIN), light, H.a, V5 ? 0.42 : V4 ? 0.3 : 0.45, V4 ? 1.12 : 1.05, V4 ? 1.35 : 1.25);
+  p.inkRing(hp, V5 ? ow * 1.45 : ow, thick);
   if (helmet) {
     const bandY = hc - H.b * 0.42, bp = ellPts(cx, bandY, H.a * 1.05, H.b * 0.66, 180, 360, 0, 48);
     p.shadedFill(bp, old ? "#8f8a7e" : STEEL, mul(old ? "#8f8a7e" : STEEL, [0.62, 0.64, 0.72]), light, H.a, 0.4);
@@ -665,6 +719,7 @@ export const romanFront = (p, key, opts = {}) => {
   } else if (O.hat === "adrian" || O.hat === "kepi" || O.hat === "chauff" || O.hat === "bonnet" || O.hat === "minerH" || O.hat === "hardhat" || O.hat === "pickel" || O.hat === "kabuto" || O.hat === "chonmage" || O.hat === "divehood" || O.hat === "mongol" || O.hat === "chapeauplume" || O.hat === "toque" || O.hat === "toqueB" || O.hat === "foulard" || O.hat === "bicorne" || O.hat === "perruque" || O.hat === "capuche" || O.hat === "colonial" || O.hat === "paille") headgear(p, O.hat, O, H, cx, hc, light, ow, u);
   else if (O.hat === "tophat") hatOn(p, { hat: "tophat", jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
   else if (O.cap) hatOn(p, { hat: "cap", cap: O.cap, jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
+  else if (O.mop && V5) mopHair(p, O, H, cx, hc, light, ow, u, facing);
   else if (O.hair) hatOn(p, { hat: "hair", hair: O.hair, jacket: O.tunic }, hp, H, cx, hc, light, seed, facing, false);
   else if (O.helmet && nohelmet) { // bald old head with white side tufts
     for (const s of [-1, 1]) p.ell(cx + s * 0.9 * H.a, hc - 0.1 * H.b, 0.22 * H.a, 0.3 * H.b, "#f4f1ea", 3 * u);
@@ -679,7 +734,7 @@ export const romanFront = (p, key, opts = {}) => {
     p.clip(bd, () => { for (let i = -3; i <= 3; i++) p.stroke([[cx + i * 9 * u, hc + 0.45 * H.b], [cx + i * 7 * u, hc + 1.35 * H.b]], 1.2 * u, "#c9c4bb"); });
     p.inkRing(bd, ow * 0.8, thick);
   }
-  (V2 ? faceV2 : faceFront)(p, cx, hc, W, expr, facing, look, lid, helmet || !!O.hat || !!O.cap, skin, O.beard ? O.beard : O.moustache, !!O.stout, V3, V4);
+  (V2 ? faceV2 : faceFront)(p, cx, hc, W, expr, facing, look, lid, helmet || !!O.hat || !!O.cap, skin, O.beard ? O.beard : O.moustache, !!O.stout, V3, V4, V5);
   if (O.brows) for (const s of [-1, 1]) p.ell(cx + 7 * u * facing + s * 14 * u, hc - 20 * u, 11 * u, 5 * u, O.brows, 2 * u);
   if (O.plume) { // feather on the hat / helmet: O.plumeAt = [dx, dy] in head units (default: side of the hat brim)
     const [pdx, pdy] = O.plumeAt || [0.62, -1.05], px = cx + pdx * H.a, py = hc + pdy * H.b, sd = Math.sign(pdx) || 1;
@@ -745,7 +800,7 @@ export const fxDust = (p, k, col = "#e8dcc4") => {
 export const fxDrip = (p) => p.ell(300, 500, 40, 64, "#9fd4ff", 10);
 export const fxWood = (p, seed) => { p.poly([[200, 420], [400, 400], [420, 560], [230, 600]], "#5b3d22", 14); p.stroke([[240, 450], [380, 440]], 6, "#3a2614"); p.ell(330, 520, 26, 18, "#4d7a32", 0); };
 
-export const headCenter = (seed = 3) => { const v = CAST.v2, v3 = v && CAST.v3, H = headBlob(seed, v ? 140 * (v3 ? BODY3.head : 1) : 118, 0), HH = 2 * H.b; return 975 - (v3 ? BODY3.legs : v ? 1.08 : 1.38) * HH - (v3 ? BODY3.torso : v ? 0.82 : 1.08) * HH - H.b; };
+export const headCenter = (seed = 3) => { const v = CAST.v2, v3 = v && CAST.v3, B = v3 && CAST.v4 && CAST.v5 ? BODY5 : BODY3, H = headBlob(seed, v ? 140 * (v3 ? B.head : 1) : 118, 0), HH = 2 * H.b; return 975 - (v3 ? B.legs : v ? 1.08 : 1.38) * HH - (v3 ? B.torso : v ? 0.82 : 1.08) * HH - H.b; };
 
 /** Foreground prop card (use with motion.js fgCard): one big object drawn on its own card, to pass blurred in front of the lens.
  *  kind: any held prop (coin, bill, lantern, mug, flag, bomb, letter, ticket, stone, stick...) or 'leaves' (a branch framing the corner). */

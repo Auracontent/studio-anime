@@ -120,7 +120,7 @@ class Card {
   draw(key, fn) {
     if (key === this.key) return; this.key = key;
     const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, CW, CH); g.setTransform(CW / 600, 0, 0, CH / 1000, 0, 0);
-    const p = new T.Pen(g); fn(p); this.t.needsUpdate = true;
+    const p = new T.Pen(g); fn(p); this.cast = !!p.cast; this.t.needsUpdate = true;
   }
 }
 const cards = []; const getCard = (i) => cards[i] || (cards[i] = new Card());
@@ -320,7 +320,8 @@ function drawFrame(f, C, target) {
   camera.fov = C.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
   const W_ = worldAt(f); WORLD.state(W_, f);
   placeSun(L, new THREE.Vector3(...(C.shadowAt || C.look)));
-  const ACT = actorsAt(f, T);
+  const CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;   // v5 characters are drawn on their card first, then scaled up (cards that are not characters keep their size)
+  const ACT = actorsAt(f, T).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
   const MK = STORY.MARKS === false ? [] : marksFor(ACT, (k) => (f - k >= 0 ? actorsAt(f - k, T) : []), camera, f);   // automatic cartoon marks (marks.js)
   drawActors([...ACT, ...(fxAt ? fxAt(f, T) : []), ...MK], camera);
   const FXO = FX3D.update(envAt(f), f, camera);

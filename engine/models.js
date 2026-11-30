@@ -39,9 +39,19 @@ export async function loadModels(ctx, packs = PACKS) {
   const loaded = {};
   for (const p of packs) loaded[p] = await loadPack(THREE, p);
   const matCache = new Map();
+  // « peint » (default): softer 4-step shading and a light brush grain in world space, so the KayKit models look less like a video game.
+  // opts.flat = true keeps the plain look.
+  const PG = (() => { const d = new Uint8Array([118, 118, 118, 255, 172, 172, 172, 255, 222, 222, 222, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 4, 1); t.minFilter = t.magFilter = THREE.LinearFilter; t.needsUpdate = true; return t; })();
+  const painted = (mat) => { mat.gradientMap = PG; mat.customProgramCacheKey = () => 'painted';
+    mat.onBeforeCompile = (sh) => {
+      sh.vertexShader = 'varying vec3 vWP;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n vWP = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+      sh.fragmentShader = 'varying vec3 vWP;\nfloat hP(vec3 p){return fract(sin(dot(p,vec3(12.9898,78.233,37.719)))*43758.5453);}\n'
+        + 'float nP(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(hP(i),hP(i+vec3(1,0,0)),f.x),mix(hP(i+vec3(0,1,0)),hP(i+vec3(1,1,0)),f.x),f.y),mix(mix(hP(i+vec3(0,0,1)),hP(i+vec3(1,0,1)),f.x),mix(hP(i+vec3(0,1,1)),hP(i+vec3(1,1,1)),f.x),f.y),f.z);}\n'
+        + sh.fragmentShader.replace('#include <color_fragment>', '#include <color_fragment>\n float pn = nP(vWP * 2.3) * .55 + nP(vWP * vec3(11., 2.6, 11.)) * .45; diffuseColor.rgb *= 0.9 + 0.18 * pn;');
+    }; return mat; };
   // glTF (PBR) -> toon material of the engine, same look as the hand-built sets
   const toToon = (m, opts) => {
-    const key = `${m.uuid}|${opts.tint || ''}|${opts.paint || ''}`;
+    const key = `${m.uuid}|${opts.tint || ''}|${opts.paint || ''}|${opts.flat ? 1 : 0}`;
     if (matCache.has(key)) return matCache.get(key);
     let out;
     if (opts.paint) out = toon({ color: opts.paint });
@@ -50,7 +60,7 @@ export async function loadModels(ctx, packs = PACKS) {
       out = toon({ map: m.map || null, color: m.map ? '#ffffff' : m.color });
       if (opts.tint) out.color.set(opts.tint);
     }
-    out.side = m.side; out.transparent = m.transparent; out.alphaTest = m.alphaTest;
+    out.side = m.side; out.transparent = m.transparent; out.alphaTest = m.alphaTest; if (!opts.flat) painted(out);
     matCache.set(key, out); return out;
   };
   const find = (name) => {

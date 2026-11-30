@@ -56,11 +56,20 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
 - **Nouveau décor quand l'histoire change de lieu.** Réutilise une bibliothèque seulement si l'histoire s'y passe vraiment ;
   sinon écris `engine/library/<lieu>.js` (château, port, désert, laboratoire, mine, village de montagne...). Chaque nouveau décor enrichit le studio.
 - **Casting épuré (par défaut, choisi le 30/11/2026) : proche de la référence, sans copier ses personnages.** Ce qui rend les personnages
-  de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`, une pointe
-  de la couleur de peau de chacun reste), **petits yeux en points noirs**, sourcils fins et courts, petite bouche, pas de joues roses,
-  **grosse tête ronde, corps en gélule dodu presque aussi large que la tête, jambes courtes** (~2,8 têtes de haut, revu le 30/11 :
-  « trop mince »), **bras et jambes en traits sombres et fins**, petites mains et petits pieds sombres, contour fin.
+  de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`),
+  pas de joues roses, **grosse tête ronde**, **bras et jambes en traits sombres et fins**, petits pieds sombres (détails de la version actuelle, v5, juste en dessous).
   Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
+  **Casting v5 (30/11/2026, par défaut)** : visages blancs ombrés de bleu-gris, contour de tête épais, yeux blancs à petite pupille et paupière lourde
+  (air détendu par défaut), sourcils épais, grande bouche sur `laugh` / `grin`, torse fin et ajusté ombré sur un côté, grosse tête.
+  **Grandes mains** (moufles couleur visage, contour, pouce) et **personnages 20 % plus grands** dans le monde (`T.CAST.scale` = `BODY.scale` = 1.2 ;
+  le moteur agrandit seul les cartes dessinées avec `romanFront`, `frameOn` en tient compte).
+  **Cheveux en volume** pour les personnages sans chapeau : `mop: 'mop' | 'quiff' | 'spiky'` avec `hair: '<couleur>'`.
+  **Gros plans plus serrés** : `headW` 0.36-0.42 sur une réaction ou une réplique, 0.22-0.24 pour un plan à deux.
+  **Au moins un très gros plan par vidéo** (`headW` 0.55-0.65, la tête remplit l'écran) sur la réplique du moqueur ou sa tête au résultat.
+  **Poses souples** : `...posesAt([[f, L, R], ...], f)` (motion.js) dans les options d'un acteur : les bras passent d'une pose à l'autre en 7 images
+  avec un léger rebond, au lieu de sauter. Les bras au repos plient le coude, les genoux plient un peu.
+  **Volume** : mèches sur le front et traits de cheveux (`mop`), plis du vêtement (aisselles, bas), ombre douce d'un côté.
+  **Modèles 3D « peints »** par défaut (ombrage en 4 tons et grain de pinceau) ; `MK.put(..., { flat: true })` pour l'aspect lisse d'origine. Retour à v4 : `T.CAST.v5 = false` (et `BODY` de motion.js).
   Jamais leurs personnages ni leurs tenues (casquette rayée, melon violet...). Réglages : `T.CAST.pale = false` (couleurs de peau franches),
   `T.CAST.v4 = false` (traits plus épais), `T.CAST.v3 = false` + `BODY.v3 = false` (ancien corps). Les personnages sont **éclairés par la scène**
   (le moteur teinte les cartes avec la lumière de l'ambiance ; `tint` d'un acteur la remplace, `export const CARD_LIGHT = false` la coupe).
