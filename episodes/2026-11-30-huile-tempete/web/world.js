@@ -4,6 +4,7 @@
 import { loadModels } from '../models.js';
 import { buildInterieur } from '../library/interieur.js';
 import { buildEtang, POND } from '../library/etang.js';
+import { propKit } from '../library/props.js';
 import { waveHeight } from '../fx3d.js';
 export { POND };
 export const TABLE = [200, 0, -2.3];
@@ -11,6 +12,14 @@ export async function buildWorld(ctx) {
   const { THREE, world, add, box, toon, P } = ctx;
   const MK = await loadModels(ctx);
   const E = buildEtang(ctx, MK, { at: [0, 0, 0], seed: 5 });
+  // rive d'en face (est) : un petit coin de promenade habillé, pour que le plan du résultat ne tombe pas sur du sable vide
+  const K = propKit(ctx, { seed: 17 });
+  K.bench(13.5, -6.5, -1.9); K.bench(14.2, -11.5, -1.3); K.lamp(13.2, -8.8); K.lamp(15.0, -14.2);
+  K.stall(16.5, -9.5, -1.57, { awning: ['#d23a32', '#f4f1ea'] });
+  for (const [x, z] of [[12.8, -4.2], [13.4, -13.6], [15.8, -5.2]]) K.barrel(x, z, {});
+  for (const [x, z] of [[14.6, -4.0], [16.8, -12.6], [12.9, -15.2]]) K.crate(x, z, {});
+  K.sack(15.4, -7.6, {}); K.sack(17.6, -6.8, {});
+  MK.put('donjon/barrel_large', 17.2, 0, -11.2, { yaw: 20 }); MK.put('crate_potatoes', 18.0, 0, -8.0, { yaw: -30 }); MK.put('crate_onions', 17.4, 0, -14.0, { yaw: 15 });
   const R = buildInterieur(ctx, MK, { style: 'salon', at: [200, 0, 0], seed: 31, w: 10, d: 8 });
   MK.put('meubles/table_medium', TABLE[0], 0, TABLE[2], { s: 1.0, paint: '#7a4a2a' });
   const M = (c) => toon({ color: c }), BM = (c, o = {}) => new THREE.MeshBasicMaterial({ color: c, ...o });

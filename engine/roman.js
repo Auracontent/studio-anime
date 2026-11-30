@@ -218,7 +218,8 @@ const headgear = (p, kind, O, H, cx, hc, light, ow, u) => {
     const cr = [[cx - 1.75 * H.a, hc - 0.95 * H.b], [cx - 1.0 * H.a, hc - 1.55 * H.b], [cx, hc - 1.3 * H.b], [cx + 1.0 * H.a, hc - 1.55 * H.b], [cx + 1.75 * H.a, hc - 0.95 * H.b], [cx + 1.0 * H.a, hc - 0.62 * H.b], [cx, hc - 0.78 * H.b], [cx - 1.0 * H.a, hc - 0.62 * H.b]];
     p.shadedFill(cr, col, mul(col, [0.6, 0.6, 0.7]), light, H.a, 0.4); p.poly(cr, null, ow);
     p.band([[cx - 1.5 * H.a, hc - 0.9 * H.b], [cx, hc - 0.8 * H.b], [cx + 1.5 * H.a, hc - 0.9 * H.b]], "#d9a845", 0.06 * H.b, 1 * u, "round");
-    p.ell(cx + 0.2 * H.a, hc - 1.0 * H.b, 0.22 * H.a, 0.2 * H.b, "#e0455a", 2 * u); p.ell(cx + 0.2 * H.a, hc - 1.0 * H.b, 0.12 * H.a, 0.1 * H.b, "#f4f1ea", 0); p.ell(cx + 0.2 * H.a, hc - 1.0 * H.b, 0.05 * H.a, 0.05 * H.b, "#2b5fb8", 0);
+    if (O.cocarde !== false) { // cocarde tricolore (française, après 1789) : O.cocarde = false pour un autre pays ou une autre époque
+  p.ell(cx + 0.2 * H.a, hc - 1.0 * H.b, 0.22 * H.a, 0.2 * H.b, "#e0455a", 2 * u); p.ell(cx + 0.2 * H.a, hc - 1.0 * H.b, 0.12 * H.a, 0.1 * H.b, "#f4f1ea", 0); p.ell(cx + 0.2 * H.a, hc - 1.0 * H.b, 0.05 * H.a, 0.05 * H.b, "#2b5fb8", 0); }
   } else if (kind === "chauff") {
     const col = O.hatCol || "#26303f";
     const crown = rrect(cx - 0.86 * H.a, hc - 1.38 * H.b, cx + 0.86 * H.a, hc - 0.5 * H.b, 10 * u);

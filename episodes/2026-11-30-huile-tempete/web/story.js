@@ -33,7 +33,7 @@ const lightRaw = (f) => {
 const JY = 0.155;                                   // dessus du ponton
 const FR = [0.2, JY, -5.55], SV1 = [1.05, JY, -4.45], SV2 = [-0.75, JY, -3.6], SV1_END = [0.55, JY, -5.7], FR2 = [-0.7, JY, -4.3];
 const HEAD = (s = 1, o = {}) => { const hk = (o.head ?? 1) * BODY.head, HH = 0.592 * hk; return (1.48 + HH * (BODY.legs * (o.legs ?? 1) + BODY.torso + 0.5) - 0.592 * 2.4) * s * BODY.scale; };   // hauteur du centre de la tête
-const SHIP_Z = -14, shipX = (f) => 476 + 0.1 * (f - 600), shipY = (f) => -0.35 + 0.1 * Math.sin(f * 0.08);
+const SHIP_Z = -14, shipX = (f) => 476 + 0.02 * (Math.min(f, 779) - 600) + 0.006 * Math.max(0, f - 779), shipY = (f) => -0.35 + 0.1 * Math.sin(f * 0.08);
 const COOK = (f) => [shipX(f) - 5.3, shipY(f) + 2.02, SHIP_Z + 0.3];
 const LB = [700, -0.45, -14];
 
@@ -50,7 +50,7 @@ export const envAt = (f) => {
   const l = locAt(f), S = shotAt(f), o = { motes: 0.12, wind: [5, 0] };
   if (l === 'voilier') {
     const sx = shipX(f) - 7.2, n = Math.round(ramp(f, 630, 690) * 16), calmz = [];
-    for (let i = 0; i < n; i++) { const age = i * 11, x = shipX(f - age) - 7.6, r = 1.5 + i * 0.05; if (f - age >= 600) calmz.push({ at: [x, SHIP_Z], r, soft: 0.8 }); }
+    for (let i = 0; i < n; i++) { const age = i * 45, x = shipX(f - age) - 7.6, r = 1.5 + i * 0.05; if (f - age >= 600) calmz.push({ at: [x, SHIP_Z], r, soft: 0.8 }); }
     if (f >= 779) { const k = ramp(f, 779, 854); calmz.push({ at: [sx - 1.5 - 4 * k, SHIP_Z], r: 0.5 + 3.5 * k, soft: 1.0 }); }
     o.sea = { y: -0.7, size: 70, amp: 0.55, chop: 1.0, col: '#2f9ab4', deep: '#1d5f80', foam: '#f2fbff', foamAmt: 0.9, calm: calmz, oil: f >= 779 ? '#f0b830' : undefined };
     if (f >= 779 && f < 854) { const c = COOK(f); o.spray = [{ at: [shipX(f) - 7.6, -0.3, SHIP_Z], f0: 800, n: 40, power: 2.2, col: '#f4c040' }]; }
@@ -58,7 +58,7 @@ export const envAt = (f) => {
   }
   if (l === 'canot') {
     const k = ramp(f, 2078, 2110);
-    o.sea = { y: -0.9, size: 70, amp: 0.95, chop: 1.3, col: '#2f7a9a', deep: '#173f5e', foam: '#f2fbff', foamAmt: 1.3, oil: '#ffd04a', calm: [{ at: [LB[0] - 0.4, LB[2]], r: 4.6, soft: 1.6, left: 0.05 }] };
+    o.sea = { y: -0.9, size: 70, amp: 0.95, chop: 1.3, col: '#2f7a9a', deep: '#173f5e', foam: '#f2fbff', foamAmt: 1.3, oil: '#a8dcd4', calm: [{ at: [LB[0] - 0.4, LB[2]], r: 4.6, soft: 1.6, left: 0.05 }] };
     o.wind = [8, 0]; o.motes = 0;
     return o;
   }
@@ -75,6 +75,7 @@ export const envAt = (f) => {
     else if (id === 'grossissent') { sea.amp = lerp(0.12, 0.85, ramp(f, 1549, 1600)); sea.chop = lerp(0.3, 1.2, ramp(f, 1549, 1600)); }
     else if (id === 'film') sea.calm = [{ at: POUR, r: 0.4 + 7 * E.easeOut(ramp(f, 1605, 1715)), soft: 0.9 }];
   } else if (calmR(f) > 0.01) sea.calm = [{ at: POUR, r: calmR(f), soft: 1.3 }];
+  if (f >= 1175 && sea.oil) sea.oil = '#a8dcd4';   // film étendu : reflet clair, l'eau reste de l'eau (l'or brunissait tout l'étang sous la lumière dorée)
   if (S.id === 'chapeau' && f >= 1976) o.spray = [{ at: [SV1_END[0] - 0.3, POND.y, SV1_END[2] - 1.1], f0: 1976, n: 60, power: 2.4, col: '#fff2c8' }];
   o.sea = sea;
   return o;
@@ -128,11 +129,11 @@ const FA = (at, o = {}) => frameOn(at, { s: 1, ...o });
 const FRX = { head: 1.05 }, SVX = { legs: 1.12 };
 const CAMS = [
   { f: 0, pos: [1.0, 1.9, -10.9], look: [0.0, 0.75, -6.3], fov: 46, dist: 4.8 },                                                // accroche : la cuillère, le filet d'or, l'eau agitée qui se calme en cercle
-  { f: 76, pos: [2.8, 2.6, -11.6], look: [0.0, 0.1, -6.6], fov: 46, dist: 6.4, move: 24 },                                      // le cercle lisse s'élargit
+  { f: 76, pos: [2.8, 2.6, -11.6], look: [0.0, 0.1, -6.6], fov: 46, dist: 6.4, move: 16 },                                      // le cercle lisse s'élargit
   { f: 140, pos: [0.5, 2.2, 7.5], look: [0, 1.4, -8.5], fov: 52, dist: 16, move: 14, cut: true },                               // le décor : l'étang entier, les arbres qui plient
-  { f: 190, pos: [-3.5, 1.5, 1.0], look: [-0.2, 1.3, -6.0], fov: 46, dist: 7.5, move: 30 },
+  { f: 190, pos: [-3.5, 1.5, 1.0], look: [-0.2, 1.3, -6.0], fov: 46, dist: 7.5, move: 16 },
   { f: 224, ...FA(FR, { headW: 0.36, yaw: 10, low: 8, ...FRX }), move: 8 },                                                     // Franklin et sa fiole
-  { f: 297, pos: [-3.5, 6.0, 6.5], look: [0.5, 0.0, -8.5], fov: 54, dist: 14, move: 26 },                                       // deux mille mètres carrés d'eau
+  { f: 297, pos: [-3.5, 6.0, 6.5], look: [0.5, 0.0, -8.5], fov: 54, dist: 14, move: 16 },                                       // deux mille mètres carrés d'eau
   { f: 380, ...frameTwo(SV1, SV2, { headW: 0.26, yaw: -6, low: 6, ...SVX }), move: 10 },                                        // les savants ricanent
   { f: 418, ...FA(SV1, { headW: 0.42, yaw: -14, low: 10, ...SVX }), move: 8, punch: [440] },                                    // « Une cuillère contre la mer ? »
   { f: 464, ...FA(SV1, { headW: 0.6, yaw: -8, low: 6, frameY: 0.42, ...SVX }), move: 6, punch: [478, 500] },                    // très gros plan : « n'importe quoi ! »
@@ -140,21 +141,21 @@ const CAMS = [
   { f: 597, ...FA(FR, { headW: 0.5, yaw: 8, low: 0, ...FRX, frameY: 0.4 }), move: 10 },                                         // il se souvient
   { f: 854, ...FA([-0.1, JY, -5.2], { headW: 0.34, yaw: 24, low: 6, ...FRX }), cut: true },                                      // il verse du côté du vent
   { f: 923, pos: [3.4, 1.0, -9.8], look: [-2.2, -0.2, -5.8], fov: 50, dist: 6.5, move: 14 },                                      // le voile avance sur l'eau
-  { f: 1006, ...FA(SV1, { headW: 0.4, yaw: -12, low: 10, dutch: 3, ...SVX }), move: 8, punch: [1038] },                         // les savants rient plus fort
+  { f: 1006, ...FA(SV1, { headW: 0.4, yaw: -12, low: 10, dutch: 3, ...SVX }), cut: true, punch: [1038] },                         // les savants rient plus fort
   { f: 1083, pos: [-6.0, 0.9, -4.6], look: [-2.2, -0.3, -6.6], fov: 44, dist: 4.6, move: 12 },                                  // les rides disparaissent
   { f: 1175, pos: [-8.5, 3.6, -1.0], look: [3, -0.2, -9.5], fov: 50, dist: 13, move: 18 },                                      // le calme gagne l'étang
-  { f: 1243, ...FA(SV1, { headW: 0.4, yaw: -10, low: 10, dutch: 4, ...SVX }), move: 8, punch: [1262] },                         // un savant parie son chapeau
+  { f: 1243, ...FA(SV1, { headW: 0.4, yaw: -10, low: 10, dutch: 4, ...SVX }), move: 14, punch: [1262] },                         // un savant parie son chapeau
   // explication (bleu)
   { f: 1325, pos: [-4, 4.5, 7.5], look: [1, -0.1, -8.5], fov: 50, dist: 16, cut: true },                                       // « Tu vois, » : le vent sur l'étang
-  { f: 1372, pos: [-6.0, 0.6, -6.2], look: [-1.5, -0.2, -8.0], fov: 42, dist: 5, move: 6 },                                  // eau lisse, le vent file dessus
-  { f: 1427, pos: [2.2, 0.5, -9.2], look: [-2.2, -0.1, -7.6], fov: 42, dist: 4.8, move: 6 },                                   // il lui faut des rides pour s'accrocher
+  { f: 1372, pos: [-6.0, 0.6, -6.2], look: [-1.5, -0.2, -8.0], fov: 42, dist: 5, move: 14 },                                  // eau lisse, le vent file dessus
+  { f: 1427, pos: [2.2, 0.5, -9.2], look: [-2.2, -0.1, -7.6], fov: 42, dist: 4.8, cut: true },                                   // il lui faut des rides pour s'accrocher
   { f: 1485, pos: [200.05, 1.28, -1.0], look: [200.0, 0.9, -2.3], fov: 34, dist: 1.5, cut: true },                              // la nappe froissée, le doigt
-  { f: 1549, pos: [-7.0, 0.45, -6.8], look: [2, -0.1, -9.0], fov: 44, dist: 9, move: 6 },                                    // les rides grossissent
-  { f: 1605, pos: [-1.5, 8.5, 0.0], look: [-1.5, -0.3, -6.5], fov: 50, dist: 9, move: 6 },                                    // le film étouffe les rides (vue d'en haut)
-  { f: 1731, pos: [-6.0, 0.5, -6.8], look: [-1.5, -0.2, -8.2], fov: 40, dist: 5, move: 6 },                                   // sans prise, le vent glisse
+  { f: 1549, pos: [-7.0, 0.45, -6.8], look: [2, -0.1, -9.0], fov: 44, dist: 9, cut: true },                                    // les rides grossissent
+  { f: 1605, pos: [-1.5, 8.5, 0.0], look: [-1.5, -0.3, -6.5], fov: 50, dist: 9, move: 14 },                                    // le film étouffe les rides (vue d'en haut)
+  { f: 1731, pos: [-6.0, 0.5, -6.8], look: [-1.5, -0.2, -8.2], fov: 40, dist: 5, move: 14 },                                   // sans prise, le vent glisse
   // résultat (doré)
   { f: 1783, pos: [-3.5, 0.8, -4.0], look: [9, 0.2, -10.5], fov: 54, dist: 12, cut: true },                                      // le calme atteint l'autre rive
-  { f: 1830, pos: [2.5, 1.0, -5.0], look: [10.5, 0.4, -12], fov: 50, dist: 10, move: 24 },
+  { f: 1830, pos: [2.5, 1.0, -5.0], look: [10.5, 0.4, -12], fov: 50, dist: 10, move: 16 },
   { f: 1875, ...FA(SV1_END, { headW: 0.42, yaw: 42, low: 4, tilt: 0, ...SVX }), move: 8 },                                       // le savant se penche
   { f: 1910, ...FA(SV1_END, { headW: 0.62, yaw: 30, low: 2, frameY: 0.4, ...SVX }), move: 6, punch: [1926] },                    // bouche ouverte
   { f: 1957, pos: [SV1_END[0] + 3.2, 1.4, SV1_END[2] + 1.0], look: [SV1_END[0] - 0.3, 0.7, SV1_END[2] - 1.0], fov: 46, dist: 3.8, move: 8 },   // le chapeau tombe dans l'eau
@@ -167,14 +168,14 @@ const CAMS = [
 // caméras du souvenir : coordonnées relatives au voilier (il avance, la caméra l'accompagne)
 const SHC = [
   { f: 612, pos: [3, 5.5, 30], look: [2, 2.5, 0], fov: 46, dist: 30 },                    // le voilier (large)
-  { f: 641, pos: [-9.5, 3.4, 8.5], look: [-6.5, 2.0, 0], fov: 46, dist: 11, move: 6 },  // derrière le navire
-  { f: 685, pos: [-9, 3.0, 8], look: [-12, 0.2, 0], fov: 52, dist: 9, move: 16 },         // le sillage lisse
-  { f: 728, pos: [-12, 0.9, 5.5], look: [-13.5, -0.4, 0], fov: 46, dist: 5.5, move: 14 },  // comme repassé
-  { f: 779, pos: [-4.2, 3.7, 7.2], look: [-5.6, 3.55, 0], fov: 40, dist: 7.3, move: 6 }, // le cuisinier
+  { f: 641, pos: [-9.5, 3.4, 8.5], look: [-6.5, 2.0, 0], fov: 46, dist: 11, cut: true },  // derrière le navire
+  { f: 685, pos: [-14, 3.2, 8], look: [-6.5, 1.2, 0], fov: 50, dist: 11, move: 14 },   // la poupe à droite, le sillage lisse à gauche         // le sillage lisse
+  { f: 728, pos: [-13, 1.3, 6.2], look: [-7.0, 0.9, 0], fov: 48, dist: 8.7, move: 14 },  // comme repassé
+  { f: 779, pos: [-4.2, 3.7, 7.2], look: [-5.6, 3.55, 0], fov: 40, dist: 7.3, move: 14 }, // le cuisinier
 ];
 const shipCam = (f) => { const c = calm(SHC, f), sx = shipX(f); return { ...c, pos: [c.pos[0] + sx, c.pos[1], c.pos[2] + SHIP_Z], look: [c.look[0] + sx, c.look[1], c.look[2] + SHIP_Z] }; };
 const baseCam = (f) => (f >= 612 && f < 854 ? shipCam(f) : calm(CAMS, f));
-const TR = [{ a: 140, type: 'push' }, { a: 612, type: 'whip', dir: 1 }, { a: 854, type: 'whip', dir: -1 }, { a: 1325, type: 'push' }, { a: 1783, type: 'rise' }, { a: 2078, type: 'whip', dir: 1 }, { a: 2172, type: 'whip', dir: -1 }];
+const TR = [{ a: 140, type: 'push' }, { a: 612, type: 'whip', dir: 1 }, { a: 641, type: 'push' }, { a: 1006, type: 'push' }, { a: 1427, type: 'push' }, { a: 854, type: 'whip', dir: -1 }, { a: 1325, type: 'push' }, { a: 1485, type: 'push' }, { a: 1549, type: 'push' }, { a: 1783, type: 'rise' }, { a: 2078, type: 'whip', dir: 1 }, { a: 2172, type: 'whip', dir: -1 }];
 export const camAt = (f) => {
   const T = TR.find((t) => f >= t.a - 6 && f < t.a + 6);
   let c = T ? transition(T.type, baseCam(T.a - 7), baseCam(T.a + 6), f, T.a - 6, 12, { dir: T.dir || 1 }) : baseCam(f);
@@ -189,9 +190,9 @@ export const dofAt = (f) => { const C = camAt(f), d = C.dist ?? 5, id = shotAt(f
 export const setupCast = (T) => {
   const O = T.OUTFITS;
   O.fra = { tunic: '#2f66b8', skin: '#f0c8a0', hair: '#dcd8d2', mop: 'mop', glasses: true, brows: '#a8a49e', lapels: true, buttons: true, cuffs: '#f4f1ea', stout: true, head: 1.05, belt: '#d8aa38' };
-  O.sv1 = { tunic: '#c8312c', skin: '#f6dcc2', hat: 'bicorne', hatCol: '#241c22', brows: '#6a5a50', moustache: '#6a5a50', thin: true, legs: 1.12, lapels: true, buttons: true, cuffs: '#ffffff', plume: '#ffffff', pattern: 'stripes', patternCol: '#e0605a', medals: 2 };
+  O.sv1 = { tunic: '#c8312c', skin: '#f6dcc2', hat: 'bicorne', cocarde: false, hatCol: '#241c22', brows: '#6a5a50', moustache: '#6a5a50', thin: true, legs: 1.12, lapels: true, buttons: true, cuffs: '#ffffff', plume: '#ffffff', pattern: 'stripes', patternCol: '#e0605a', medals: 2 };
   O.sv1n = { ...O.sv1, hat: undefined, plume: undefined, hair: '#f1ede6', mop: 'quiff' };
-  O.sv2 = { tunic: '#e0a020', skin: '#d9a074', hat: 'bicorne', hatCol: '#6a4a2a', stout: true, buttons: true, cuffs: '#ffffff', brows: '#3a2a1a', lapels: true };
+  O.sv2 = { tunic: '#e0a020', skin: '#d9a074', hat: 'bicorne', cocarde: false, hatCol: '#6a4a2a', stout: true, buttons: true, cuffs: '#ffffff', brows: '#3a2a1a', lapels: true };
   O.cook = { tunic: '#f4f1ea', apron: '#ffffff', hat: 'toque', hatCol: '#ffffff', skin: '#e8b48a', moustache: '#3a2a1a', brows: '#3a2a1a', stout: true, buttons: true };
   O.mar1 = { tunic: '#3a62a8', skin: '#d9a074', cap: '#c8312c', pattern: 'stripes', patternCol: '#f4f1ea', brows: '#3a2a1a' };
   O.mar2 = { tunic: '#f4f1ea', skin: '#f0c8a0', hair: '#7a4a22', mop: 'spiky', pattern: 'vstripes', patternCol: '#3a62a8', brows: '#5a3a22' };
