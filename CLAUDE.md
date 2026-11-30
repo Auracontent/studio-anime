@@ -56,10 +56,8 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
 - **Nouveau décor quand l'histoire change de lieu.** Réutilise une bibliothèque seulement si l'histoire s'y passe vraiment ;
   sinon écris `engine/library/<lieu>.js` (château, port, désert, laboratoire, mine, village de montagne...). Chaque nouveau décor enrichit le studio.
 - **Casting épuré (par défaut, choisi le 30/11/2026) : proche de la référence, sans copier ses personnages.** Ce qui rend les personnages
-  de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`, une pointe
-  de la couleur de peau de chacun reste), **petits yeux en points noirs**, sourcils fins et courts, petite bouche, pas de joues roses,
-  **grosse tête ronde, corps en gélule dodu presque aussi large que la tête, jambes courtes** (~2,8 têtes de haut, revu le 30/11 :
-  « trop mince »), **bras et jambes en traits sombres et fins**, petites mains et petits pieds sombres, contour fin.
+  de la référence agréables, c'est la **simplicité** : tête en œuf bien lisse avec un ombrage doux, **visage très clair** (`CAST.pale`),
+  pas de joues roses, **grosse tête ronde**, **bras et jambes en traits sombres et fins**, petits pieds sombres (détails de la version actuelle, v5, juste en dessous).
   Ce qui reste à nous : costumes, coiffes et accessoires colorés et détaillés, encre prune, casting nouveau à chaque épisode.
   **Casting v5 (30/11/2026, par défaut)** : visages blancs ombrés de bleu-gris, contour de tête épais, yeux blancs à petite pupille et paupière lourde
   (air détendu par défaut), sourcils épais, grande bouche sur `laugh` / `grin`, torse fin et ajusté ombré sur un côté, grosse tête.
