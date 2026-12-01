@@ -290,6 +290,41 @@ const STYLES = {
       return { lit: [0.6, 0, K.Z0 + 3.0] };
     },
   },
+  hopital: {   // grande salle d'hôpital du XIXe : lits blancs, fenêtres hautes, armoires à fioles, lampes allumées
+    w: 12, d: 8, h: 3.8, murs: { haut: '#d6ebe4', bas: '#2f7f9a', liseré: '#fff8ec' }, sol: 'damier', solCol: ['#f2ead8', '#c9b79a'], motif: 'rayures', rideaux: '#e0603a', abatJour: '#fff0c8',
+    build(K) {
+      K.window(-3.2, 1.2, 1.5, 1.7); K.window(3.2, 1.2, 1.5, 1.7);
+      for (const x of [-4.9, -2.3, 2.3, 4.9]) { K.fond('donjon/bed_decorated', x, { s: 0.9, tint: '#ffe6dc' }); K.fond('meubles/pillow_A', x, { y: 0.55, s: 0.7 }); }
+      for (const x of [-4.9, 4.9]) K.fond('donjon/banner_thin_red', x, { y: 2.0, s: 0.9 });
+      const c1 = K.fond('meubles/cabinet_medium_decorated', -3.6, { y: 0 }); const c2 = K.fond('meubles/cabinet_small', 3.6);
+      K.sur('donjon/bottle_A_labeled_green', c2, -0.2, 0, { s: 0.7 }); K.sur('donjon/bottle_B_brown', c2, 0.2, 0, { s: 0.7 });
+      K.flame(K.pointLight(-3.6, 2.2, K.Z0 + 0.8, '#ffe0a0', 3, 6)); K.flame(K.pointLight(3.6, 2.2, K.Z0 + 0.8, '#ffe0a0', 3, 6));
+      for (const z of [-2.4, -0.4, 1.6]) { K.gauche('donjon/bed_decorated', z, { s: 0.9, tint: '#fff0e8' }); K.droite('donjon/bed_decorated', z, { s: 0.9, tint: '#ffe0d0' }); }
+      K.gauche('meubles/shelf_A_big', 3.0, { y: 1.9 }); K.droite('meubles/shelf_B_large_decorated', 3.0, { y: 1.9 });
+      K.gauche('meubles/lamp_standing', 2.6); K.droite('meubles/lamp_standing', 2.4);
+      K.gauche('donjon/pillar', -3.5, { s: 0.8 }); K.droite('donjon/pillar', -3.5, { s: 0.8 });
+      const t = K.put('donjon/table_small', -4.6, 1.5, { s: 0.9 }); K.sur('donjon/candle_lit', t, 0, 0, { s: 0.7 }); K.sur('meubles/book_set', t, 0.2, 0.1, { s: 0.8 });
+      K.put('meubles/chair_stool_wood', 2.6, 1.8, { yaw: -30 }); K.put('meubles/rug_oval_A', 0, 0.6, { s: 1.1, tint: '#ffd0c0' });
+      K.put('cuisine/door_A', K.XL + 0.5, 3.8, { yaw: 90, s: 0.9 });
+      return { lit: [-2.3, 0, K.Z0 + 1.8], bassine: [0, 0, 1.2], lits: [[-4.9, 0, K.Z0 + 1.8], [-2.3, 0, K.Z0 + 1.8], [2.3, 0, K.Z0 + 1.8], [4.9, 0, K.Z0 + 1.8]] };
+    },
+  },
+  autopsie: {   // salle sombre aux voûtes de pierre : table longue, fioles, torches (sobre, rien de macabre à l'image)
+    w: 9, d: 7, h: 3.6, murs: { haut: '#8a7aa0', bas: '#4a3f5a', liseré: '#2a2236' }, sol: 'pierre', solCol: ['#8a8498', '#4a4658'], motif: 'pierre', lambris: 0.9, lampe: false, rideaux: '#4a3f5a', abatJour: '#3a3a4a',
+    build(K) {
+      K.window(-2.6, 1.9, 1.0, 0.9);
+      const tb = K.put('donjon/table_long', 2.2, K.Z0 + 2.0, { yaw: 0, s: 1.0 });
+      const sheet = K.add(K.box(2.0, 0.22, 0.7), K.M('#f4f1e6'), 2.2, 0.98, K.Z0 + 2.0, K.g, { cast: true });
+      K.add(K.box(0.4, 0.18, 0.32), K.M('#f4f1e6'), 3.0, 1.12, K.Z0 + 2.0, K.g, { cast: true });
+      K.fond('donjon/shelf_large', -1.4, { y: 1.6 }); K.fond('donjon/shelf_small_candles', -3.4, { y: 1.8 }); K.fond('donjon/shelves', 0.5);
+      const sh = K.fond('donjon/shelf_large', 0.5, { y: 2.3 }); for (let i = 0; i < 4; i++) K.sur(K.pick(['donjon/bottle_A_brown', 'cuisine/jar_C_large', 'donjon/bottle_C_green', 'cuisine/jar_D_medium']), sh, -0.6 + i * 0.4, 0, { s: 0.75 });
+      K.gauche('donjon/barrel_small', -1.4, { s: 0.8 }); K.gauche('donjon/trunk_large_A', 0.6); K.droite('donjon/crates_stacked', -1.6, { s: 0.8 }); K.droite('donjon/chest', 1.2, { s: 0.8 });
+      K.put('donjon/candle_triple', 0.4, K.Z0 + 1.0, { y: 0, s: 1.0 }); K.put('donjon/stool', -1.8, 0.2, { yaw: 30 });
+      torche(K, -2.4, 1.8, 0, null); torche(K, 3.2, 1.8, 0, null); torche(K, 0, 1.7, 0.8, 'gauche');
+      K.put('donjon/bottle_A_labeled_brown', -2.6, -0.6, { s: 0.7 }); K.fond('donjon/banner_thin_white', 3.8, { y: 1.5, s: 0.7 });
+      return { table: [2.2, 0, K.Z0 + 3.1], porte: [0, 0, 1.4] };
+    },
+  },
   reserve: {
     murs: { haut: '#d9a066', bas: '#7a4a2a', liseré: '#4a2a1a' }, sol: 'pierre', solCol: ['#9a8a74', '#5a4a3a'], motif: 'briques', rideaux: '#7a4a2a', abatJour: '#3a2a1e',
     build(K) {
