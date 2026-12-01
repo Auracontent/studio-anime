@@ -1,0 +1,368 @@
+{
+ "duration": 69.680583,
+ "frames30": 2090,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.540667
+  ],
+  [
+   1.899833,
+   3.143
+  ],
+  [
+   3.630375,
+   5.243458
+  ],
+  [
+   5.554667,
+   6.992917
+  ],
+  [
+   7.594667,
+   8.848833
+  ],
+  [
+   9.319167,
+   10.616208
+  ],
+  [
+   11.340208,
+   12.318583
+  ],
+  [
+   12.440708,
+   14.025208
+  ],
+  [
+   14.970125,
+   15.906375
+  ],
+  [
+   16.623292,
+   18.374
+  ],
+  [
+   18.829583,
+   19.43425
+  ],
+  [
+   19.913375,
+   21.41625
+  ],
+  [
+   21.73025,
+   22.583667
+  ],
+  [
+   22.888208,
+   23.909042
+  ],
+  [
+   24.526375,
+   25.6215
+  ],
+  [
+   25.805,
+   26.708417
+  ],
+  [
+   27.509958,
+   28.005875
+  ],
+  [
+   28.47275,
+   30.028083
+  ],
+  [
+   30.544708,
+   32.283333
+  ],
+  [
+   32.974917,
+   33.5515
+  ],
+  [
+   33.673958,
+   35.455167
+  ],
+  [
+   36.248375,
+   36.9865
+  ],
+  [
+   37.486458,
+   38.85325
+  ],
+  [
+   39.692375,
+   42.513292
+  ],
+  [
+   43.008125,
+   45.65175
+  ],
+  [
+   46.121208,
+   47.472875
+  ],
+  [
+   48.112542,
+   50.813042
+  ],
+  [
+   51.599875,
+   53.990542
+  ],
+  [
+   54.724333,
+   56.258083
+  ],
+  [
+   56.896875,
+   58.377125
+  ],
+  [
+   59.068917,
+   60.095042
+  ],
+  [
+   60.445625,
+   61.01275
+  ],
+  [
+   61.452625,
+   62.26925
+  ],
+  [
+   62.974083,
+   63.952417
+  ],
+  [
+   64.575375,
+   66.211375
+  ],
+  [
+   66.945375,
+   69.194333
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce carnet a plus de cent ans,",
+   "s": 0.0,
+   "e": 1.54
+  },
+  {
+   "text": "et il faut signer pour l'ouvrir.",
+   "s": 1.88,
+   "e": 3.56
+  },
+  {
+   "text": "Il est rang\u00e9 dans une bo\u00eete doubl\u00e9e de plomb,",
+   "s": 3.56,
+   "e": 5.24
+  },
+  {
+   "text": "\u00e0 la Biblioth\u00e8que nationale,",
+   "s": 5.24,
+   "e": 6.52
+  },
+  {
+   "text": "\u00e0 Paris.",
+   "s": 6.74,
+   "e": 6.96
+  },
+  {
+   "text": "C'est le carnet de Marie Curie,",
+   "s": 6.96,
+   "e": 8.86
+  },
+  {
+   "text": "une physicienne qui vivait \u00e0 Paris.",
+   "s": 9.3,
+   "e": 10.58
+  },
+  {
+   "text": "Un visiteur ricane :",
+   "s": 11.32,
+   "e": 12.3
+  },
+  {
+   "text": "\u00ab C'est juste du vieux papier,",
+   "s": 12.3,
+   "e": 13.34
+  },
+  {
+   "text": "il ne risque rien.",
+   "s": 13.48,
+   "e": 13.98
+  },
+  {
+   "text": "\u00bb La chercheuse ne r\u00e9pond pas.",
+   "s": 13.98,
+   "e": 15.88
+  },
+  {
+   "text": "Elle travaillait dans un hangar de la rue Lhomond,",
+   "s": 16.56,
+   "e": 18.8
+  },
+  {
+   "text": "sans le savoir.",
+   "s": 18.8,
+   "e": 19.32
+  },
+  {
+   "text": "Elle y purifiait du radium,",
+   "s": 20.06,
+   "e": 21.34
+  },
+  {
+   "text": "des mois entiers,",
+   "s": 21.64,
+   "e": 22.56
+  },
+  {
+   "text": "pour en tirer quelques grains.",
+   "s": 22.78,
+   "e": 23.88
+  },
+  {
+   "text": "Le visiteur rit plus fort :",
+   "s": 24.48,
+   "e": 25.59
+  },
+  {
+   "text": "\u00ab Moi,",
+   "s": 25.59,
+   "e": 25.86
+  },
+  {
+   "text": "je l'ouvre sans signer !",
+   "s": 25.86,
+   "e": 27.01
+  },
+  {
+   "text": "\u00bb Le soir,",
+   "s": 27.01,
+   "e": 27.88
+  },
+  {
+   "text": "le couple revenait regarder les petits tubes.",
+   "s": 28.46,
+   "e": 29.96
+  },
+  {
+   "text": "Ils brillaient d'une faible lueur bleut\u00e9e.",
+   "s": 29.96,
+   "e": 32.28
+  },
+  {
+   "text": "Un jour,",
+   "s": 33.1,
+   "e": 33.42
+  },
+  {
+   "text": "Pierre garde un tube dans la poche de son gilet.",
+   "s": 33.72,
+   "e": 35.44
+  },
+  {
+   "text": "Sa peau br\u00fble,",
+   "s": 36.16,
+   "e": 36.94
+  },
+  {
+   "text": "et la plaie met des mois \u00e0 gu\u00e9rir.",
+   "s": 37.32,
+   "e": 38.76
+  },
+  {
+   "text": "Le visiteur hausse les \u00e9paules :",
+   "s": 39.56,
+   "e": 40.915
+  },
+  {
+   "text": "\u00ab Cent ans,",
+   "s": 40.915,
+   "e": 41.44
+  },
+  {
+   "text": "\u00e7a suffit pour que \u00e7a passe.",
+   "s": 41.44,
+   "e": 42.48
+  },
+  {
+   "text": "\u00bb Tu vois,",
+   "s": 42.48,
+   "e": 43.34
+  },
+  {
+   "text": "le radium est un m\u00e9tal qui s'use tr\u00e8s lentement,",
+   "s": 43.68,
+   "e": 45.66
+  },
+  {
+   "text": "en envoyant des rayons invisibles.",
+   "s": 46.08,
+   "e": 47.42
+  },
+  {
+   "text": "Il lui faut mille six cents ans pour perdre la moiti\u00e9 de sa force.",
+   "s": 48.08,
+   "e": 50.72
+  },
+  {
+   "text": "Ses poussi\u00e8res se sont coll\u00e9es sur les mains,",
+   "s": 51.56,
+   "e": 52.96
+  },
+  {
+   "text": "les habits et les pages.",
+   "s": 53.14,
+   "e": 53.9
+  },
+  {
+   "text": "Le papier lui-m\u00eame en garde la trace,",
+   "s": 54.68,
+   "e": 56.22
+  },
+  {
+   "text": "comme du sable qu'on ne peut plus \u00f4ter.",
+   "s": 56.22,
+   "e": 58.34
+  },
+  {
+   "text": "Alors le visiteur signe,",
+   "s": 58.98,
+   "e": 60.06
+  },
+  {
+   "text": "enfile des gants,",
+   "s": 60.38,
+   "e": 61.02
+  },
+  {
+   "text": "et soul\u00e8ve le couvercle.",
+   "s": 61.02,
+   "e": 62.26
+  },
+  {
+   "text": "Il touche une page,",
+   "s": 63.04,
+   "e": 63.9
+  },
+  {
+   "text": "et le compteur \u00e0 c\u00f4t\u00e9 de lui se met \u00e0 cr\u00e9piter.",
+   "s": 64.6,
+   "e": 66.18
+  },
+  {
+   "text": "Le carnet restera radioactif pendant plus de mille ans.",
+   "s": 66.8,
+   "e": 69.2
+  }
+ ]
+}
