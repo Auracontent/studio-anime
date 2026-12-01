@@ -1,0 +1,413 @@
+{
+ "duration": 78.570583,
+ "frames30": 2357,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.154458
+  ],
+  [
+   1.302333,
+   3.016792
+  ],
+  [
+   3.392542,
+   4.077333
+  ],
+  [
+   4.991208,
+   5.808333
+  ],
+  [
+   6.3775,
+   9.140708
+  ],
+  [
+   9.433,
+   10.378917
+  ],
+  [
+   11.279042,
+   12.160417
+  ],
+  [
+   12.845542,
+   13.453125
+  ],
+  [
+   13.810792,
+   14.3935
+  ],
+  [
+   15.351458,
+   16.061333
+  ],
+  [
+   16.765208,
+   18.668833
+  ],
+  [
+   19.574875,
+   19.9925
+  ],
+  [
+   20.121625,
+   20.214792
+  ],
+  [
+   20.337083,
+   22.500667
+  ],
+  [
+   23.320833,
+   24.242875
+  ],
+  [
+   25.089417,
+   26.004167
+  ],
+  [
+   27.137792,
+   29.940542
+  ],
+  [
+   30.712708,
+   32.796458
+  ],
+  [
+   33.792875,
+   34.262375
+  ],
+  [
+   34.6675,
+   35.417125
+  ],
+  [
+   36.075,
+   36.731958
+  ],
+  [
+   37.558792,
+   39.11725
+  ],
+  [
+   39.968458,
+   41.196625
+  ],
+  [
+   42.108958,
+   42.850833
+  ],
+  [
+   43.730708,
+   44.785958
+  ],
+  [
+   45.495667,
+   46.595167
+  ],
+  [
+   47.535208,
+   50.354375
+  ],
+  [
+   50.901333,
+   52.414083
+  ],
+  [
+   52.86925,
+   53.972958
+  ],
+  [
+   54.285625,
+   55.136667
+  ],
+  [
+   55.85925,
+   56.086125
+  ],
+  [
+   56.22075,
+   56.990708
+  ],
+  [
+   57.163333,
+   57.871208
+  ],
+  [
+   58.313667,
+   58.821208
+  ],
+  [
+   59.09225,
+   59.939458
+  ],
+  [
+   60.965792,
+   62.302625
+  ],
+  [
+   62.681667,
+   63.193917
+  ],
+  [
+   64.215042,
+   64.962208
+  ],
+  [
+   65.801083,
+   66.246292
+  ],
+  [
+   66.946375,
+   67.439417
+  ],
+  [
+   68.214292,
+   68.608
+  ],
+  [
+   69.380833,
+   70.33475
+  ],
+  [
+   71.409042,
+   72.129875
+  ],
+  [
+   73.018792,
+   74.604875
+  ],
+  [
+   75.700958,
+   76.281
+  ],
+  [
+   76.910375,
+   78.034917
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette petite fille accroche des lanternes dans les arbres,",
+   "s": 0.0,
+   "e": 3.04
+  },
+  {
+   "text": "en plein jour.",
+   "s": 3.34,
+   "e": 4.0
+  },
+  {
+   "text": "Lina en a sept.",
+   "s": 4.92,
+   "e": 5.74
+  },
+  {
+   "text": "Son fr\u00e8re Hugo rentre du foot par le sentier derri\u00e8re la maison,",
+   "s": 6.52,
+   "e": 8.94
+  },
+  {
+   "text": "et le lampadaire est cass\u00e9.",
+   "s": 8.94,
+   "e": 10.38
+  },
+  {
+   "text": "Hugo \u00e9clate de rire :",
+   "s": 11.2,
+   "e": 12.88
+  },
+  {
+   "text": "\u00ab Tu \u00e9claires qui ?",
+   "s": 12.88,
+   "e": 13.84
+  },
+  {
+   "text": "Les \u00e9cureuils ?",
+   "s": 13.84,
+   "e": 14.64
+  },
+  {
+   "text": "\u00bb Lina ne r\u00e9pond pas.",
+   "s": 14.64,
+   "e": 16.04
+  },
+  {
+   "text": "Elle monte sur l'escabeau et accroche la suivante.",
+   "s": 16.7,
+   "e": 18.64
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 19.48,
+   "e": 19.98
+  },
+  {
+   "text": "elle noue un ruban rouge sous chaque lanterne.",
+   "s": 20.32,
+   "e": 22.48
+  },
+  {
+   "text": "Hugo rit plus fort :",
+   "s": 23.08,
+   "e": 25.06
+  },
+  {
+   "text": "\u00ab C'est une f\u00eate pour les hiboux ?",
+   "s": 25.06,
+   "e": 26.42
+  },
+  {
+   "text": "\u00bb Le surlendemain,",
+   "s": 26.42,
+   "e": 27.96
+  },
+  {
+   "text": "elle pose un caillou blanc au pied de chaque arbre.",
+   "s": 27.96,
+   "e": 29.9
+  },
+  {
+   "text": "Hugo parie son dessert que personne n'en aura besoin.",
+   "s": 30.54,
+   "e": 32.72
+  },
+  {
+   "text": "Ce soir-l\u00e0,",
+   "s": 33.72,
+   "e": 34.64
+  },
+  {
+   "text": "le match dure,",
+   "s": 34.64,
+   "e": 35.38
+  },
+  {
+   "text": "la nuit tombe,",
+   "s": 36.04,
+   "e": 36.76
+  },
+  {
+   "text": "et le courant saute dans tout le quartier.",
+   "s": 36.76,
+   "e": 39.1
+  },
+  {
+   "text": "Hugo coupe par le sentier.",
+   "s": 39.94,
+   "e": 41.18
+  },
+  {
+   "text": "Il ne voit plus ses pieds,",
+   "s": 42.08,
+   "e": 43.48
+  },
+  {
+   "text": "tr\u00e9buche sur une racine,",
+   "s": 43.48,
+   "e": 44.74
+  },
+  {
+   "text": "et ne retrouve plus la maison.",
+   "s": 44.74,
+   "e": 46.54
+  },
+  {
+   "text": "Tu vois,",
+   "s": 47.6,
+   "e": 47.92
+  },
+  {
+   "text": "la nuit,",
+   "s": 48.08,
+   "e": 48.3
+  },
+  {
+   "text": "un chemin connu par c\u0153ur devient un labyrinthe.",
+   "s": 48.58,
+   "e": 50.34
+  },
+  {
+   "text": "C'est comme chercher ton lit dans le noir.",
+   "s": 50.34,
+   "e": 52.22
+  },
+  {
+   "text": "Sans un point de lumi\u00e8re,",
+   "s": 52.82,
+   "e": 53.76
+  },
+  {
+   "text": "les yeux ne servent \u00e0 rien.",
+   "s": 54.32,
+   "e": 55.12
+  },
+  {
+   "text": "Mais une lanterne en montre une autre,",
+   "s": 55.86,
+   "e": 57.84
+  },
+  {
+   "text": "et le chemin se dessine tout seul.",
+   "s": 57.84,
+   "e": 59.88
+  },
+  {
+   "text": "Lina les allume une par une,",
+   "s": 60.86,
+   "e": 62.26
+  },
+  {
+   "text": "depuis la maison.",
+   "s": 62.26,
+   "e": 63.2
+  },
+  {
+   "text": "Hugo l\u00e8ve la t\u00eate.",
+   "s": 64.24,
+   "e": 64.92
+  },
+  {
+   "text": "Une flamme,",
+   "s": 65.7,
+   "e": 66.3
+  },
+  {
+   "text": "puis une autre,",
+   "s": 66.86,
+   "e": 67.42
+  },
+  {
+   "text": "puis sept,",
+   "s": 68.22,
+   "e": 68.58
+  },
+  {
+   "text": "qui le ram\u00e8nent jusqu'\u00e0 la porte.",
+   "s": 69.3,
+   "e": 70.28
+  },
+  {
+   "text": "Il arrive plein de boue,",
+   "s": 71.38,
+   "e": 72.16
+  },
+  {
+   "text": "et Lina l'attend avec la derni\u00e8re lanterne.",
+   "s": 72.16,
+   "e": 74.62
+  },
+  {
+   "text": "Et le lendemain,",
+   "s": 75.56,
+   "e": 76.28
+  },
+  {
+   "text": "c'est Hugo qui tient l'escabeau.",
+   "s": 76.28,
+   "e": 78.1
+  }
+ ]
+}
