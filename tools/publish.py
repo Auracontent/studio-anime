@@ -2,7 +2,7 @@
 """Publish finished videos from the Hugging Face dataset to YouTube and TikTok through the Zernio API.
 
 usage:
-  python3 tools/publish.py                    # publish the oldest video with status "ready" (one per run)
+  python3 tools/publish.py                    # publish the newest video with status "ready" (one per run)
   python3 tools/publish.py --slug <slug>      # publish this one (even if already published: use --force)
   python3 tools/publish.py --dry-run          # show what would be sent, send nothing
   python3 tools/publish.py --list-accounts    # print the Zernio account ids (to fill the secrets)
@@ -15,6 +15,7 @@ env:
   PUBLISH_AI_LABEL=1                     disclose AI-generated content (YouTube synthetic media, TikTok AI label). Default on.
   TIKTOK_PRIVACY=PUBLIC_TO_EVERYONE      TikTok privacy level
   YOUTUBE_VISIBILITY=public              YouTube visibility (public / unlisted / private)
+  PUBLISH_ORDER=newest                   which ready video goes first: newest (default) or oldest
 
 Each platform is a separate Zernio post (its own caption). After success, <slug>/meta.json on Hugging Face gets
 status "published", published_at and the Zernio post ids, so the video is never published twice."""
@@ -80,10 +81,12 @@ if slug:
     pick = next((m for m in M if m.get("slug") == slug), None) or sys.exit(f"{slug} not found in {REPO}")
     if pick.get("status") == "published" and not flag("--force"): sys.exit(f"{slug} already published (use --force)")
 else:
-    ready = sorted((m for m in M if m.get("status") == "ready"), key=lambda m: m.get("created_at", ""))
+    # Newest first by default (the video generated last night goes out at midday); PUBLISH_ORDER=oldest = queue order.
+    newest = os.environ.get("PUBLISH_ORDER", "newest").strip().lower() != "oldest"
+    ready = sorted((m for m in M if m.get("status") == "ready"), key=lambda m: m.get("created_at", ""), reverse=newest)
     if not ready: print("Nothing to publish: no video with status 'ready'."); sys.exit(0)
     # Slot by format (Paris time): before 15:00 -> "Histoire vraie" (midday), after -> "Vie quotidienne" (evening).
-    # Format is read from inbox/<slug>/NOTES.md ("Format : ..."). No video of the wanted format: oldest ready one.
+    # Format is read from inbox/<slug>/NOTES.md ("Format : ..."). No video of the wanted format: first ready one (newest by default).
     # PUBLISH_FORMAT=histoire|quotidienne forces the slot; PUBLISH_FORMAT=any turns the routing off.
     import re
     from zoneinfo import ZoneInfo
@@ -96,7 +99,7 @@ else:
         want = "histoire" if datetime.datetime.now(ZoneInfo("Europe/Paris")).hour < 15 else "quotidienne"
     match = [m for m in ready if want == "any" or fmt(m.get("slug", "")) == want]
     pick = (match or ready)[0]
-    print(f"Slot: {want} -> {'match' if match else 'no video of this format, oldest ready one'}")
+    print(f"Slot: {want} -> {'match' if match else 'no video of this format, first ready one'}")
 slug = pick["slug"]; print(f"Publishing {slug}: {pick.get('youtube_title', pick.get('title'))}")
 
 def series_line(m):
