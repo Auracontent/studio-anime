@@ -39,6 +39,9 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
 - **L'objet clé en vedette.** L'objet dont parle l'histoire (lentille, rail, taxi, corde...) a au moins un plan rapproché où il remplit le cadre,
   et il change d'état sous nos yeux (il apparaît, se casse, se transforme, s'allume).
 - **La fin reboucle.** La dernière phrase et la dernière image renvoient à la première (même lieu ou même objet), pour donner envie de revoir.
+- **Le plant se voit, puis revient** (voir « Idées et scripts ») : chaque plant listé dans `NOTES.md` est **à l'image** au moment prévu
+  (dans le cadre, lisible, sans flèche ni texte qui l'explique), et son retour a **un plan rapproché sur le même objet**, cadré pareil,
+  pour qu'on fasse le lien sans le son. Note dans `PLAN.md` la ligne du plant et celle du retour.
 
 ## Le style Pourkoipa (mesuré sur la référence, à respecter)
 - **Personnages GRANDS dans le cadre.** C'est la règle la plus visible. Cadre tes plans avec `frameOn()` / `frameTwo()` de `engine/motion.js` :
@@ -351,6 +354,12 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
 6. **Le résultat (10 dernières secondes)** : on **voit** le résultat, et il **retombe sur le moqueur** (sa tête, son pari perdu, son silence).
    La dernière phrase est **la plus grosse révélation**, courte, et la vidéo s'arrête sur son dernier mot : **pas de morale après**.
    Elle peut rappeler l'objet de la première image (la boucle visuelle du moteur fait le reste).
+- **1 ou 2 plants par vidéo** (testé depuis le 03/12/2026) : un détail **montré** dans les 15 premières secondes et **jamais expliqué**
+  (un crochet glissé entre les pierres, une cicatrice, un objet dans une poche), qui **revient** pendant « Tu vois, » ou dans le résultat
+  et prend alors tout son sens (« Ah… c'était pour ça ! »). La voix peut le nommer en passant (« Et à chaque pierre, il ajoute un petit crochet. »),
+  jamais dire à quoi il sert avant le retour. Pour une histoire vraie, le plant est **un vrai détail de l'histoire**, vérifié comme les autres
+  faits (il a sa ligne dans le tableau des sources) : on choisit de le montrer tôt, on ne l'invente pas. Pour une Vie quotidienne, il est inventé
+  avec le reste. Pas de plant forcé : si l'histoire n'a aucun détail qui se prête au jeu, écris « Plant : aucun (raison) ».
 - **Façon de raconter** : comme un ami qui raconte un truc incroyable à un autre ; tutoiement du spectateur ; présent ; phrases de 8 à 15 mots
   (médiane ~13), nombres écrits en lettres ; **pas de date ni de titre**, et **un seul nom propre de personne au plus** (« un ingénieur écossais »
   plutôt que nom + prénom + titre) ; si une date est utile, une seule, après l'accroche (« il y a deux cents ans »). Aucune phrase qui décrit
@@ -374,6 +383,7 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   par une grande chaîne : sinon, autre angle).
 - Écrire `inbox/<slug>/script.txt` (texte à lire seul) et `inbox/<slug>/NOTES.md` (ligne « Format : Histoire vraie » ou « Format : Vie quotidienne »,
   ligne « Série : Le monde insolite | France insolite | La science qu'on peut voir | Les grandes arnaques | aucune », ligne « Moqueur : qui, et sa réplique »,
+  ligne « Plant : <le détail> (phrase n, vers <s> s) -> retour (phrase n, vers <s> s) » pour chaque plant,
   le tableau des faits et sources pour une histoire vraie, conseils d'enregistrement : voix Riko de Google AI Studio,
   et un **plan visuel** : pour chaque phrase, l'action qu'on verra, l'ambiance et l'effet ; l'image d'accroche des 2 premières secondes ; le héros).
 
