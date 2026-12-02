@@ -1,0 +1,397 @@
+{
+ "duration": 72.101667,
+ "frames30": 2163,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.260208
+  ],
+  [
+   1.385708,
+   2.733
+  ],
+  [
+   3.076958,
+   3.402708
+  ],
+  [
+   4.156583,
+   6.782833
+  ],
+  [
+   7.03575,
+   8.379833
+  ],
+  [
+   9.067625,
+   10.346542
+  ],
+  [
+   10.945125,
+   12.099333
+  ],
+  [
+   13.014125,
+   14.205
+  ],
+  [
+   14.361167,
+   14.691292
+  ],
+  [
+   15.568292,
+   16.342917
+  ],
+  [
+   17.247042,
+   18.049
+  ],
+  [
+   18.195333,
+   18.586042
+  ],
+  [
+   19.2225,
+   19.664542
+  ],
+  [
+   20.325,
+   20.989333
+  ],
+  [
+   21.914708,
+   22.797792
+  ],
+  [
+   23.004375,
+   24.708458
+  ],
+  [
+   25.719458,
+   26.217667
+  ],
+  [
+   26.907,
+   27.271625
+  ],
+  [
+   28.303208,
+   28.941583
+  ],
+  [
+   29.182625,
+   29.273958
+  ],
+  [
+   29.61325,
+   30.59225
+  ],
+  [
+   31.16875,
+   32.855125
+  ],
+  [
+   33.67925,
+   34.577042
+  ],
+  [
+   35.270167,
+   36.92925
+  ],
+  [
+   37.877875,
+   38.374125
+  ],
+  [
+   39.251333,
+   40.504292
+  ],
+  [
+   41.4625,
+   42.760667
+  ],
+  [
+   43.835292,
+   45.690125
+  ],
+  [
+   46.319375,
+   47.305375
+  ],
+  [
+   47.635167,
+   48.438792
+  ],
+  [
+   49.03275,
+   50.274417
+  ],
+  [
+   51.27275,
+   51.905167
+  ],
+  [
+   52.411875,
+   53.135542
+  ],
+  [
+   53.605417,
+   54.674625
+  ],
+  [
+   56.056042,
+   56.968042
+  ],
+  [
+   57.691333,
+   58.847083
+  ],
+  [
+   59.821792,
+   60.713417
+  ],
+  [
+   61.547,
+   62.157625
+  ],
+  [
+   62.994917,
+   65.63025
+  ],
+  [
+   66.390542,
+   67.131
+  ],
+  [
+   68.104042,
+   70.613208
+  ],
+  [
+   71.140875,
+   71.613417
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme frappe une montagne enti\u00e8re avec un simple marteau.",
+   "s": 0.0,
+   "e": 2.76
+  },
+  {
+   "text": "Tout seul.",
+   "s": 3.0,
+   "e": 3.38
+  },
+  {
+   "text": "Il vit dans un village indien,",
+   "s": 4.18,
+   "e": 5.3
+  },
+  {
+   "text": "juste derri\u00e8re cette montagne.",
+   "s": 5.4,
+   "e": 6.44
+  },
+  {
+   "text": "De l'autre c\u00f4t\u00e9,",
+   "s": 6.98,
+   "e": 7.6
+  },
+  {
+   "text": "il y a l'h\u00f4pital.",
+   "s": 7.76,
+   "e": 9.04
+  },
+  {
+   "text": "Mais pour y aller,",
+   "s": 9.04,
+   "e": 9.54
+  },
+  {
+   "text": "il faut faire le tour :",
+   "s": 9.7,
+   "e": 11.153
+  },
+  {
+   "text": "cinquante-cinq kilom\u00e8tres.",
+   "s": 11.153,
+   "e": 12.98
+  },
+  {
+   "text": "Un jour,",
+   "s": 12.98,
+   "e": 13.32
+  },
+  {
+   "text": "sa femme tombe,",
+   "s": 13.46,
+   "e": 14.18
+  },
+  {
+   "text": "bless\u00e9e.",
+   "s": 14.18,
+   "e": 14.68
+  },
+  {
+   "text": "Elle n'arrive jamais \u00e0 temps.",
+   "s": 15.54,
+   "e": 16.36
+  },
+  {
+   "text": "Alors il prend un marteau et un burin,",
+   "s": 17.22,
+   "e": 19.64
+  },
+  {
+   "text": "et il attaque la roche.",
+   "s": 20.06,
+   "e": 20.98
+  },
+  {
+   "text": "Les voisins ricanent :",
+   "s": 21.98,
+   "e": 23.38
+  },
+  {
+   "text": "\u00ab Tu vas d\u00e9placer la montagne avec \u00e7a ?",
+   "s": 23.38,
+   "e": 25.06
+  },
+  {
+   "text": "\u00bb Il ne r\u00e9pond pas.",
+   "s": 25.06,
+   "e": 26.22
+  },
+  {
+   "text": "Il frappe.",
+   "s": 26.22,
+   "e": 28.14
+  },
+  {
+   "text": "Un an passe.",
+   "s": 28.14,
+   "e": 28.78
+  },
+  {
+   "text": "Les voisins rient plus fort :",
+   "s": 29.3,
+   "e": 31.16
+  },
+  {
+   "text": "\u00ab Tu es fou !",
+   "s": 31.16,
+   "e": 31.84
+  },
+  {
+   "text": "La montagne ne bougera pas !",
+   "s": 31.84,
+   "e": 33.58
+  },
+  {
+   "text": "\u00bb Cinq ans passent.",
+   "s": 33.58,
+   "e": 34.56
+  },
+  {
+   "text": "Ils disent qu'il abandonnera avant la saison des pluies.",
+   "s": 35.1,
+   "e": 36.96
+  },
+  {
+   "text": "Dix ans.",
+   "s": 37.82,
+   "e": 38.36
+  },
+  {
+   "text": "La montagne a toujours l'air intacte.",
+   "s": 39.2,
+   "e": 40.54
+  },
+  {
+   "text": "Pour eux,",
+   "s": 41.36,
+   "e": 41.7
+  },
+  {
+   "text": "il est le fou du village.",
+   "s": 41.8,
+   "e": 42.68
+  },
+  {
+   "text": "Tu vois,",
+   "s": 43.82,
+   "e": 44.0
+  },
+  {
+   "text": "un coup de burin n'enl\u00e8ve presque rien.",
+   "s": 44.12,
+   "e": 45.68
+  },
+  {
+   "text": "Mais frappe chaque jour,",
+   "s": 46.16,
+   "e": 47.28
+  },
+  {
+   "text": "sans jamais t'arr\u00eater,",
+   "s": 47.56,
+   "e": 48.92
+  },
+  {
+   "text": "et la pierre finit par c\u00e9der.",
+   "s": 48.92,
+   "e": 50.22
+  },
+  {
+   "text": "C'est comme une goutte d'eau :",
+   "s": 50.22,
+   "e": 52.4
+  },
+  {
+   "text": "elle ne creuse rien,",
+   "s": 52.4,
+   "e": 53.1
+  },
+  {
+   "text": "sauf quand elle ne s'arr\u00eate jamais.",
+   "s": 53.52,
+   "e": 54.62
+  },
+  {
+   "text": "Vingt-deux ans plus tard,",
+   "s": 54.62,
+   "e": 56.94
+  },
+  {
+   "text": "un passage s'ouvre dans la roche.",
+   "s": 57.68,
+   "e": 58.86
+  },
+  {
+   "text": "Cent dix m\u00e8tres de long,",
+   "s": 58.86,
+   "e": 60.74
+  },
+  {
+   "text": "plus haut qu'une maison.",
+   "s": 61.4,
+   "e": 62.1
+  },
+  {
+   "text": "Les voisins qui riaient le traversent pour la premi\u00e8re fois,",
+   "s": 63.1,
+   "e": 65.64
+  },
+  {
+   "text": "en silence.",
+   "s": 66.3,
+   "e": 66.84
+  },
+  {
+   "text": "Et le trajet jusqu'\u00e0 l'h\u00f4pital passe de cinquante-cinq kilom\u00e8tres \u00e0 quinze.",
+   "s": 67.96,
+   "e": 71.5
+  }
+ ]
+}
