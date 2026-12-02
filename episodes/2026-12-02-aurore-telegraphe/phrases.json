@@ -1,0 +1,349 @@
+{
+ "duration": 69.171667,
+ "frames30": 2075,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.093833
+  ],
+  [
+   2.661958,
+   3.716083
+  ],
+  [
+   4.602542,
+   6.783208
+  ],
+  [
+   7.361625,
+   10.061
+  ],
+  [
+   11.085333,
+   11.629333
+  ],
+  [
+   12.122125,
+   12.981625
+  ],
+  [
+   13.604875,
+   15.042875
+  ],
+  [
+   15.182917,
+   16.731458
+  ],
+  [
+   17.009625,
+   18.160792
+  ],
+  [
+   18.844625,
+   19.151917
+  ],
+  [
+   19.379083,
+   22.268417
+  ],
+  [
+   23.124542,
+   24.316458
+  ],
+  [
+   24.455708,
+   25.440458
+  ],
+  [
+   26.162667,
+   27.367125
+  ],
+  [
+   28.083292,
+   28.733958
+  ],
+  [
+   29.511625,
+   30.496208
+  ],
+  [
+   30.747042,
+   32.793958
+  ],
+  [
+   33.65525,
+   34.526875
+  ],
+  [
+   35.277875,
+   35.793917
+  ],
+  [
+   36.526625,
+   37.59725
+  ],
+  [
+   38.467917,
+   42.382375
+  ],
+  [
+   42.569458,
+   43.354875
+  ],
+  [
+   43.608667,
+   44.2555
+  ],
+  [
+   44.520708,
+   45.282917
+  ],
+  [
+   46.027792,
+   46.741458
+  ],
+  [
+   47.525875,
+   52.415
+  ],
+  [
+   53.0525,
+   55.278167
+  ],
+  [
+   56.000458,
+   58.093333
+  ],
+  [
+   58.629375,
+   59.32525
+  ],
+  [
+   59.526917,
+   59.647167
+  ],
+  [
+   59.79075,
+   60.666875
+  ],
+  [
+   61.438208,
+   62.914333
+  ],
+  [
+   63.139708,
+   63.922083
+  ],
+  [
+   64.708333,
+   67.396833
+  ],
+  [
+   68.023875,
+   68.468958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme d\u00e9branche la pile de son t\u00e9l\u00e9graphe\u2026 et le message passe quand m\u00eame.",
+   "s": 0.0,
+   "e": 3.62
+  },
+  {
+   "text": "Nous sommes \u00e0 Boston,",
+   "s": 4.46,
+   "e": 5.24
+  },
+  {
+   "text": "il y a plus de cent soixante ans.",
+   "s": 5.52,
+   "e": 6.82
+  },
+  {
+   "text": "Le t\u00e9l\u00e9graphe est le seul moyen d'envoyer un message en quelques secondes.",
+   "s": 7.3,
+   "e": 10.1
+  },
+  {
+   "text": "Cette nuit-l\u00e0,",
+   "s": 10.82,
+   "e": 12.16
+  },
+  {
+   "text": "les fils deviennent fous.",
+   "s": 12.16,
+   "e": 13.0
+  },
+  {
+   "text": "Les op\u00e9rateurs re\u00e7oivent des d\u00e9charges,",
+   "s": 13.58,
+   "e": 15.02
+  },
+  {
+   "text": "des \u00e9tincelles jaillissent des poteaux,",
+   "s": 15.18,
+   "e": 16.48
+  },
+  {
+   "text": "et le papier des machines prend feu.",
+   "s": 16.88,
+   "e": 18.18
+  },
+  {
+   "text": "Dehors,",
+   "s": 18.84,
+   "e": 19.12
+  },
+  {
+   "text": "le ciel est rouge et vert,",
+   "s": 19.36,
+   "e": 20.48
+  },
+  {
+   "text": "si brillant qu'on pourrait lire le journal.",
+   "s": 20.7,
+   "e": 22.06
+  },
+  {
+   "text": "Alors l'op\u00e9rateur de Boston a une id\u00e9e absurde.",
+   "s": 23.08,
+   "e": 25.46
+  },
+  {
+   "text": "Il \u00e9crit \u00e0 son coll\u00e8gue de Portland :",
+   "s": 26.06,
+   "e": 28.08
+  },
+  {
+   "text": "coupe ta pile.",
+   "s": 28.08,
+   "e": 28.64
+  },
+  {
+   "text": "Les coll\u00e8gues ricanent :",
+   "s": 29.46,
+   "e": 30.513
+  },
+  {
+   "text": "\u00ab Un t\u00e9l\u00e9graphe sans pile ?",
+   "s": 30.513,
+   "e": 31.88
+  },
+  {
+   "text": "Autant parler \u00e0 un mur !",
+   "s": 31.88,
+   "e": 33.18
+  },
+  {
+   "text": "\u00bb Il coupe aussi la sienne.",
+   "s": 33.18,
+   "e": 34.46
+  },
+  {
+   "text": "Il tape un mot.",
+   "s": 35.22,
+   "e": 35.78
+  },
+  {
+   "text": "L'aiguille de Portland bouge.",
+   "s": 35.78,
+   "e": 37.58
+  },
+  {
+   "text": "Le courant du ciel est parfois si fort qu'il double leur pile,",
+   "s": 38.42,
+   "e": 40.92
+  },
+  {
+   "text": "parfois si faible qu'il l'annule.",
+   "s": 41.08,
+   "e": 42.72
+  },
+  {
+   "text": "Ils attendent,",
+   "s": 42.72,
+   "e": 43.36
+  },
+  {
+   "text": "ils r\u00e9essaient,",
+   "s": 43.62,
+   "e": 44.5
+  },
+  {
+   "text": "et la phrase passe.",
+   "s": 44.5,
+   "e": 45.16
+  },
+  {
+   "text": "Les rieurs se taisent.",
+   "s": 46.02,
+   "e": 46.74
+  },
+  {
+   "text": "Tu vois,",
+   "s": 47.58,
+   "e": 48.1
+  },
+  {
+   "text": "ce soir-l\u00e0,",
+   "s": 48.26,
+   "e": 48.9
+  },
+  {
+   "text": "le Soleil a crach\u00e9 un immense nuage charg\u00e9 d'\u00e9lectricit\u00e9 vers la Terre.",
+   "s": 48.9,
+   "e": 52.34
+  },
+  {
+   "text": "En arrivant,",
+   "s": 52.98,
+   "e": 53.42
+  },
+  {
+   "text": "il secoue le champ magn\u00e9tique de la plan\u00e8te.",
+   "s": 53.72,
+   "e": 55.28
+  },
+  {
+   "text": "Et un long fil de cuivre dans un champ qui bouge,",
+   "s": 55.88,
+   "e": 58.06
+  },
+  {
+   "text": "\u00e7a fabrique du courant,",
+   "s": 58.06,
+   "e": 59.36
+  },
+  {
+   "text": "comme la dynamo de ton v\u00e9lo.",
+   "s": 59.6,
+   "e": 60.68
+  },
+  {
+   "text": "Ils bavardent ainsi environ deux heures,",
+   "s": 60.68,
+   "e": 62.9
+  },
+  {
+   "text": "sans une seule pile.",
+   "s": 63.1,
+   "e": 63.9
+  },
+  {
+   "text": "Cette nuit-l\u00e0,",
+   "s": 64.6,
+   "e": 65.38
+  },
+  {
+   "text": "ce n'est pas l'op\u00e9rateur qui a envoy\u00e9 le message.",
+   "s": 65.38,
+   "e": 67.28
+  },
+  {
+   "text": "C'est le Soleil.",
+   "s": 67.28,
+   "e": 68.56
+  }
+ ]
+}

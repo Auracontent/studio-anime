@@ -87,12 +87,16 @@ export function buildInterieur(ctx, MK, o = {}) {
     const wg = new THREE.Group(); g.add(wg);
     if (side === 'fond') wg.position.set(x, 0, Z0 + 0.02); else { wg.position.set(side === 'gauche' ? XL + 0.02 : XR - 0.02, 0, zc); wg.rotation.y = side === 'gauche' ? Math.PI / 2 : -Math.PI / 2; }
     const skyT = cv(256, 256, (c, w_, h_) => {
-      const gr = c.createLinearGradient(0, 0, 0, h_); if (dehors === 'nuit') { gr.addColorStop(0, '#1a2460'); gr.addColorStop(1, '#4a5aa8'); } else { gr.addColorStop(0, '#5aa8f0'); gr.addColorStop(1, '#d8f0ff'); }
+      const gr = c.createLinearGradient(0, 0, 0, h_); if (dehors === 'aurore') { gr.addColorStop(0, '#1a1650'); gr.addColorStop(1, '#4a2f78'); } else if (dehors === 'nuit') { gr.addColorStop(0, '#1a2460'); gr.addColorStop(1, '#4a5aa8'); } else { gr.addColorStop(0, '#5aa8f0'); gr.addColorStop(1, '#d8f0ff'); }
       c.fillStyle = gr; c.fillRect(0, 0, w_, h_);
-      if (dehors === 'nuit') { c.fillStyle = '#fff6d8'; c.beginPath(); c.arc(190, 60, 22, 0, 7); c.fill(); for (let k = 0; k < 30; k++) { c.fillRect(r() * w_, r() * h_ * 0.6, 2, 2); } }
+      if (dehors === 'aurore') {   // aurore boréale : rideaux verts et rouges, étoiles
+        c.fillStyle = '#fff'; for (let k = 0; k < 24; k++) c.fillRect(r() * w_, r() * h_ * 0.5, 2, 2);
+        for (let i = 0; i < 16; i++) { const x0 = i * 17 + r() * 8, hh = 90 + r() * 110, gg = c.createLinearGradient(0, 0, 0, hh); gg.addColorStop(0, 'rgba(255,60,90,0.95)'); gg.addColorStop(0.45, 'rgba(255,90,140,0.7)'); gg.addColorStop(1, 'rgba(60,255,140,0.0)'); c.fillStyle = gg; c.fillRect(x0, 10 + r() * 20, 15, hh); }
+        for (let i = 0; i < 12; i++) { const x0 = i * 23 + r() * 10, gg = c.createLinearGradient(0, 80, 0, 230); gg.addColorStop(0, 'rgba(70,255,150,0.0)'); gg.addColorStop(0.5, 'rgba(70,255,150,0.85)'); gg.addColorStop(1, 'rgba(70,255,150,0.2)'); c.fillStyle = gg; c.fillRect(x0, 80, 16, 150); }
+      } else if (dehors === 'nuit') { c.fillStyle = '#fff6d8'; c.beginPath(); c.arc(190, 60, 22, 0, 7); c.fill(); for (let k = 0; k < 30; k++) { c.fillRect(r() * w_, r() * h_ * 0.6, 2, 2); } }
       else { c.fillStyle = 'rgba(255,255,255,0.95)'; for (const [cx, cy, s] of [[60, 60, 26], [95, 52, 30], [130, 64, 22], [200, 110, 18], [228, 104, 22]]) { c.beginPath(); c.arc(cx, cy, s, 0, 7); c.fill(); } }
-      c.fillStyle = dehors === 'nuit' ? '#2a2f5a' : '#7aa0c8'; for (let i = 0; i < 6; i++) { const bw = 30 + r() * 30, bh = 40 + r() * 70, bx = i * 46 - 10; c.fillRect(bx, h_ - bh, bw, bh); }
-      c.fillStyle = dehors === 'nuit' ? '#ffd86a' : '#e8f4ff'; for (let k = 0; k < 14; k++) c.fillRect(r() * w_, h_ - 20 - r() * 70, 6, 8);
+      c.fillStyle = dehors === 'aurore' ? '#1c1838' : dehors === 'nuit' ? '#2a2f5a' : '#7aa0c8'; for (let i = 0; i < 6; i++) { const bw = 30 + r() * 30, bh = 40 + r() * 70, bx = i * 46 - 10; c.fillRect(bx, h_ - bh, bw, bh); }
+      c.fillStyle = (dehors === 'nuit' || dehors === 'aurore') ? '#ffd86a' : '#e8f4ff'; for (let k = 0; k < 14; k++) c.fillRect(r() * w_, h_ - 20 - r() * 70, 6, 8);
     });
     const pane = add(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: P.tex(skyT), fog: false }), 0, y0 + h / 2, 0.12, wg, NC);
     const fr = M(murs.liseré), t = 0.12;
@@ -102,7 +106,7 @@ export function buildInterieur(ctx, MK, o = {}) {
     add(box(w + 0.5, 0.08, 0.36), fr, 0, y0 - 0.12, 0.26, wg, NC);   // appui
     // rideaux
     const cur = M(ST.rideaux || '#e8483a'); for (const k of [-1, 1]) add(box(0.34, h + 0.5, 0.06), cur, k * (w / 2 + 0.3), y0 + h / 2 + 0.05, 0.3, wg, NC);
-    if (dehors !== 'nuit') {   // tache de soleil sur le sol (lumière qui entre)
+    if (dehors !== 'nuit' && dehors !== 'aurore') {   // tache de soleil sur le sol (lumière qui entre)
       const pT = cv(128, 128, (c) => { const gr = c.createRadialGradient(64, 64, 8, 64, 64, 64); gr.addColorStop(0, 'rgba(255,240,190,0.55)'); gr.addColorStop(1, 'rgba(255,240,190,0)'); c.fillStyle = gr; c.fillRect(0, 0, 128, 128); });
       const pm = new THREE.MeshBasicMaterial({ map: P.tex(pT), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false });
       const patch = add(new THREE.PlaneGeometry(w * 1.6, 2.4), pm, 0.4, 0.02, 1.6, wg, NC); patch.rotation.x = -Math.PI / 2; patch.userData.ndSkip = true; patch.renderOrder = 1;
