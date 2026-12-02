@@ -8,7 +8,7 @@ video: tools/publish.py uses it to add a link to another video of the same serie
 """
 import json, sys, pathlib
 P = pathlib.Path(__file__).resolve().parent.parent / 'series.json'
-TAGS = {'France insolite': '#FranceInsolite', "La science qu'on peut voir": '#ScienceQuOnPeutVoir', 'Les grandes arnaques': '#GrandesArnaques'}
+TAGS = {'Le monde insolite': '#MondeInsolite', 'France insolite': '#FranceInsolite', "La science qu'on peut voir": '#ScienceQuOnPeutVoir', 'Les grandes arnaques': '#GrandesArnaques'}
 def load(): return json.loads(P.read_text(encoding='utf-8'))
 def main(a):
     S = load()

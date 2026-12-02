@@ -222,8 +222,9 @@ Démo et planche : `episodes/_demo-style/web/story.js` (avant / après, visages,
   Jamais d'« abonne-toi » dans la voix ni à l'écran. (Le code reste dans `engine/main.js`, désactivé : ne pas le réactiver.)
 
 ## Les séries (pour enchaîner les vidéos, rien à l'écran)
-- Chaque « Histoire vraie » appartient si possible à une des 3 séries de la chaîne, listées dans `series.json` :
-  **France insolite** (un lieu, un événement ou un personnage français étonnant), **La science qu'on peut voir**
+- Chaque « Histoire vraie » appartient si possible à une des 4 séries de la chaîne, listées dans `series.json` :
+  **Le monde insolite** (un lieu, un événement ou un personnage étonnant, n'importe où dans le monde),
+  **France insolite** (la même chose en France, quand c'est l'histoire la plus forte du moment), **La science qu'on peut voir**
   (physique, psychologie, nature : un phénomène qu'on montre avec un objet), **Les grandes arnaques** (escroqueries, tricheries,
   règles qui se retournent contre leurs auteurs). Une histoire qui n'entre dans aucune n'a pas de série ; « Vie quotidienne » n'en a jamais.
 - **Rien dans la vidéo** : ni badge, ni texte, ni mention dans la voix. La série sert seulement à la publication :
@@ -363,12 +364,16 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   peuvent être dramatisés ; les dates, chiffres et résultats jamais.
 - **Écris des phrases qu'on peut montrer** : un verbe d'action concret par phrase (porter, couler, exploser, couper, courir), pas des idées abstraites.
 - **Sujets qui marchent** : un fait vrai qui a l'air faux, un geste qu'on peut dessiner en une image, des gens qui s'en moquent, un résultat qu'on voit,
-  une explication simple qu'un enfant de 12 ans comprend ; un lieu français reconnaissable si possible.
+  une explication simple qu'un enfant de 12 ans comprend ; un lieu, un objet ou un personnage **que tout le monde connaît, n'importe où
+  dans le monde** (les pyramides, le Titanic, un samouraï, une fusée, un pharaon, New York, le Japon…).
+- **Accroche « tu »** (ce que font les chaînes d'histoires qui dépassent 500 000 vues par Short) : quand l'histoire s'y prête, mets le
+  spectateur dedans dès la première phrase (« Tu es pilote, ton moteur s'arrête au-dessus de l'océan. », « Si tu tombes dans cette rivière… »).
+  On reprend la logique (le spectateur au centre), jamais leurs titres, leurs sujets ni leurs blagues.
 - **Avant d'écrire**, vérifie que l'histoire passe les 6 tests : une image (le geste se dessine en un plan), un vrai rire ou doute à l'époque,
   un résultat visible, une explication en une phrase, un cœur documenté (pas une légende), et **frais** (pas déjà racontée de la même façon
   par une grande chaîne : sinon, autre angle).
 - Écrire `inbox/<slug>/script.txt` (texte à lire seul) et `inbox/<slug>/NOTES.md` (ligne « Format : Histoire vraie » ou « Format : Vie quotidienne »,
-  ligne « Série : France insolite | La science qu'on peut voir | Les grandes arnaques | aucune », ligne « Moqueur : qui, et sa réplique »,
+  ligne « Série : Le monde insolite | France insolite | La science qu'on peut voir | Les grandes arnaques | aucune », ligne « Moqueur : qui, et sa réplique »,
   le tableau des faits et sources pour une histoire vraie, conseils d'enregistrement : voix Riko de Google AI Studio,
   et un **plan visuel** : pour chaque phrase, l'action qu'on verra, l'ambiance et l'effet ; l'image d'accroche des 2 premières secondes ; le héros).
 
@@ -381,16 +386,19 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
 - Cette section s'applique au format **Histoire vraie**. Pour **Vie quotidienne**, varie l'émotion, le lieu (école, bureau, famille...)
   et les personnages d'un épisode à l'autre.
 - Regarde les 5 derniers épisodes (`episodes/` et `inbox/`, par date) et leur `NOTES.md`/`meta.json` avant de choisir.
-- **Mélange 7/3** : environ 7 vidéos sur 10 = une histoire **française** (lieu, invention, personnage, événement) dans une famille de thèmes
-  qui marche ; environ 3 sur 10 = un **phénomène universel** qui marche chez la référence (psychologie, cerveau, physique, probabilités,
-  nature), raconté à notre façon avec nos sources, si possible avec un exemple ou un chercheur français.
-  Si les 3 derniers épisodes sont tous « français », fais un universel, et inversement.
+- **Le monde entier, sans quota français** (décidé le 02/12/2026, remplace le « mélange 7/3 ») : choisis **l'histoire la plus forte**,
+  quel que soit le pays et l'époque (Japon, Égypte, États-Unis, Antiquité, Moyen Âge, espace, océan…), pour un public francophone
+  (France, Belgique, Suisse, Québec, Afrique). Une histoire française seulement quand c'est la plus forte disponible, jamais par principe.
+  Pourquoi : nos « Histoires vraies », surtout françaises et scientifiques, ont une médiane de 1 371 vues contre 2 298 pour les
+  « Vie quotidienne », qui parlent à tout le monde ; et les chaînes d'histoires qui font des centaines de milliers de vues sont généralistes.
+  Évite ce qui ne parle qu'aux Français (SNCF, départements, émissions de télé) ou explique-le en trois mots.
+  Pas plus de 2 histoires françaises sur les 5 derniers épisodes.
 - **Jamais deux fois de suite** la même **époque** (ex. la Première Guerre mondiale : faux Paris 1918, taxis 1914 -> pas de 14-18 au prochain),
   la même **catégorie** (guerre, ingénierie, science, psychologie, métier insolite, crime/arnaque, nature, sport, nourriture, transport, argent),
   ni le même **décor** de bibliothèque.
 - Varie aussi le **ton** : certaines histoires sont drôles (arnaque, astuce absurde), d'autres impressionnantes (ingénierie, record),
   d'autres surprenantes (psychologie). Et varie l'**ambiance** : jour d'été, intérieur, montagne, mer, nuit seulement si l'histoire l'exige.
-- Écris dans `NOTES.md` une ligne « Diversité : » qui dit la catégorie, l'époque, français/universel, et en quoi c'est différent des 3 derniers.
+- Écris dans `NOTES.md` une ligne « Diversité : » qui dit la catégorie, l'époque, le pays, et en quoi c'est différent des 3 derniers.
 
 ## Nos chiffres (stats.md, généré par tools/mystats.py : prime sur trends.md)
 - `stats.md` classe NOS vidéos de plus de 48 h (vues, × la médiane de la chaîne, j'aime + commentaires, et si les secrets Analytics
@@ -416,7 +424,7 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   Il sert à savoir **quels thèmes** marchent, pas quoi copier.
 - Méthode : regroupe les titres du haut du classement en **familles** (ex. « paradoxe d'ingénierie », « objet antique qui a changé l'histoire »,
   « métier insolite », « astuce de marins / de soldats », « pourquoi les choses sont comme ça »), repère la famille la plus forte,
-  surtout dans « Ce qui monte en ce moment », puis trouve **une autre histoire vraie de cette famille**, de préférence avec un angle français.
+  surtout dans « Ce qui monte en ce moment », puis trouve **une autre histoire vraie de cette famille**, n'importe où dans le monde.
 - Interdits : traduire ou adapter un titre de la référence, reprendre son déroulé, ses blagues, ses personnages ou ses décors.
   Si le phénomène est le même que dans une vidéo de la référence (ex. la dilatation des rails), l'histoire doit être différente :
   autre lieu, autre époque, autre angle, script écrit à partir de tes propres sources.
