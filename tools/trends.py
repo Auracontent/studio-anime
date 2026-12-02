@@ -91,11 +91,16 @@ for h in CFG.get("channels", []) + found:
 rows.sort(key=lambda r: r["views"], reverse=True)
 json.dump({"generated": now.isoformat(timespec="seconds"), "videos": rows}, open(OUT.replace(".md", ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 fresh = sorted([r for r in rows if r["days"] <= 60], key=lambda r: r["views_per_day"], reverse=True)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from trends_rank import exploding
+boom = exploding(rows)
 def table(rs):
-    L = ["| # | Vues | Vues/jour | Durée | Publié | Titre | Chaîne |", "|---|---:|---:|---:|---|---|---|"]
+    x = any("x_channel" in r for r in rs)
+    L = ["| # | Vues | Vues/jour |" + (" × chaîne |" if x else "") + " Durée | Publié | Titre | Chaîne |",
+         "|---|---:|---:|" + ("---:|" if x else "") + "---:|---|---|---|"]
     esc = lambda t: t.replace("|", "/").replace("[", "(").replace("]", ")")
-    L += [f"| {i + 1} | {r['views']:,} | {r['views_per_day']:,} | {r['duration_s']} s | {r['published']} | ".replace(",", " ")
-          + f"[{esc(r['title'])}]({r['url']}) | {r['channel']} |" for i, r in enumerate(rs)]
+    L += [f"| {i + 1} | {r['views']:,} | {r['views_per_day']:,} | ".replace(",", " ") + (f"{r['x_channel']} × | " if x else "")
+          + f"{r['duration_s']} s | {r['published']} | " + f"[{esc(r['title'])}]({r['url']}) | {r['channel']} |" for i, r in enumerate(rs)]
     return "\n".join(L)
 md = [f"# Tendances (généré le {now:%Y-%m-%d})", "",
       "Données publiques (titres et chiffres) des chaînes de `tendances.json`. Sert à repérer les **thèmes** qui marchent ;",
@@ -103,6 +108,10 @@ md = [f"# Tendances (généré le {now:%Y-%m-%d})", "",
       "Chaînes lues : " + ", ".join(sorted({r["channel"] for r in rows})) + ".",
       "Les chaînes anglophones servent à repérer des familles de thèmes et des mécaniques (HPC) ; on raconte en français, avec nos sources,",
       "jamais une traduction ou une adaptation de leurs vidéos.", "",
+      "## Ce qui explose (moins de 14 jours, au moins 2 × la médiane de sa chaîne, par vues/jour)", "",
+      "Le signal le plus fort : un sujet qui fait beaucoup plus que d'habitude pour sa chaîne prend EN CE MOMENT. "
+      "Regroupe ces titres en familles ; une famille qui revient 2 fois ou plus passe avant les autres.", "",
+      table(boom[:20]) if boom else "_Rien ne dépasse 2 × la médiane de sa chaîne ces 14 derniers jours._", "",
       f"## Les {TOP} plus vues (tout temps)", "", table(rows[:TOP]), "",
       "## Ce qui monte en ce moment (60 derniers jours, par vues/jour)", "", table(fresh[:25])]
 # per channel: its 5 best, so a big channel does not hide the others
