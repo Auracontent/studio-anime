@@ -428,6 +428,8 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   « pourquoi les choses sont comme ça ») ; une famille qui revient 2 fois ou plus passe avant tout le reste. Sinon, prends la famille
   la plus forte de « Ce qui monte en ce moment », puis du classement de tous les temps. Trouve ensuite **une autre histoire vraie de
   cette famille**, n'importe où dans le monde (même famille, autre histoire ; ou la même histoire par un angle qu'ils n'ont pas pris).
+  Si une piste de la « Réserve » de `sujets.md` appartient à la famille choisie, tu peux la prendre (vérifie ses faits comme les autres) ;
+  sinon, trouve ta propre histoire. Note dans `NOTES.md` la famille, les vidéos de « Ce qui explose » qui l'ont inspirée et leur « × chaîne ».
 - Interdits : traduire ou adapter un titre de la référence, reprendre son déroulé, ses blagues, ses personnages ou ses décors.
   Si le phénomène est le même que dans une vidéo de la référence (ex. la dilatation des rails), l'histoire doit être différente :
   autre lieu, autre époque, autre angle, script écrit à partir de tes propres sources.
