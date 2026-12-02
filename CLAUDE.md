@@ -422,9 +422,12 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   (recherche YouTube en français sur les requêtes de `tendances.json` → `discover`, 90 derniers jours, Shorts les plus vus ; liste dans
   `tendances_auto.json`), avec la durée de chaque vidéo (titres et chiffres publics uniquement).
   Il sert à savoir **quels thèmes** marchent, pas quoi copier.
-- Méthode : regroupe les titres du haut du classement en **familles** (ex. « paradoxe d'ingénierie », « objet antique qui a changé l'histoire »,
-  « métier insolite », « astuce de marins / de soldats », « pourquoi les choses sont comme ça »), repère la famille la plus forte,
-  surtout dans « Ce qui monte en ce moment », puis trouve **une autre histoire vraie de cette famille**, n'importe où dans le monde.
+- Méthode : **commence par « Ce qui explose »** (vidéos de moins de 14 jours qui font au moins 2 fois la médiane de leur chaîne :
+  le sujet prend en ce moment, au-delà du public habituel de la chaîne). Regroupe ces titres en **familles** (ex. « soldat qui ne sait
+  pas que la guerre est finie », « paradoxe d'ingénierie », « objet antique qui a changé l'histoire », « métier insolite »,
+  « pourquoi les choses sont comme ça ») ; une famille qui revient 2 fois ou plus passe avant tout le reste. Sinon, prends la famille
+  la plus forte de « Ce qui monte en ce moment », puis du classement de tous les temps. Trouve ensuite **une autre histoire vraie de
+  cette famille**, n'importe où dans le monde (même famille, autre histoire ; ou la même histoire par un angle qu'ils n'ont pas pris).
 - Interdits : traduire ou adapter un titre de la référence, reprendre son déroulé, ses blagues, ses personnages ou ses décors.
   Si le phénomène est le même que dans une vidéo de la référence (ex. la dilatation des rails), l'histoire doit être différente :
   autre lieu, autre époque, autre angle, script écrit à partir de tes propres sources.
