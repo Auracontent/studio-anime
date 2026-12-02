@@ -1,0 +1,375 @@
+{
+ "duration": 64.461667,
+ "frames30": 1934,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.804625
+  ],
+  [
+   0.939417,
+   1.433958
+  ],
+  [
+   1.565833,
+   2.49875
+  ],
+  [
+   3.111875,
+   5.774458
+  ],
+  [
+   6.351333,
+   9.355458
+  ],
+  [
+   10.080875,
+   11.591875
+  ],
+  [
+   12.185125,
+   13.195417
+  ],
+  [
+   13.695542,
+   14.175333
+  ],
+  [
+   14.989417,
+   15.732458
+  ],
+  [
+   15.889625,
+   16.657875
+  ],
+  [
+   17.233708,
+   19.151125
+  ],
+  [
+   19.316042,
+   19.71325
+  ],
+  [
+   20.43525,
+   21.434292
+  ],
+  [
+   21.613417,
+   21.751042
+  ],
+  [
+   21.876417,
+   22.975583
+  ],
+  [
+   23.80125,
+   26.954542
+  ],
+  [
+   27.605792,
+   28.841667
+  ],
+  [
+   28.996542,
+   30.670208
+  ],
+  [
+   31.571708,
+   32.158083
+  ],
+  [
+   32.356333,
+   33.994833
+  ],
+  [
+   34.392667,
+   35.593875
+  ],
+  [
+   36.525833,
+   37.307917
+  ],
+  [
+   37.880958,
+   39.168292
+  ],
+  [
+   39.91825,
+   40.261792
+  ],
+  [
+   40.542833,
+   41.145083
+  ],
+  [
+   41.36,
+   42.396667
+  ],
+  [
+   43.055292,
+   44.528417
+  ],
+  [
+   44.89825,
+   46.023875
+  ],
+  [
+   46.495125,
+   46.944667
+  ],
+  [
+   47.2625,
+   48.251167
+  ],
+  [
+   49.051917,
+   50.131042
+  ],
+  [
+   50.326417,
+   50.810208
+  ],
+  [
+   51.6445,
+   52.288542
+  ],
+  [
+   52.601875,
+   54.477542
+  ],
+  [
+   55.131,
+   57.5675
+  ],
+  [
+   58.469208,
+   59.736917
+  ],
+  [
+   60.004542,
+   60.363417
+  ],
+  [
+   61.236125,
+   62.510042
+  ],
+  [
+   62.808917,
+   63.926042
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce vieux monsieur met un pot de terre dans son frigo.",
+   "s": 0.0,
+   "e": 2.44
+  },
+  {
+   "text": "Joseph habite au troisi\u00e8me \u00e9tage,",
+   "s": 3.1,
+   "e": 4.66
+  },
+  {
+   "text": "autour d'une petite cour.",
+   "s": 4.66,
+   "e": 5.68
+  },
+  {
+   "text": "Sa petite-fille In\u00e8s f\u00eate ses sept ans en avril,",
+   "s": 6.3,
+   "e": 8.32
+  },
+  {
+   "text": "et il lui a promis un cadeau.",
+   "s": 8.32,
+   "e": 9.42
+  },
+  {
+   "text": "Son voisin Gaston ricane :",
+   "s": 10.18,
+   "e": 12.16
+  },
+  {
+   "text": "\u00ab Tu gardes de la terre au frais ?",
+   "s": 12.16,
+   "e": 13.5
+  },
+  {
+   "text": "Pour les gla\u00e7ons ?",
+   "s": 13.5,
+   "e": 14.5
+  },
+  {
+   "text": "\u00bb Joseph sourit et referme la porte.",
+   "s": 14.5,
+   "e": 16.58
+  },
+  {
+   "text": "Un mois plus tard,",
+   "s": 17.26,
+   "e": 17.8
+  },
+  {
+   "text": "il sort le pot sur son balcon,",
+   "s": 18.02,
+   "e": 19.08
+  },
+  {
+   "text": "sous la pluie.",
+   "s": 19.08,
+   "e": 19.76
+  },
+  {
+   "text": "Gaston rit plus fort :",
+   "s": 20.34,
+   "e": 21.65
+  },
+  {
+   "text": "\u00ab Il pousse des cailloux,",
+   "s": 21.65,
+   "e": 22.6
+  },
+  {
+   "text": "ton truc ?",
+   "s": 22.66,
+   "e": 23.5
+  },
+  {
+   "text": "\u00bb En d\u00e9cembre,",
+   "s": 23.5,
+   "e": 24.3
+  },
+  {
+   "text": "Joseph couvre le pot d'une vieille couverture,",
+   "s": 24.48,
+   "e": 26.32
+  },
+  {
+   "text": "sous la neige.",
+   "s": 26.32,
+   "e": 26.94
+  },
+  {
+   "text": "Gaston pr\u00e9vient toute la cour :",
+   "s": 27.54,
+   "e": 28.96
+  },
+  {
+   "text": "\u00ab Venez voir,",
+   "s": 28.96,
+   "e": 29.56
+  },
+  {
+   "text": "il soigne un pot vide !",
+   "s": 29.76,
+   "e": 31.34
+  },
+  {
+   "text": "\u00bb En janvier,",
+   "s": 31.34,
+   "e": 32.12
+  },
+  {
+   "text": "Gaston parie sa meilleure bouteille :",
+   "s": 32.4,
+   "e": 34.15
+  },
+  {
+   "text": "\u00ab Il ne sortira rien de l\u00e0 !",
+   "s": 34.15,
+   "e": 35.97
+  },
+  {
+   "text": "\u00bb Joseph ne dit rien.",
+   "s": 35.97,
+   "e": 37.32
+  },
+  {
+   "text": "Il remplit son arrosoir.",
+   "s": 37.86,
+   "e": 39.04
+  },
+  {
+   "text": "Tu vois,",
+   "s": 39.8,
+   "e": 40.24
+  },
+  {
+   "text": "dans la terre,",
+   "s": 40.56,
+   "e": 41.08
+  },
+  {
+   "text": "il y a des oignons de tulipe.",
+   "s": 41.42,
+   "e": 42.36
+  },
+  {
+   "text": "Ils ont besoin de plusieurs mois de froid pour croire que l'hiver est fini.",
+   "s": 42.96,
+   "e": 45.98
+  },
+  {
+   "text": "Comme toi,",
+   "s": 46.54,
+   "e": 46.9
+  },
+  {
+   "text": "qui ne te l\u00e8ves pas sans r\u00e9veil.",
+   "s": 47.2,
+   "e": 48.2
+  },
+  {
+   "text": "Au premier rayon de soleil,",
+   "s": 49.06,
+   "e": 50.12
+  },
+  {
+   "text": "ils se r\u00e9veillent.",
+   "s": 50.12,
+   "e": 51.48
+  },
+  {
+   "text": "D\u00e9but avril,",
+   "s": 51.48,
+   "e": 52.2
+  },
+  {
+   "text": "le pot d\u00e9borde de tulipes rouges.",
+   "s": 52.64,
+   "e": 55.08
+  },
+  {
+   "text": "In\u00e8s arrive en courant et saute dans les bras de son grand-p\u00e8re.",
+   "s": 55.08,
+   "e": 58.38
+  },
+  {
+   "text": "Gaston regarde son balcon vide,",
+   "s": 58.38,
+   "e": 59.68
+  },
+  {
+   "text": "puis le pot.",
+   "s": 59.88,
+   "e": 61.24
+  },
+  {
+   "text": "Le soir,",
+   "s": 61.24,
+   "e": 61.52
+  },
+  {
+   "text": "il frappe chez Joseph,",
+   "s": 61.66,
+   "e": 62.38
+  },
+  {
+   "text": "avec un pot vide dans les mains.",
+   "s": 62.68,
+   "e": 63.94
+  }
+ ]
+}
