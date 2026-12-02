@@ -20,6 +20,7 @@ API = "https://www.googleapis.com/youtube/v3/"
 START = "Commence ici"
 DESC = {START: "Les histoires préférées des curieux, les plus vues en premier. Commence par la première… Pourkoipa ? 🤔",
         "Histoires vraies": "Des faits vrais qui ont l'air faux, vérifiés et racontés en dessin animé. Une nouvelle histoire chaque jour.",
+        "Le monde insolite": "Des lieux, des inventions et des personnages du monde entier qu'on ne t'a jamais racontés.",
         "France insolite": "Des lieux, des inventions et des personnages français qu'on ne t'a jamais racontés.",
         "La science qu'on peut voir": "Physique, cerveau, nature : des phénomènes étonnants qu'on montre avec un objet.",
         "Les grandes arnaques": "Escroqueries géniales, tricheries et règles qui se retournent contre leurs auteurs."}
