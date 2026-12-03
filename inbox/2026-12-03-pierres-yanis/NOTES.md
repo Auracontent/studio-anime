@@ -2,7 +2,7 @@
 
 Format : Vie quotidienne
 Série : aucune
-Durée : 68 s visées, ~225 mots (6 temps complets : accroche, décor, moqueur, trois montées, « Tu vois, », résultat).
+Durée : 72 s visées, 231 mots (6 temps complets : accroche, décor, moqueur, trois montées, « Tu vois, », résultat).
 Chiffres : le boulet de Foucault (75 % regardé) s'ouvre sur un objet qui remplit le cadre et bouge déjà, en lumière chaude ; les ouvertures « personnage debout qui ne fait rien » tombent à 54-55 %. J'ouvre donc sur un sac à dos énorme que des mains remplissent de pierres (plein cadre, mouvement, plein soleil). Les « Vie quotidienne » à moqueur (mur d'Inès 3886 vues, médiane 2,4×) battent les histoires vraies : je garde le moqueur franc et le retournement visible qui retombe sur lui.
 Public : stats d'audience indisponibles (secrets Analytics absents) ; histoire universelle (cartable, école, sortie en colline), rien qui ne parle qu'aux Français, ton léger et bienveillant.
 Diversité : vie quotidienne (chemin d'école puis sentier de colline en automne), émotion = persévérance silencieuse -> force mise au service de celui qui se moquait ; dernières VQ : sentier/jardin (petite sœur), immeuble (grand-père), fournil, bus, bureau, école (cour), cuisine, chantier, descente. Premier décor de randonnée/colline rocheuse, héros garçon face à un champion de course, mouvement de montée puis portage. Fiction : ni date ni lieu réel, rien présenté comme vrai ; pas de sujet grave (une cheville tordue, aucune gravité).
