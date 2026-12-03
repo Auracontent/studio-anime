@@ -1,0 +1,409 @@
+{
+ "duration": 69.931667,
+ "frames30": 2098,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.713333
+  ],
+  [
+   3.850917,
+   4.440458
+  ],
+  [
+   4.80325,
+   5.804208
+  ],
+  [
+   6.58475,
+   7.396167
+  ],
+  [
+   7.639583,
+   9.0035
+  ],
+  [
+   9.376708,
+   10.985875
+  ],
+  [
+   11.91325,
+   14.785375
+  ],
+  [
+   15.524208,
+   15.64125
+  ],
+  [
+   16.043958,
+   17.086042
+  ],
+  [
+   17.316083,
+   17.507125
+  ],
+  [
+   17.950792,
+   19.364792
+  ],
+  [
+   19.518,
+   20.914083
+  ],
+  [
+   21.395792,
+   22.617083
+  ],
+  [
+   23.519375,
+   24.577167
+  ],
+  [
+   25.320167,
+   26.003
+  ],
+  [
+   26.166208,
+   26.94675
+  ],
+  [
+   27.719333,
+   27.955667
+  ],
+  [
+   28.280833,
+   29.602125
+  ],
+  [
+   30.22775,
+   31.759042
+  ],
+  [
+   32.549292,
+   33.496583
+  ],
+  [
+   34.029958,
+   35.014708
+  ],
+  [
+   35.174708,
+   36.084792
+  ],
+  [
+   36.904917,
+   39.161708
+  ],
+  [
+   39.69575,
+   41.830917
+  ],
+  [
+   42.376958,
+   44.114417
+  ],
+  [
+   44.850458,
+   45.298083
+  ],
+  [
+   45.555083,
+   48.359667
+  ],
+  [
+   48.97325,
+   50.912333
+  ],
+  [
+   51.164375,
+   52.169292
+  ],
+  [
+   52.329458,
+   53.678583
+  ],
+  [
+   54.346583,
+   56.781833
+  ],
+  [
+   57.371,
+   58.499375
+  ],
+  [
+   59.545083,
+   59.975208
+  ],
+  [
+   60.877083,
+   61.605542
+  ],
+  [
+   62.266458,
+   62.425333
+  ],
+  [
+   63.354542,
+   64.305458
+  ],
+  [
+   65.019708,
+   65.506583
+  ],
+  [
+   65.96525,
+   66.70275
+  ],
+  [
+   67.542583,
+   67.855667
+  ],
+  [
+   68.094167,
+   69.383083
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet empereur fait renifler une pi\u00e8ce d'or \u00e0 son propre fils.",
+   "s": 0.0,
+   "e": 2.6
+  },
+  {
+   "text": "Nous sommes \u00e0 Rome,",
+   "s": 3.54,
+   "e": 4.38
+  },
+  {
+   "text": "il y a pr\u00e8s de deux mille ans.",
+   "s": 4.8,
+   "e": 5.84
+  },
+  {
+   "text": "Au coin de chaque rue,",
+   "s": 6.54,
+   "e": 7.34
+  },
+  {
+   "text": "une grande jarre attend les passants,",
+   "s": 7.64,
+   "e": 8.94
+  },
+  {
+   "text": "et les caisses de l'empire sont vides.",
+   "s": 9.26,
+   "e": 10.96
+  },
+  {
+   "text": "Alors Vespasien invente un imp\u00f4t sur le contenu de ces jarres.",
+   "s": 11.96,
+   "e": 15.46
+  },
+  {
+   "text": "Oui,",
+   "s": 15.46,
+   "e": 15.64
+  },
+  {
+   "text": "celui des toilettes publiques.",
+   "s": 16.04,
+   "e": 17.08
+  },
+  {
+   "text": "Son fils Titus ricane :",
+   "s": 17.84,
+   "e": 19.27
+  },
+  {
+   "text": "\u00ab Un imp\u00f4t sur les toilettes ?",
+   "s": 19.27,
+   "e": 21.26
+  },
+  {
+   "text": "P\u00e8re,",
+   "s": 21.26,
+   "e": 21.6
+  },
+  {
+   "text": "tu as vraiment le nez fin !",
+   "s": 21.76,
+   "e": 22.99
+  },
+  {
+   "text": "\u00bb Dans les rues,",
+   "s": 22.99,
+   "e": 23.86
+  },
+  {
+   "text": "tout le monde rigole.",
+   "s": 23.96,
+   "e": 24.52
+  },
+  {
+   "text": "Titus parie que personne ne paiera.",
+   "s": 25.24,
+   "e": 26.86
+  },
+  {
+   "text": "Pourtant,",
+   "s": 27.64,
+   "e": 27.96
+  },
+  {
+   "text": "les files s'allongent devant les jarres.",
+   "s": 28.32,
+   "e": 30.06
+  },
+  {
+   "text": "Les marchands r\u00e2lent,",
+   "s": 30.06,
+   "e": 31.08
+  },
+  {
+   "text": "mais ils paient.",
+   "s": 31.08,
+   "e": 32.4
+  },
+  {
+   "text": "Titus,",
+   "s": 32.4,
+   "e": 32.82
+  },
+  {
+   "text": "lui,",
+   "s": 32.82,
+   "e": 33.0
+  },
+  {
+   "text": "insiste :",
+   "s": 33.0,
+   "e": 33.69
+  },
+  {
+   "text": "\u00ab Cet argent est sale,",
+   "s": 33.69,
+   "e": 34.9
+  },
+  {
+   "text": "il ne rapportera rien !",
+   "s": 35.18,
+   "e": 36.38
+  },
+  {
+   "text": "\u00bb Quelques semaines plus tard,",
+   "s": 36.38,
+   "e": 37.82
+  },
+  {
+   "text": "les coffres d\u00e9bordent.",
+   "s": 38.06,
+   "e": 39.16
+  },
+  {
+   "text": "Les soldats sont pay\u00e9s,",
+   "s": 39.68,
+   "e": 40.54
+  },
+  {
+   "text": "les routes r\u00e9par\u00e9es.",
+   "s": 40.72,
+   "e": 41.38
+  },
+  {
+   "text": "Tu vois,",
+   "s": 42.3,
+   "e": 42.66
+  },
+  {
+   "text": "le secret est dans la jarre.",
+   "s": 42.78,
+   "e": 44.14
+  },
+  {
+   "text": "Les foulons,",
+   "s": 44.76,
+   "e": 45.28
+  },
+  {
+   "text": "les blanchisseurs de Rome,",
+   "s": 45.56,
+   "e": 46.5
+  },
+  {
+   "text": "s'en servent pour nettoyer la laine.",
+   "s": 46.5,
+   "e": 48.28
+  },
+  {
+   "text": "En vieillissant,",
+   "s": 48.92,
+   "e": 49.44
+  },
+  {
+   "text": "ce liquide donne de l'ammoniaque.",
+   "s": 49.7,
+   "e": 51.18
+  },
+  {
+   "text": "Elle d\u00e9colle la graisse,",
+   "s": 51.18,
+   "e": 52.14
+  },
+  {
+   "text": "comme certains produits de ta cuisine.",
+   "s": 52.32,
+   "e": 53.54
+  },
+  {
+   "text": "Alors on raconte que l'empereur prend la premi\u00e8re pi\u00e8ce d'or de l'imp\u00f4t.",
+   "s": 54.26,
+   "e": 57.22
+  },
+  {
+   "text": "Il la met sous le nez de Titus :",
+   "s": 57.22,
+   "e": 58.79
+  },
+  {
+   "text": "\u00ab \u00c7a sent mauvais ?",
+   "s": 58.79,
+   "e": 60.72
+  },
+  {
+   "text": "\u00bb Titus la renifle.",
+   "s": 60.72,
+   "e": 61.58
+  },
+  {
+   "text": "\u00ab Non.",
+   "s": 61.58,
+   "e": 62.42
+  },
+  {
+   "text": "\u00bb Et Vespasien sourit :",
+   "s": 62.42,
+   "e": 64.47
+  },
+  {
+   "text": "\u00ab Pourtant,",
+   "s": 64.47,
+   "e": 65.32
+  },
+  {
+   "text": "elle vient bien de l\u00e0.",
+   "s": 65.86,
+   "e": 66.68
+  },
+  {
+   "text": "\u00bb Depuis,",
+   "s": 66.68,
+   "e": 67.84
+  },
+  {
+   "text": "on dit que l'argent n'a pas d'odeur.",
+   "s": 68.08,
+   "e": 69.38
+  }
+ ]
+}
