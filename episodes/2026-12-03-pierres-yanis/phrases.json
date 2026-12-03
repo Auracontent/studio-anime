@@ -1,0 +1,394 @@
+{
+ "duration": 66.491667,
+ "frames30": 1995,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.205
+  ],
+  [
+   3.679125,
+   4.579
+  ],
+  [
+   4.8955,
+   6.905208
+  ],
+  [
+   7.636333,
+   9.689292
+  ],
+  [
+   10.158333,
+   11.438792
+  ],
+  [
+   12.198625,
+   13.16425
+  ],
+  [
+   13.7265,
+   16.678917
+  ],
+  [
+   17.440625,
+   19.527125
+  ],
+  [
+   19.979833,
+   20.099
+  ],
+  [
+   20.256333,
+   21.093792
+  ],
+  [
+   22.12225,
+   25.376292
+  ],
+  [
+   25.870542,
+   26.166833
+  ],
+  [
+   26.293333,
+   27.080417
+  ],
+  [
+   27.295042,
+   28.37425
+  ],
+  [
+   29.167083,
+   30.006625
+  ],
+  [
+   30.267542,
+   30.768917
+  ],
+  [
+   31.75725,
+   33.731833
+  ],
+  [
+   34.292333,
+   35.307917
+  ],
+  [
+   35.469708,
+   36.773417
+  ],
+  [
+   37.576125,
+   37.909875
+  ],
+  [
+   38.40325,
+   39.082917
+  ],
+  [
+   39.394583,
+   40.697167
+  ],
+  [
+   41.190917,
+   41.71625
+  ],
+  [
+   42.135708,
+   43.174208
+  ],
+  [
+   43.958375,
+   44.414458
+  ],
+  [
+   44.727083,
+   47.248875
+  ],
+  [
+   47.837042,
+   48.596625
+  ],
+  [
+   48.823042,
+   49.999667
+  ],
+  [
+   50.200125,
+   50.813625
+  ],
+  [
+   51.0035,
+   51.344667
+  ],
+  [
+   52.199833,
+   53.396792
+  ],
+  [
+   53.728458,
+   54.938125
+  ],
+  [
+   55.092625,
+   55.957625
+  ],
+  [
+   56.736833,
+   57.0615
+  ],
+  [
+   57.258292,
+   58.175292
+  ],
+  [
+   58.492167,
+   58.840458
+  ],
+  [
+   59.409083,
+   60.137667
+  ],
+  [
+   60.911167,
+   62.463667
+  ],
+  [
+   63.316708,
+   63.76625
+  ],
+  [
+   64.258333,
+   66.07675
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on remplit son sac \u00e0 dos de grosses pierres,",
+   "s": 0.0,
+   "e": 2.34
+  },
+  {
+   "text": "avant d'aller \u00e0 l'\u00e9cole.",
+   "s": 2.34,
+   "e": 3.41
+  },
+  {
+   "text": "Yanis a onze ans,",
+   "s": 3.41,
+   "e": 4.6
+  },
+  {
+   "text": "et la classe grimpe au sommet de la colline \u00e0 la fin du mois.",
+   "s": 4.6,
+   "e": 6.9
+  },
+  {
+   "text": "Th\u00e9o,",
+   "s": 7.64,
+   "e": 7.88
+  },
+  {
+   "text": "le champion de course,",
+   "s": 8.12,
+   "e": 8.82
+  },
+  {
+   "text": "\u00e9clate de rire :",
+   "s": 9.06,
+   "e": 9.86
+  },
+  {
+   "text": "\u00ab Tu t'entra\u00eenes pour devenir un \u00e2ne ?",
+   "s": 9.86,
+   "e": 11.78
+  },
+  {
+   "text": "\u00bb Yanis ne r\u00e9pond rien.",
+   "s": 11.78,
+   "e": 13.14
+  },
+  {
+   "text": "Il laisse pendre la grande sangle rouge cousue sur le c\u00f4t\u00e9 de son sac.",
+   "s": 13.74,
+   "e": 16.62
+  },
+  {
+   "text": "Une semaine plus tard,",
+   "s": 17.36,
+   "e": 18.12
+  },
+  {
+   "text": "Th\u00e9o le d\u00e9passe en courant :",
+   "s": 18.56,
+   "e": 19.76
+  },
+  {
+   "text": "\u00ab Tu avances comme un escargot !",
+   "s": 19.76,
+   "e": 21.43
+  },
+  {
+   "text": "\u00bb La semaine suivante,",
+   "s": 21.43,
+   "e": 22.74
+  },
+  {
+   "text": "Yanis monte l'escalier,",
+   "s": 22.74,
+   "e": 24.14
+  },
+  {
+   "text": "rouge et en sueur.",
+   "s": 24.14,
+   "e": 25.26
+  },
+  {
+   "text": "Th\u00e9o parie son go\u00fbter :",
+   "s": 25.86,
+   "e": 27.1
+  },
+  {
+   "text": "\u00ab Tu n'arriveras jamais au sommet !",
+   "s": 27.1,
+   "e": 28.733
+  },
+  {
+   "text": "\u00bb Yanis serre les dents,",
+   "s": 28.733,
+   "e": 29.98
+  },
+  {
+   "text": "et il continue.",
+   "s": 29.98,
+   "e": 30.72
+  },
+  {
+   "text": "Le grand jour,",
+   "s": 31.56,
+   "e": 32.22
+  },
+  {
+   "text": "la classe grimpe le sentier.",
+   "s": 32.64,
+   "e": 33.72
+  },
+  {
+   "text": "Th\u00e9o file devant,",
+   "s": 34.4,
+   "e": 35.24
+  },
+  {
+   "text": "les bras en l'air,",
+   "s": 35.24,
+   "e": 36.04
+  },
+  {
+   "text": "et crie victoire.",
+   "s": 36.04,
+   "e": 36.76
+  },
+  {
+   "text": "Sauf que,",
+   "s": 37.28,
+   "e": 37.94
+  },
+  {
+   "text": "tout pr\u00e8s du sommet,",
+   "s": 38.38,
+   "e": 39.08
+  },
+  {
+   "text": "son pied glisse sur un caillou.",
+   "s": 39.44,
+   "e": 40.68
+  },
+  {
+   "text": "Il tombe,",
+   "s": 41.18,
+   "e": 41.7
+  },
+  {
+   "text": "et sa cheville se tord.",
+   "s": 41.7,
+   "e": 43.92
+  },
+  {
+   "text": "Tu vois,",
+   "s": 43.92,
+   "e": 44.16
+  },
+  {
+   "text": "un muscle qu'on charge un peu chaque jour devient plus fort.",
+   "s": 44.72,
+   "e": 47.14
+  },
+  {
+   "text": "C'est comme ton cartable :",
+   "s": 47.14,
+   "e": 48.8
+  },
+  {
+   "text": "le premier jour il p\u00e8se une tonne,",
+   "s": 48.8,
+   "e": 50.02
+  },
+  {
+   "text": "un mois plus tard tu l'oublies.",
+   "s": 50.24,
+   "e": 51.84
+  },
+  {
+   "text": "Yanis pose son sac,",
+   "s": 51.84,
+   "e": 53.28
+  },
+  {
+   "text": "tire la grande sangle rouge et la passe autour de Th\u00e9o.",
+   "s": 53.78,
+   "e": 55.94
+  },
+  {
+   "text": "Puis il descend la colline,",
+   "s": 56.54,
+   "e": 58.1
+  },
+  {
+   "text": "pas \u00e0 pas,",
+   "s": 58.1,
+   "e": 58.84
+  },
+  {
+   "text": "sans une seule pause.",
+   "s": 59.28,
+   "e": 60.08
+  },
+  {
+   "text": "Th\u00e9o,",
+   "s": 60.82,
+   "e": 61.08
+  },
+  {
+   "text": "tout rouge,",
+   "s": 61.28,
+   "e": 61.66
+  },
+  {
+   "text": "ne dit plus un mot.",
+   "s": 61.84,
+   "e": 62.5
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 63.18,
+   "e": 63.76
+  },
+  {
+   "text": "Th\u00e9o arrive \u00e0 l'\u00e9cole avec un sac plein de pierres.",
+   "s": 64.08,
+   "e": 66.12
+  }
+ ]
+}
