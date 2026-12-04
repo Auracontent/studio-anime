@@ -1,0 +1,367 @@
+{
+ "duration": 64.081667,
+ "frames30": 1922,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.629708
+  ],
+  [
+   4.17175,
+   7.463542
+  ],
+  [
+   7.758375,
+   10.21725
+  ],
+  [
+   10.60125,
+   11.483833
+  ],
+  [
+   12.102542,
+   12.963708
+  ],
+  [
+   13.49625,
+   15.294833
+  ],
+  [
+   15.940292,
+   16.427833
+  ],
+  [
+   16.865375,
+   17.743833
+  ],
+  [
+   18.270917,
+   19.318958
+  ],
+  [
+   19.798958,
+   20.809458
+  ],
+  [
+   21.192792,
+   21.925833
+  ],
+  [
+   22.234208,
+   23.555917
+  ],
+  [
+   24.348417,
+   26.605833
+  ],
+  [
+   26.976333,
+   27.572458
+  ],
+  [
+   27.776958,
+   29.567
+  ],
+  [
+   30.109792,
+   31.292458
+  ],
+  [
+   31.710125,
+   34.027958
+  ],
+  [
+   34.912,
+   35.713542
+  ],
+  [
+   36.318292,
+   37.318875
+  ],
+  [
+   38.301875,
+   38.602125
+  ],
+  [
+   39.144708,
+   40.646083
+  ],
+  [
+   41.223292,
+   41.676875
+  ],
+  [
+   41.983458,
+   42.795667
+  ],
+  [
+   43.112542,
+   44.349625
+  ],
+  [
+   45.1015,
+   45.684042
+  ],
+  [
+   46.050583,
+   47.267458
+  ],
+  [
+   47.704708,
+   49.407792
+  ],
+  [
+   50.121542,
+   50.752958
+  ],
+  [
+   50.941625,
+   52.230333
+  ],
+  [
+   52.786667,
+   53.288625
+  ],
+  [
+   53.984583,
+   55.40125
+  ],
+  [
+   55.697167,
+   56.253167
+  ],
+  [
+   57.17225,
+   58.511625
+  ],
+  [
+   58.87025,
+   60.439833
+  ],
+  [
+   61.118833,
+   61.742417
+  ],
+  [
+   61.926417,
+   62.443
+  ],
+  [
+   62.579875,
+   63.575542
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fillette pose douze bols d'eau autour de ses tomates,",
+   "s": 0.0,
+   "e": 2.72
+  },
+  {
+   "text": "un soir de gel.",
+   "s": 2.72,
+   "e": 3.52
+  },
+  {
+   "text": "Manon a dix ans et six pieds de tomates,",
+   "s": 4.12,
+   "e": 6.1
+  },
+  {
+   "text": "dans l'abri du jardin partag\u00e9.",
+   "s": 6.1,
+   "e": 7.48
+  },
+  {
+   "text": "Son voisin Lucien ricane,",
+   "s": 8.1,
+   "e": 9.19
+  },
+  {
+   "text": "appuy\u00e9 sur sa b\u00eache :",
+   "s": 9.19,
+   "e": 10.66
+  },
+  {
+   "text": "\u00ab Tu leur fais couler un bain ?",
+   "s": 10.66,
+   "e": 11.74
+  },
+  {
+   "text": "\u00bb Manon ne r\u00e9pond pas.",
+   "s": 11.74,
+   "e": 12.94
+  },
+  {
+   "text": "Elle plie sa vieille couverture de laine sous le banc.",
+   "s": 13.54,
+   "e": 15.92
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 15.92,
+   "e": 16.38
+  },
+  {
+   "text": "il fait plus froid encore.",
+   "s": 16.64,
+   "e": 17.64
+  },
+  {
+   "text": "Elle ajoute un grand seau d'eau.",
+   "s": 18.24,
+   "e": 19.88
+  },
+  {
+   "text": "Lucien rit plus fort :",
+   "s": 19.88,
+   "e": 21.2
+  },
+  {
+   "text": "\u00ab Un seau ?",
+   "s": 21.2,
+   "e": 22.08
+  },
+  {
+   "text": "Pour des tomates ou pour des canards ?",
+   "s": 22.08,
+   "e": 23.96
+  },
+  {
+   "text": "\u00bb Le soir du gel,",
+   "s": 23.96,
+   "e": 24.94
+  },
+  {
+   "text": "Lucien pr\u00e9vient tout le jardin :",
+   "s": 25.28,
+   "e": 27.02
+  },
+  {
+   "text": "\u00ab Venez voir,",
+   "s": 27.02,
+   "e": 27.42
+  },
+  {
+   "text": "elle garde des tomates dans une piscine !",
+   "s": 27.76,
+   "e": 29.545
+  },
+  {
+   "text": "\u00bb Il parie son plus beau chapeau :",
+   "s": 29.545,
+   "e": 31.51
+  },
+  {
+   "text": "\u00ab Demain,",
+   "s": 31.51,
+   "e": 31.96
+  },
+  {
+   "text": "les siennes seront noires,",
+   "s": 32.04,
+   "e": 32.82
+  },
+  {
+   "text": "et les miennes encore vertes !",
+   "s": 32.82,
+   "e": 34.74
+  },
+  {
+   "text": "\u00bb Manon ne dit rien.",
+   "s": 34.74,
+   "e": 35.7
+  },
+  {
+   "text": "Elle ferme la porte de l'abri.",
+   "s": 36.28,
+   "e": 38.22
+  },
+  {
+   "text": "Tu vois,",
+   "s": 38.22,
+   "e": 38.56
+  },
+  {
+   "text": "l'eau garde la chaleur du jour.",
+   "s": 38.56,
+   "e": 40.5
+  },
+  {
+   "text": "La nuit,",
+   "s": 41.2,
+   "e": 41.54
+  },
+  {
+   "text": "elle la rend doucement,",
+   "s": 41.9,
+   "e": 42.82
+  },
+  {
+   "text": "comme une bouillotte sous la couette.",
+   "s": 42.98,
+   "e": 44.32
+  },
+  {
+   "text": "Au matin,",
+   "s": 45.1,
+   "e": 45.42
+  },
+  {
+   "text": "tout le jardin est blanc de givre.",
+   "s": 46.04,
+   "e": 47.72
+  },
+  {
+   "text": "Les plantes de Lucien sont noires et molles.",
+   "s": 47.72,
+   "e": 49.42
+  },
+  {
+   "text": "Dans l'abri,",
+   "s": 50.1,
+   "e": 51.06
+  },
+  {
+   "text": "six tomates rouges brillent,",
+   "s": 51.06,
+   "e": 52.34
+  },
+  {
+   "text": "intactes.",
+   "s": 52.74,
+   "e": 53.36
+  },
+  {
+   "text": "Lucien reste plant\u00e9 devant la porte,",
+   "s": 53.98,
+   "e": 55.36
+  },
+  {
+   "text": "sans son chapeau.",
+   "s": 55.68,
+   "e": 56.26
+  },
+  {
+   "text": "Il ne lui reste qu'une seule plante.",
+   "s": 57.08,
+   "e": 58.2
+  },
+  {
+   "text": "Manon l'enveloppe dans la vieille couverture.",
+   "s": 58.74,
+   "e": 60.42
+  },
+  {
+   "text": "Ce soir-l\u00e0,",
+   "s": 61.0,
+   "e": 61.64
+  },
+  {
+   "text": "c'est Lucien qui remplit douze bols d'eau.",
+   "s": 61.64,
+   "e": 63.6
+  }
+ ]
+}
