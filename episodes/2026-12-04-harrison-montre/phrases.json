@@ -1,0 +1,331 @@
+{
+ "duration": 70.371667,
+ "frames30": 2111,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.007875
+  ],
+  [
+   3.22525,
+   4.229625
+  ],
+  [
+   4.925042,
+   8.328292
+  ],
+  [
+   9.2245,
+   10.12275
+  ],
+  [
+   10.339625,
+   11.3745
+  ],
+  [
+   11.610125,
+   13.375667
+  ],
+  [
+   14.279167,
+   14.468167
+  ],
+  [
+   14.590292,
+   16.1775
+  ],
+  [
+   17.242083,
+   18.0845
+  ],
+  [
+   18.209542,
+   18.618083
+  ],
+  [
+   18.911042,
+   19.768167
+  ],
+  [
+   20.103,
+   21.358542
+  ],
+  [
+   22.188,
+   23.833042
+  ],
+  [
+   24.483583,
+   25.317167
+  ],
+  [
+   26.00175,
+   26.993
+  ],
+  [
+   27.630833,
+   28.33675
+  ],
+  [
+   28.980708,
+   30.497375
+  ],
+  [
+   31.319583,
+   34.396542
+  ],
+  [
+   35.247917,
+   36.310125
+  ],
+  [
+   36.6875,
+   38.091583
+  ],
+  [
+   38.332333,
+   39.693542
+  ],
+  [
+   40.535417,
+   41.878292
+  ],
+  [
+   42.324542,
+   44.669833
+  ],
+  [
+   45.319708,
+   49.532833
+  ],
+  [
+   50.357042,
+   51.680083
+  ],
+  [
+   52.618917,
+   53.85
+  ],
+  [
+   54.353375,
+   55.261542
+  ],
+  [
+   55.987417,
+   57.278167
+  ],
+  [
+   57.399875,
+   58.260583
+  ],
+  [
+   59.083542,
+   61.194625
+  ],
+  [
+   61.981958,
+   64.079833
+  ],
+  [
+   64.337167,
+   66.064375
+  ],
+  [
+   66.998292,
+   69.895875
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet horloger envoie une simple montre traverser l'oc\u00e9an,",
+   "s": 0.0,
+   "e": 3.22
+  },
+  {
+   "text": "enferm\u00e9e dans une caisse.",
+   "s": 3.22,
+   "e": 4.2
+  },
+  {
+   "text": "Les marins de l'\u00e9poque se perdent en mer,",
+   "s": 4.92,
+   "e": 6.16
+  },
+  {
+   "text": "et des bateaux entiers se brisent sur les rochers.",
+   "s": 6.16,
+   "e": 8.3
+  },
+  {
+   "text": "Le Parlement promet vingt mille livres \u00e0 qui trouvera comment savoir o\u00f9 l'on est.",
+   "s": 9.2,
+   "e": 13.38
+  },
+  {
+   "text": "Lui,",
+   "s": 14.22,
+   "e": 14.44
+  },
+  {
+   "text": "il passe sa vie \u00e0 fabriquer une montre.",
+   "s": 14.68,
+   "e": 16.12
+  },
+  {
+   "text": "Un astronome ricane :",
+   "s": 17.12,
+   "e": 18.11
+  },
+  {
+   "text": "\u00ab Une montre ?",
+   "s": 18.11,
+   "e": 18.63
+  },
+  {
+   "text": "Sur un bateau qui tangue ?",
+   "s": 18.58,
+   "e": 20.06
+  },
+  {
+   "text": "Elle s'arr\u00eatera avant la premi\u00e8re vague !",
+   "s": 20.06,
+   "e": 21.68
+  },
+  {
+   "text": "\u00bb Il fabrique une premi\u00e8re montre,",
+   "s": 21.68,
+   "e": 23.26
+  },
+  {
+   "text": "\u00e9norme.",
+   "s": 23.36,
+   "e": 23.84
+  },
+  {
+   "text": "Elle ne marche pas assez bien.",
+   "s": 24.3,
+   "e": 25.3
+  },
+  {
+   "text": "Il en fabrique une deuxi\u00e8me.",
+   "s": 25.92,
+   "e": 26.78
+  },
+  {
+   "text": "Puis une troisi\u00e8me.",
+   "s": 27.52,
+   "e": 28.12
+  },
+  {
+   "text": "Les astronomes rigolent de plus en plus fort.",
+   "s": 28.78,
+   "e": 30.46
+  },
+  {
+   "text": "Trente ans plus tard,",
+   "s": 30.46,
+   "e": 32.36
+  },
+  {
+   "text": "sa quatri\u00e8me montre tient dans la main.",
+   "s": 32.58,
+   "e": 34.38
+  },
+  {
+   "text": "Elle embarque pour la Jama\u00efque.",
+   "s": 35.22,
+   "e": 36.32
+  },
+  {
+   "text": "Quatre-vingt-un jours de temp\u00eate,",
+   "s": 36.32,
+   "e": 38.04
+  },
+  {
+   "text": "de chaleur et d'humidit\u00e9.",
+   "s": 38.34,
+   "e": 40.62
+  },
+  {
+   "text": "Tu vois,",
+   "s": 40.62,
+   "e": 40.92
+  },
+  {
+   "text": "la Terre tourne :",
+   "s": 41.2,
+   "e": 42.3
+  },
+  {
+   "text": "une heure de d\u00e9calage,",
+   "s": 42.3,
+   "e": 43.2
+  },
+  {
+   "text": "c'est quinze degr\u00e9s de distance.",
+   "s": 43.2,
+   "e": 44.38
+  },
+  {
+   "text": "Si tu sais l'heure du port de d\u00e9part,",
+   "s": 45.24,
+   "e": 46.56
+  },
+  {
+   "text": "et l'heure du soleil au-dessus de ta t\u00eate,",
+   "s": 46.56,
+   "e": 48.06
+  },
+  {
+   "text": "tu sais combien tu as avanc\u00e9.",
+   "s": 48.5,
+   "e": 49.52
+  },
+  {
+   "text": "Il suffit d'une montre qui ne se trompe pas.",
+   "s": 50.28,
+   "e": 51.7
+  },
+  {
+   "text": "\u00c0 l'arriv\u00e9e,",
+   "s": 52.46,
+   "e": 53.18
+  },
+  {
+   "text": "on ouvre la caisse.",
+   "s": 53.18,
+   "e": 53.8
+  },
+  {
+   "text": "Les astronomes se penchent.",
+   "s": 54.36,
+   "e": 55.26
+  },
+  {
+   "text": "La montre n'a perdu que quelques secondes.",
+   "s": 56.04,
+   "e": 58.26
+  },
+  {
+   "text": "Ils refusent d'y croire et exigent un deuxi\u00e8me voyage.",
+   "s": 59.02,
+   "e": 61.08
+  },
+  {
+   "text": "Il faudra attendre l'intervention du roi pour que l'horloger re\u00e7oive enfin son d\u00fb.",
+   "s": 62.22,
+   "e": 66.63
+  },
+  {
+   "text": "Quatre-vingt-un jours de mer,",
+   "s": 66.63,
+   "e": 68.4
+  },
+  {
+   "text": "et quelques secondes d'\u00e9cart.",
+   "s": 68.4,
+   "e": 69.78
+  }
+ ]
+}
