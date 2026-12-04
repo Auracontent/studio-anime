@@ -1,7 +1,7 @@
 # Les bols de Manon (fiction)
 Format : Vie quotidienne
 Série : aucune
-Durée : 62 s visées, ~200 mots
+Durée : ~68 s visées, ~215 mots
 Moqueur : Lucien, le voisin jardinier (« Tu leur fais couler un bain ? » puis « Un seau ? Pour des tomates ou pour des canards ? » puis « Elle garde des tomates dans une piscine ! », il parie son chapeau) ; au résultat ses plantes sont noires, il est sans chapeau, et c'est lui qui remplit douze bols d'eau.
 Plant : la vieille couverture de laine que Manon plie sous le banc (phrase 5, vers 17 s) -> retour (phrase 18, vers 58 s) : elle en enveloppe la dernière plante de Lucien. Même cadrage rapproché sur la couverture aux deux moments.
 Chiffres : stats.md : les « Vie quotidienne » à moqueur (mur 2,7x, vélo 1,7x, portefeuille 1,65x) battent la médiane (1443) ; les « Histoire vraie » n'explosent que par un objet qui bouge (boulet 6,9x). Je garde moqueur + objet clé (les bols, la plante) qui change d'état + accroche en mouvement et lumière chaude.
