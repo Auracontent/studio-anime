@@ -1,0 +1,404 @@
+{
+ "duration": 70.501667,
+ "frames30": 2115,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.325958
+  ],
+  [
+   2.526208,
+   2.7285
+  ],
+  [
+   2.860125,
+   3.553083
+  ],
+  [
+   4.173125,
+   6.033292
+  ],
+  [
+   6.206417,
+   8.645
+  ],
+  [
+   9.260625,
+   11.837833
+  ],
+  [
+   11.994792,
+   12.592875
+  ],
+  [
+   12.990958,
+   13.962292
+  ],
+  [
+   14.325083,
+   15.05525
+  ],
+  [
+   15.592667,
+   18.160667
+  ],
+  [
+   18.301417,
+   19.174625
+  ],
+  [
+   19.710583,
+   22.118167
+  ],
+  [
+   22.479667,
+   22.625708
+  ],
+  [
+   22.7825,
+   23.980625
+  ],
+  [
+   24.541667,
+   26.541208
+  ],
+  [
+   27.19225,
+   29.109042
+  ],
+  [
+   29.399375,
+   31.02575
+  ],
+  [
+   31.815708,
+   35.514833
+  ],
+  [
+   36.30675,
+   38.546375
+  ],
+  [
+   38.784458,
+   39.621875
+  ],
+  [
+   40.087958,
+   41.085167
+  ],
+  [
+   41.462875,
+   42.848708
+  ],
+  [
+   43.332875,
+   44.724125
+  ],
+  [
+   45.1095,
+   46.641417
+  ],
+  [
+   47.504208,
+   48.792042
+  ],
+  [
+   49.392,
+   49.757792
+  ],
+  [
+   50.099042,
+   50.833292
+  ],
+  [
+   51.76425,
+   54.689958
+  ],
+  [
+   55.092667,
+   55.888958
+  ],
+  [
+   56.705458,
+   56.787375
+  ],
+  [
+   56.915,
+   58.112458
+  ],
+  [
+   58.411917,
+   58.9395
+  ],
+  [
+   59.072667,
+   59.705792
+  ],
+  [
+   60.406333,
+   61.274958
+  ],
+  [
+   61.976167,
+   63.078167
+  ],
+  [
+   63.594417,
+   64.899708
+  ],
+  [
+   65.924458,
+   66.297708
+  ],
+  [
+   66.635833,
+   67.928458
+  ],
+  [
+   68.535292,
+   68.774167
+  ],
+  [
+   69.483875,
+   69.783208
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette p\u00e2tissi\u00e8re pose ses pommes au fond du moule,",
+   "s": 0.0,
+   "e": 2.26
+  },
+  {
+   "text": "et la p\u00e2te par-dessus.",
+   "s": 2.26,
+   "e": 4.16
+  },
+  {
+   "text": "Rosalie a soixante ans,",
+   "s": 4.16,
+   "e": 5.08
+  },
+  {
+   "text": "et samedi,",
+   "s": 5.08,
+   "e": 5.98
+  },
+  {
+   "text": "la halle du march\u00e9 \u00e9lit la meilleure tarte d'hiver.",
+   "s": 6.24,
+   "e": 9.16
+  },
+  {
+   "text": "Armand,",
+   "s": 9.16,
+   "e": 9.54
+  },
+  {
+   "text": "le critique de la gazette,",
+   "s": 9.64,
+   "e": 10.64
+  },
+  {
+   "text": "la photographie et griffonne :",
+   "s": 10.96,
+   "e": 12.545
+  },
+  {
+   "text": "\u00ab Une tarte \u00e0 l'envers ?",
+   "s": 12.545,
+   "e": 14.26
+  },
+  {
+   "text": "Voil\u00e0 ma une !",
+   "s": 14.26,
+   "e": 15.25
+  },
+  {
+   "text": "\u00bb Rosalie sourit,",
+   "s": 15.25,
+   "e": 16.36
+  },
+  {
+   "text": "et glisse un grand plat rond bleu sous son comptoir.",
+   "s": 16.36,
+   "e": 19.06
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 19.64,
+   "e": 20.12
+  },
+  {
+   "text": "la photo s'\u00e9tale en premi\u00e8re page :",
+   "s": 20.5,
+   "e": 22.23
+  },
+  {
+   "text": "\u00ab LA TARTE QUI DORT SUR LE DOS \u00bb.",
+   "s": 22.23,
+   "e": 24.5
+  },
+  {
+   "text": "Armand en colle une affiche sur chaque pilier de la halle.",
+   "s": 24.5,
+   "e": 26.62
+  },
+  {
+   "text": "Le jour du concours,",
+   "s": 26.62,
+   "e": 27.84
+  },
+  {
+   "text": "il s'installe au premier rang,",
+   "s": 28.08,
+   "e": 29.1
+  },
+  {
+   "text": "serviette autour du cou,",
+   "s": 29.38,
+   "e": 30.24
+  },
+  {
+   "text": "pour ne rien rater.",
+   "s": 30.24,
+   "e": 30.98
+  },
+  {
+   "text": "Rosalie baisse le feu,",
+   "s": 31.74,
+   "e": 32.7
+  },
+  {
+   "text": "et regarde le sucre devenir couleur de miel.",
+   "s": 32.7,
+   "e": 35.26
+  },
+  {
+   "text": "Au four,",
+   "s": 36.14,
+   "e": 36.58
+  },
+  {
+   "text": "le sucre fond et se change en caramel,",
+   "s": 36.76,
+   "e": 38.28
+  },
+  {
+   "text": "tout au fond du moule.",
+   "s": 38.74,
+   "e": 39.52
+  },
+  {
+   "text": "Les pommes y cuisent doucement,",
+   "s": 40.08,
+   "e": 41.1
+  },
+  {
+   "text": "comme des oignons qui dorent dans la po\u00eale.",
+   "s": 41.38,
+   "e": 42.84
+  },
+  {
+   "text": "La p\u00e2te,",
+   "s": 43.3,
+   "e": 43.82
+  },
+  {
+   "text": "elle,",
+   "s": 43.82,
+   "e": 43.94
+  },
+  {
+   "text": "cuit au-dessus,",
+   "s": 44.28,
+   "e": 45.14
+  },
+  {
+   "text": "croustillante,",
+   "s": 45.14,
+   "e": 45.66
+  },
+  {
+   "text": "sans jamais boire le jus.",
+   "s": 45.66,
+   "e": 46.66
+  },
+  {
+   "text": "Il suffit ensuite de tout retourner :",
+   "s": 47.4,
+   "e": 49.4
+  },
+  {
+   "text": "le fond devient le dessus.",
+   "s": 49.4,
+   "e": 50.78
+  },
+  {
+   "text": "Rosalie pose le grand plat bleu sur le moule,",
+   "s": 51.68,
+   "e": 53.62
+  },
+  {
+   "text": "et d'un coup de poignet,",
+   "s": 53.62,
+   "e": 54.7
+  },
+  {
+   "text": "retourne la tarte.",
+   "s": 54.7,
+   "e": 55.8
+  },
+  {
+   "text": "Les pommes brillent de caramel,",
+   "s": 56.7,
+   "e": 57.8
+  },
+  {
+   "text": "sous les yeux de toute la halle.",
+   "s": 57.8,
+   "e": 60.26
+  },
+  {
+   "text": "Armand go\u00fbte une bouch\u00e9e.",
+   "s": 60.26,
+   "e": 61.3
+  },
+  {
+   "text": "Sa fourchette reste en l'air,",
+   "s": 61.9,
+   "e": 63.06
+  },
+  {
+   "text": "et sa serviette glisse par terre.",
+   "s": 63.06,
+   "e": 64.78
+  },
+  {
+   "text": "Lundi,",
+   "s": 65.82,
+   "e": 66.3
+  },
+  {
+   "text": "la gazette titre en premi\u00e8re page :",
+   "s": 66.66,
+   "e": 68.18
+  },
+  {
+   "text": "\u00ab Pardon,",
+   "s": 68.18,
+   "e": 68.72
+  },
+  {
+   "text": "Rosalie.",
+   "s": 69.48,
+   "e": 69.74
+  },
+  {
+   "text": "\u00bb",
+   "s": 69.74,
+   "e": 69.79
+  }
+ ]
+}
