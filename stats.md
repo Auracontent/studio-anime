@@ -1,6 +1,6 @@
 # Nos chiffres (@Pourkoipa) — 2026-12-05
 
-116 abonnés, 33 vidéos, médiane 1373 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
+117 abonnés, 33 vidéos, médiane 1373 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
 
 Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :
 
@@ -21,7 +21,7 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 | Ces pigeons ont livré 100 000 lettres à Paris 🕊️ | Histoire vraie | 47 s | 1591 | 1.16× | 2.1 % | communication / invention (microfilm), hiver 1870-1871, français (sièg |
 | Cet archet dessine dans le sable… sans le toucher 🎻 | Histoire vraie | 70 s | 1443 | 1.05× | 3.0 % | physique / acoustique + histoire des sciences, 1809-1816, français et  |
 | Cette armée de chars gonflables a trompé Hitler 🎈 | Histoire vraie | 67 s | 1373 | 1.0× | 4.4 % | guerre/tromperie, 1944-1945 (époque Seconde Guerre mondiale, pas la 14 |
-| Il débranche sa pile… et le télégraphe MARCHE ☀️ | Histoire vraie | 70 s | 1325 | 0.97× | 2.7 % | science/histoire de la technique, 1859, États-Unis (Boston, Portland). |
+| Il débranche sa pile… et le télégraphe MARCHE ☀️ | Histoire vraie | 70 s | 1327 | 0.97× | 2.7 % | science/histoire de la technique, 1859, États-Unis (Boston, Portland). |
 | Ce phare a vu plus loin avec MOINS de verre 💡 | Histoire vraie | 58 s | 1304 | 0.95× | 2.8 % | ingénierie/optique + mer, 1823, français (invention + lieu) ; diffère  |
 | Ce bouton piéton ne fait RIEN… et tu appuies quand même 🚦 | Histoire vraie | 123 s | 1303 | 0.95× | 3.1 % | psychologie / urbanisme (illusion de contrôle), sujet imposé, universe |
 | Ils ont payé pour tuer les rats… il y en a eu PLUS 🐀 | Histoire vraie | 42 s | 1303 | 0.95× | 3.1 % | argent / incitations (catégorie jamais traitée), 1902, universel avec  |
@@ -38,11 +38,11 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Cette MONTRE a sauvé des milliers de marins ⌚ : 0 vues en 1.0 h
-- Elle pose douze BOLS d'eau… tout le monde rit 🍅 : 974 vues en 19.2 h
-- Cet empereur a taxé les TOILETTES 🪙 : 1047 vues en 25.0 h
-- Il remplit son sac de PIERRES… tout le monde rit 🎒 : 3219 vues en 43.2 h
+- Cette MONTRE a sauvé des milliers de marins ⌚ : 421 vues en 1.8 h
+- Elle pose douze BOLS d'eau… tout le monde rit 🍅 : 975 vues en 19.9 h
+- Cet empereur a taxé les TOILETTES 🪙 : 1047 vues en 25.8 h
+- Il remplit son sac de PIERRES… tout le monde rit 🎒 : 3260 vues en 43.9 h
 
-**Histoire vraie** : 22 vidéos, médiane 1314 vues
+**Histoire vraie** : 22 vidéos, médiane 1315 vues
 
 **Vie quotidienne** : 7 vidéos, médiane 2132 vues
