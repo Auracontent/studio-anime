@@ -1,0 +1,394 @@
+{
+ "duration": 69.931667,
+ "frames30": 2098,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.371042
+  ],
+  [
+   2.626542,
+   3.281083
+  ],
+  [
+   4.211458,
+   5.184917
+  ],
+  [
+   5.484458,
+   8.102458
+  ],
+  [
+   8.902167,
+   11.973417
+  ],
+  [
+   12.44825,
+   13.1375
+  ],
+  [
+   14.031875,
+   14.810833
+  ],
+  [
+   15.23925,
+   16.933375
+  ],
+  [
+   17.608833,
+   18.231167
+  ],
+  [
+   18.441625,
+   20.7165
+  ],
+  [
+   21.596208,
+   22.731542
+  ],
+  [
+   23.057375,
+   24.457167
+  ],
+  [
+   24.7015,
+   25.377125
+  ],
+  [
+   26.255917,
+   27.262583
+  ],
+  [
+   27.403375,
+   30.242
+  ],
+  [
+   30.728,
+   31.959833
+  ],
+  [
+   32.253,
+   34.917208
+  ],
+  [
+   35.971125,
+   36.680833
+  ],
+  [
+   37.279667,
+   38.239792
+  ],
+  [
+   38.465625,
+   39.476125
+  ],
+  [
+   40.298542,
+   41.344167
+  ],
+  [
+   41.857417,
+   43.154042
+  ],
+  [
+   43.862417,
+   44.535417
+  ],
+  [
+   44.666333,
+   47.042792
+  ],
+  [
+   47.689792,
+   48.527667
+  ],
+  [
+   48.868125,
+   49.386958
+  ],
+  [
+   49.847958,
+   51.017375
+  ],
+  [
+   52.010375,
+   54.385333
+  ],
+  [
+   55.155917,
+   58.875333
+  ],
+  [
+   59.737375,
+   60.824083
+  ],
+  [
+   61.169875,
+   62.386042
+  ],
+  [
+   62.793542,
+   63.986708
+  ],
+  [
+   64.937417,
+   66.629375
+  ],
+  [
+   67.087958,
+   68.116333
+  ],
+  [
+   68.442875,
+   69.38375
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille plante des b\u00e2tons rouges dans la neige,",
+   "s": 0.0,
+   "e": 2.32
+  },
+  {
+   "text": "tout le long de la rue.",
+   "s": 2.54,
+   "e": 3.32
+  },
+  {
+   "text": "Maya a dix ans,",
+   "s": 4.18,
+   "e": 5.18
+  },
+  {
+   "text": "et chez elle,",
+   "s": 5.52,
+   "e": 6.02
+  },
+  {
+   "text": "la route et les foss\u00e9s ont disparu sous la neige.",
+   "s": 6.2,
+   "e": 8.1
+  },
+  {
+   "text": "Son voisin Gaston,",
+   "s": 8.84,
+   "e": 9.82
+  },
+  {
+   "text": "install\u00e9 sur sa terrasse,",
+   "s": 10.18,
+   "e": 11.34
+  },
+  {
+   "text": "ricane :",
+   "s": 11.34,
+   "e": 12.42
+  },
+  {
+   "text": "\u00ab Tu p\u00eaches des flocons ?",
+   "s": 12.42,
+   "e": 13.36
+  },
+  {
+   "text": "\u00bb Maya ne r\u00e9pond pas.",
+   "s": 13.36,
+   "e": 14.78
+  },
+  {
+   "text": "Elle glisse un gros thermos dans son sac.",
+   "s": 15.2,
+   "e": 16.86
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 17.54,
+   "e": 18.0
+  },
+  {
+   "text": "elle plante encore des b\u00e2tons rouges,",
+   "s": 18.3,
+   "e": 19.82
+  },
+  {
+   "text": "de la ferme jusqu'au pont.",
+   "s": 19.82,
+   "e": 20.72
+  },
+  {
+   "text": "Gaston rit plus fort :",
+   "s": 21.64,
+   "e": 23.0
+  },
+  {
+   "text": "\u00ab Moi,",
+   "s": 23.0,
+   "e": 23.24
+  },
+  {
+   "text": "je connais cette route par c\u0153ur,",
+   "s": 23.36,
+   "e": 24.32
+  },
+  {
+   "text": "les yeux ferm\u00e9s !",
+   "s": 24.68,
+   "e": 26.06
+  },
+  {
+   "text": "\u00bb Le soir,",
+   "s": 26.06,
+   "e": 26.56
+  },
+  {
+   "text": "il pr\u00e9vient tout le village :",
+   "s": 26.78,
+   "e": 28.28
+  },
+  {
+   "text": "\u00ab Venez voir,",
+   "s": 28.28,
+   "e": 28.7
+  },
+  {
+   "text": "elle d\u00e9core la neige !",
+   "s": 29.1,
+   "e": 30.41
+  },
+  {
+   "text": "\u00bb Il parie sa pelle toute neuve :",
+   "s": 30.41,
+   "e": 32.22
+  },
+  {
+   "text": "\u00ab Demain,",
+   "s": 32.22,
+   "e": 32.52
+  },
+  {
+   "text": "je roule sans tes b\u00e2tons,",
+   "s": 32.94,
+   "e": 34.0
+  },
+  {
+   "text": "et je gagne !",
+   "s": 34.0,
+   "e": 35.54
+  },
+  {
+   "text": "\u00bb Maya ne dit rien.",
+   "s": 35.54,
+   "e": 36.64
+  },
+  {
+   "text": "Elle regarde le ciel,",
+   "s": 37.24,
+   "e": 38.04
+  },
+  {
+   "text": "tout gris et lourd.",
+   "s": 38.48,
+   "e": 39.4
+  },
+  {
+   "text": "Tu vois,",
+   "s": 40.3,
+   "e": 40.5
+  },
+  {
+   "text": "quand tout est blanc,",
+   "s": 40.6,
+   "e": 41.22
+  },
+  {
+   "text": "le sol et le ciel se ressemblent.",
+   "s": 41.82,
+   "e": 43.16
+  },
+  {
+   "text": "Les yeux ne trouvent plus o\u00f9 la route s'arr\u00eate et o\u00f9 le foss\u00e9 commence.",
+   "s": 43.82,
+   "e": 46.76
+  },
+  {
+   "text": "Un b\u00e2ton rouge,",
+   "s": 47.6,
+   "e": 48.24
+  },
+  {
+   "text": "lui,",
+   "s": 48.3,
+   "e": 48.48
+  },
+  {
+   "text": "se voit de loin,",
+   "s": 48.92,
+   "e": 49.36
+  },
+  {
+   "text": "et dessine le bord du chemin.",
+   "s": 49.36,
+   "e": 50.96
+  },
+  {
+   "text": "Le matin,",
+   "s": 51.96,
+   "e": 52.3
+  },
+  {
+   "text": "la temp\u00eate se l\u00e8ve et efface tout.",
+   "s": 52.72,
+   "e": 54.36
+  },
+  {
+   "text": "Le tracteur de Gaston roule au hasard,",
+   "s": 55.0,
+   "e": 56.7
+  },
+  {
+   "text": "glisse,",
+   "s": 56.92,
+   "e": 57.22
+  },
+  {
+   "text": "et s'arr\u00eate,",
+   "s": 57.22,
+   "e": 57.92
+  },
+  {
+   "text": "une roue dans le foss\u00e9.",
+   "s": 57.92,
+   "e": 58.88
+  },
+  {
+   "text": "Maya arrive la premi\u00e8re,",
+   "s": 59.66,
+   "e": 60.68
+  },
+  {
+   "text": "en suivant ses b\u00e2tons rouges,",
+   "s": 61.2,
+   "e": 62.62
+  },
+  {
+   "text": "et lui tend son thermos fumant.",
+   "s": 62.62,
+   "e": 64.02
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 64.8,
+   "e": 65.32
+  },
+  {
+   "text": "Gaston frappe \u00e0 sa porte,",
+   "s": 65.58,
+   "e": 66.6
+  },
+  {
+   "text": "avec un fagot de b\u00e2tons qu'il a peints en rouge.",
+   "s": 67.08,
+   "e": 69.3
+  }
+ ]
+}
