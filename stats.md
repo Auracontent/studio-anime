@@ -38,10 +38,10 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Cette MONTRE a sauvé des milliers de marins ⌚ : 421 vues en 1.8 h
-- Elle pose douze BOLS d'eau… tout le monde rit 🍅 : 975 vues en 19.9 h
-- Cet empereur a taxé les TOILETTES 🪙 : 1047 vues en 25.8 h
-- Il remplit son sac de PIERRES… tout le monde rit 🎒 : 3260 vues en 43.9 h
+- Cette MONTRE a sauvé des milliers de marins ⌚ : 475 vues en 2.1 h
+- Elle pose douze BOLS d'eau… tout le monde rit 🍅 : 975 vues en 20.2 h
+- Cet empereur a taxé les TOILETTES 🪙 : 1047 vues en 26.1 h
+- Il remplit son sac de PIERRES… tout le monde rit 🎒 : 3260 vues en 44.2 h
 
 **Histoire vraie** : 22 vidéos, médiane 1315 vues
 
