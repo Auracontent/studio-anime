@@ -2,7 +2,7 @@
 
 Format : Vie quotidienne
 Série : aucune
-Durée : 62 s visées, ~205 mots
+Durée : 78 s visées, 236 mots (histoire à plusieurs étapes, sous les 90 s)
 Titre proposé : Elle plantait des bâtons dans la neige… tout le village riait ❄️
 Chiffres : stats.md (médiane 1373 vues) : les « Vie quotidienne » bâties sur un moqueur (mur, vélo, portefeuille) battent les histoires vraies sans moqueur ; je garde la structure moqueur + trois montées + retombée, avec un geste bizarre visible dès l'image 0. Le boulet de Foucault garde 75 % : l'objet bouge et remplit le cadre dès l'image 0 (ici : un bâton rouge frappé dans la neige en gros plan, flocons qui tournent, lumière chaude).
 Public : rétention indisponible (secrets Analytics absents) ; je reste sur un ton universel, drôle puis tendre, sans référence réservée aux Français.
