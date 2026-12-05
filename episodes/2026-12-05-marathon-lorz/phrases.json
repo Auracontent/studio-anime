@@ -1,0 +1,425 @@
+{
+ "duration": 69.981667,
+ "frames30": 2099,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.137167
+  ],
+  [
+   1.292208,
+   2.716042
+  ],
+  [
+   3.173375,
+   3.309625
+  ],
+  [
+   3.440167,
+   4.035083
+  ],
+  [
+   4.694667,
+   10.118833
+  ],
+  [
+   10.296625,
+   11.379292
+  ],
+  [
+   11.68925,
+   14.693125
+  ],
+  [
+   15.292292,
+   17.60575
+  ],
+  [
+   17.843708,
+   19.169333
+  ],
+  [
+   19.5335,
+   19.733125
+  ],
+  [
+   19.955042,
+   20.672667
+  ],
+  [
+   20.894,
+   21.504417
+  ],
+  [
+   21.847625,
+   22.981792
+  ],
+  [
+   23.578458,
+   24.928917
+  ],
+  [
+   25.455708,
+   26.139542
+  ],
+  [
+   26.348917,
+   26.997042
+  ],
+  [
+   27.407042,
+   31.544708
+  ],
+  [
+   32.041333,
+   32.675167
+  ],
+  [
+   33.300875,
+   35.185
+  ],
+  [
+   35.69575,
+   36.313042
+  ],
+  [
+   36.575375,
+   38.044167
+  ],
+  [
+   38.169708,
+   39.045875
+  ],
+  [
+   39.729792,
+   40.941833
+  ],
+  [
+   41.545042,
+   46.475375
+  ],
+  [
+   47.168542,
+   47.484083
+  ],
+  [
+   47.646292,
+   48.6165
+  ],
+  [
+   49.073375,
+   50.2305
+  ],
+  [
+   50.634583,
+   51.85575
+  ],
+  [
+   52.062333,
+   52.145375
+  ],
+  [
+   52.646667,
+   53.795958
+  ],
+  [
+   54.195917,
+   55.003958
+  ],
+  [
+   55.716792,
+   56.715583
+  ],
+  [
+   56.942458,
+   58.095917
+  ],
+  [
+   58.66925,
+   59.59025
+  ],
+  [
+   59.713542,
+   60.529167
+  ],
+  [
+   60.862375,
+   61.329833
+  ],
+  [
+   61.473792,
+   62.669167
+  ],
+  [
+   63.427833,
+   63.895208
+  ],
+  [
+   64.139958,
+   64.824458
+  ],
+  [
+   65.513042,
+   66.095958
+  ],
+  [
+   66.228042,
+   66.323667
+  ],
+  [
+   66.487833,
+   67.850625
+  ],
+  [
+   68.372292,
+   68.800583
+  ],
+  [
+   69.282083,
+   69.542208
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce coureur olympique monte dans une voiture\u2026 en plein marathon.",
+   "s": 0.0,
+   "e": 3.96
+  },
+  {
+   "text": "\u00c0 Saint-Louis,",
+   "s": 4.68,
+   "e": 5.38
+  },
+  {
+   "text": "il y a plus de cent vingt ans,",
+   "s": 5.38,
+   "e": 6.48
+  },
+  {
+   "text": "c'est la journ\u00e9e des Jeux olympiques.",
+   "s": 6.48,
+   "e": 7.9
+  },
+  {
+   "text": "Il fait une chaleur terrible,",
+   "s": 8.3,
+   "e": 9.48
+  },
+  {
+   "text": "et il reste quarante kilom\u00e8tres \u00e0 courir.",
+   "s": 9.48,
+   "e": 11.34
+  },
+  {
+   "text": "La route est un nuage de poussi\u00e8re,",
+   "s": 12.06,
+   "e": 13.48
+  },
+  {
+   "text": "et presque rien \u00e0 boire.",
+   "s": 13.48,
+   "e": 14.66
+  },
+  {
+   "text": "Derri\u00e8re les coureurs,",
+   "s": 15.26,
+   "e": 16.14
+  },
+  {
+   "text": "des voitures roulent au pas,",
+   "s": 16.54,
+   "e": 17.56
+  },
+  {
+   "text": "pleines de juges et d'entra\u00eeneurs.",
+   "s": 17.56,
+   "e": 19.88
+  },
+  {
+   "text": "\u00c0 neuf kilom\u00e8tres,",
+   "s": 19.88,
+   "e": 20.96
+  },
+  {
+   "text": "Fred s'arr\u00eate,",
+   "s": 20.96,
+   "e": 21.86
+  },
+  {
+   "text": "pli\u00e9 en deux par les crampes.",
+   "s": 21.86,
+   "e": 23.0
+  },
+  {
+   "text": "Son entra\u00eeneur ouvre la porti\u00e8re.",
+   "s": 23.58,
+   "e": 24.86
+  },
+  {
+   "text": "Fred s'assoit,",
+   "s": 25.38,
+   "e": 26.1
+  },
+  {
+   "text": "et la route d\u00e9file.",
+   "s": 26.1,
+   "e": 26.98
+  },
+  {
+   "text": "Quand la voiture double les autres coureurs,",
+   "s": 27.54,
+   "e": 29.3
+  },
+  {
+   "text": "on raconte qu'il leur fait un grand salut de la main :",
+   "s": 29.5,
+   "e": 31.76
+  },
+  {
+   "text": "\u00ab Courage,",
+   "s": 31.76,
+   "e": 32.38
+  },
+  {
+   "text": "les gars !",
+   "s": 32.38,
+   "e": 32.98
+  },
+  {
+   "text": "\u00bb Puis le moteur tousse,",
+   "s": 32.98,
+   "e": 34.46
+  },
+  {
+   "text": "et s'arr\u00eate net.",
+   "s": 34.46,
+   "e": 35.02
+  },
+  {
+   "text": "Fred descend,",
+   "s": 35.56,
+   "e": 36.22
+  },
+  {
+   "text": "frais comme un matin de printemps,",
+   "s": 36.22,
+   "e": 37.82
+  },
+  {
+   "text": "et repart en trottinant.",
+   "s": 37.82,
+   "e": 39.68
+  },
+  {
+   "text": "Il entre dans le stade en premier.",
+   "s": 39.68,
+   "e": 40.88
+  },
+  {
+   "text": "La foule hurle,",
+   "s": 41.46,
+   "e": 42.46
+  },
+  {
+   "text": "les photographes se bousculent.",
+   "s": 42.62,
+   "e": 43.86
+  },
+  {
+   "text": "La fille du pr\u00e9sident s'avance pour le f\u00e9liciter.",
+   "s": 44.26,
+   "e": 46.42
+  },
+  {
+   "text": "En fait,",
+   "s": 47.08,
+   "e": 47.42
+  },
+  {
+   "text": "il n'a jamais voulu gagner.",
+   "s": 47.62,
+   "e": 48.52
+  },
+  {
+   "text": "Il voulait juste se reposer,",
+   "s": 49.06,
+   "e": 50.08
+  },
+  {
+   "text": "et personne ne surveillait la route.",
+   "s": 50.08,
+   "e": 51.8
+  },
+  {
+   "text": "Un spectateur le montre du doigt :",
+   "s": 52.52,
+   "e": 53.98
+  },
+  {
+   "text": "\u00ab Il \u00e9tait en voiture !",
+   "s": 53.98,
+   "e": 55.13
+  },
+  {
+   "text": "\u00bb Fred hausse les \u00e9paules,",
+   "s": 55.13,
+   "e": 56.7
+  },
+  {
+   "text": "et jure que c'\u00e9tait une blague.",
+   "s": 56.7,
+   "e": 58.04
+  },
+  {
+   "text": "Le vrai vainqueur arrive un quart d'heure plus tard,",
+   "s": 58.64,
+   "e": 60.48
+  },
+  {
+   "text": "titubant,",
+   "s": 60.76,
+   "e": 61.32
+  },
+  {
+   "text": "soutenu par ses soigneurs.",
+   "s": 61.54,
+   "e": 62.68
+  },
+  {
+   "text": "Fred,",
+   "s": 63.3,
+   "e": 63.64
+  },
+  {
+   "text": "lui,",
+   "s": 63.64,
+   "e": 63.84
+  },
+  {
+   "text": "est banni \u00e0 vie.",
+   "s": 63.84,
+   "e": 64.84
+  },
+  {
+   "text": "Un an plus tard,",
+   "s": 65.5,
+   "e": 66.08
+  },
+  {
+   "text": "il gagne le marathon de Boston.",
+   "s": 66.52,
+   "e": 67.68
+  },
+  {
+   "text": "Cette fois,",
+   "s": 68.3,
+   "e": 68.72
+  },
+  {
+   "text": "\u00e0 pied.",
+   "s": 69.24,
+   "e": 69.46
+  }
+ ]
+}

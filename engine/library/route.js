@@ -62,7 +62,7 @@ export function buildRoute(ctx, opts = {}) {
     add(box(0.9, 1.9, 0.12), toon({ color: '#5a3a24' }), -w * 0.2, 0.95, 2.52, g); for (const wx of [w * 0.15, w * 0.35]) add(box(0.8, 0.9, 0.12), toon({ color: '#46557a' }), wx, 2.2, 2.52, g, { cast: false });
     add(new THREE.CylinderGeometry(0.3, 0.38, 1.2, 6), toon({ color: '#9a8a7a' }), w * 0.25, h + 2.1, -1, g); return g; };
   for (const [a, b] of opts.zones || []) {
-    for (let x = a; x <= b; x += 7.5) { platane(x + r() * 2, -4.8 - r() * 0.6, 0.9 + r() * 0.3); if (r() > 0.4) platane(x + 3 + r() * 2, 5.4 + r(), 1.0 + r() * 0.2); }
+    for (let x = a; x <= b; x += 7.5) { platane(x + r() * 2, -4.8 - r() * 0.6, 0.9 + r() * 0.3); if (r() > 0.4) { const nx = x + 3 + r() * 2, nz = 5.4 + r(), ns = 1.0 + r() * 0.2; if (!opts.noNear) platane(nx, nz, ns); } }
     for (let x = a + 3; x <= b; x += 22) borne(x, -3.9);
     for (let x = a + 6; x < b; x += 24) house(x + r() * 4, -15 - r() * 5, 5.5 + r() * 2, 3.4, ['#e8d9b8', '#efe3c4', '#e0c9a0', '#d9d0c0'][Math.floor(r() * 4)], ['#b9553a', '#a8482e', '#8a5a3a'][Math.floor(r() * 3)]);
     K.verge(a, b, -9, -3.7, { density: 2.2 }); K.verge(a, b, 3.8, 8, { density: 1.8 });
