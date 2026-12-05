@@ -20,3 +20,4 @@ engine/.ev_*/
 build/
 *.egg-info/
 episodes/*/camstats.json
+episodes/*/occlusion.json

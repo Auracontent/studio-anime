@@ -17,6 +17,11 @@ if [ ! -f engine/lib/GLTFLoader.js ]; then
   sed -e "s#from 'three'#from './three.module.js'#" -e "s#'../utils/BufferGeometryUtils.js'#'./BufferGeometryUtils.js'#" "$J/loaders/GLTFLoader.js" > engine/lib/GLTFLoader.js
   sed -e "s#from 'three'#from './three.module.js'#" "$J/utils/BufferGeometryUtils.js" > engine/lib/BufferGeometryUtils.js
 fi
+# 1c. cannon-es 0.20 (MIT, moteur physique : chutes et rebonds réalistes, engine/physics.js) -> engine/lib/cannon-es.js
+if [ ! -f engine/lib/cannon-es.js ]; then
+  ( cd /tmp && rm -rf _can && mkdir _can && cd _can && npm pack cannon-es@0.20.0 >/dev/null 2>&1 && tar xzf cannon-es-0.20.0.tgz && cp package/dist/cannon-es.js "$ROOT/engine/lib/" ) \
+  || echo "cannon-es indisponible : les chutes physiques (engine/physics.js) ne marcheront pas"
+fi
 # 2. Bibliothèque Pen / têtes / visages de mromidev/claude-animated-shorts (MIT), types retirés -> engine/toonbase.js
 if [ ! -f engine/toonbase.js ]; then
   rm -rf /tmp/_cas && git clone -q --depth 1 https://github.com/mromidev/claude-animated-shorts /tmp/_cas

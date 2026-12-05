@@ -185,6 +185,13 @@ Planche : `node tools/render.mjs episodes/_demo-fx /tmp/demo "30,44,70,125,200,2
   des gouttes de sueur sur `nervous` / `pained`, une veine de colère sur `stern` / `stubborn`, des étoiles qui tournent sur `dazed`
   ou un personnage tombé, et des lignes de vitesse derrière un personnage qui court. Forcer un signe : `mark: 'bang' | 'question' | 'sweat' |
   'anger' | 'stars' | 'speed' | 'heart' | 'note'` dans l'acteur ; en retirer : `marks: false` ; tout couper pour un épisode : `export const MARKS = false`.
+- **Chutes physiques** (`engine/physics.js`, moteur cannon-es) : des objets qui tombent, rebondissent, roulent et se cognent pour de vrai
+  (caisses d'un étal renversé, pommes qui roulent, pierres d'un mur qui s'écroule, pièces qui s'éparpillent) au lieu d'une trajectoire à la main.
+  Dans `story.js` : `export const CHUTE = tumble({ f0, n, ground: DECK, bounce, bodies: [{ shape: 'box' | 'sphere' | 'cylinder', size | r, at, vel, spin }],
+  walls: [{ at, size }] })` et `export const PHYSICS = [CHUTE]` ; dans `world.js` : `import { CHUTE } from './story.js'` puis, dans `state(S, f)`,
+  `CHUTE.apply(mesh, i, f, { pivotY: -hauteur / 2 })` (les modèles KayKit ont l'origine en bas). La simulation est calculée une fois, identique
+  à chaque rendu ; chaque rebond a son petit écrasement de dessin animé et **son bruit de choc posé tout seul** (`tools/events.mjs`).
+  Une ou deux fois par vidéo, sur une action qui compte (pas pour décorer).
 - **Poses d'action** (`engine/roman.js`) : en plus de `point`, `up`, `reach`, `lift`, `wave`... : `carry` (porter devant soi),
   `push` (pousser), `head` (mains sur la tête, panique), `flail` (bras qui moulinent, avec `wv` qui avance), et `run: true` pour de grandes foulées.
 
@@ -247,6 +254,7 @@ engine/            moteur three.js (main.js piloté par l'épisode, motion.js = 
 engine/library/    décors réutilisables : paris.js (rue + faux Paris), rails.js (voie dans les ocres + chantier d'hiver), coupe.js (vue en coupe : surface + couches du sol + salles cachées),
                    interieur.js (8 intérieurs meublés avec les vrais modèles 3D), exterieur.js (village, western, port, château)
 engine/models.js   chargement des vrais modèles 3D (loadModels, MK.put)
+engine/physics.js  chutes et rebonds physiques précalculés (tumble, cannon-es)
 engine/models/     packs de modèles 3D KayKit CC0 (.glb + tailles .json), catalogue-*.jpg, CATALOGUE.md, LICENSES.md
 episodes/_demo-decors/  démonstration des intérieurs meublés ; episodes/_demo-exterieurs/ = extérieurs + caméra calme ;
                    episodes/_demo-reference/ = court exemple complet (moqueur, caméra calme, lumière par temps, casting épuré) ;
@@ -254,7 +262,7 @@ episodes/_demo-decors/  démonstration des intérieurs meublés ; episodes/_demo
 episodes/<slug>/   un épisode : voice.wav, script.txt, words.json, phrases.json, audio.py, web/world.js, web/story.js
 inbox/<slug>/      dépôt de l'utilisateur : voice.wav (ou .mp3) + script.txt (+ sujet.txt facultatif)
 tools/             setup.sh, timing.py, render.mjs, sheet.py, synth.py, mix.py, subs.py, finish.sh, tts.py, qa.py (contrôle qualité), decor_qa.py (décors vs référence),
-                   camstats.mjs (calme de la caméra vs référence),
+                   camstats.mjs (calme de la caméra vs référence), occlusion.mjs (personnage caché, caméra dans le décor),
                    models_pack.mjs + models_sheet.py (packs de modèles 3D et leur catalogue),
                    events.mjs + autosfx.py (bruitages automatiques)
 episodes/_demo-fx/ démonstration des effets, ambiances, caméras et actions (pas un épisode publié)
@@ -293,7 +301,15 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    puis `python3 tools/sheet.py /tmp/stills episodes/<slug>/stills.jpg 8`. Lire la planche avec Read et corriger :
    caméra dans un décor, personnage coupé au bord, personnage trop petit, image sombre, train ou objet attendu invisible,
    et **le test sans le son** : en lisant seulement la planche, dans l'ordre, comprend-on l'histoire ? L'action de chaque phrase se voit-elle ?
-   Lance `node tools/camstats.mjs episodes/<slug>` et corrige la caméra si un point est « A REVOIR ». Vérifie aussi l'**attitude** : aucun visage neutre qui dure, au moins un plan qui montre tout l'espace (`crane` ou coupe),
+   Lance `node tools/camstats.mjs episodes/<slug>` et corrige la caméra si un point est « A REVOIR ».
+   Lance aussi **`node tools/occlusion.mjs episodes/<slug>`** (lisibilité, sans rendu) : tête ou corps d'un personnage caché par le décor,
+   tête dans la bande des sous-titres, caméra dans un objet ou collée à un mur ; il donne les images à revoir (en secondes).
+   Corrige le cadre ou la position dans `story.js`. Exception : un personnage volontairement caché derrière l'objet de l'histoire
+   en très gros plan (la montre qui remplit l'écran) ; dans ce cas note-le dans `PLAN.md`.
+   **Erreurs à ne pas refaire** (repérées sur les planches, à vérifier à chaque fois) : un objet qui traverse un mur, une enseigne
+   ou un meuble ; des pieds qui flottent au-dessus du sol ou s'enfoncent dedans ; un objet « tenu » qui flotte à côté de la main
+   (utilise `holdL` / `holdR`) ; un personnage qui entre dans une pièce ou un véhicule et disparaît (il reste visible à la fenêtre
+   ou à la porte) ; un objet de l'histoire mal dessiné (une boîte plate à la place d'une vraie horloge) : l'objet clé a un vrai dessin. Vérifie aussi l'**attitude** : aucun visage neutre qui dure, au moins un plan qui montre tout l'espace (`crane` ou coupe),
    au moins deux contre-plongées, un objet flou au premier plan sur l'objet de l'histoire.
    Puis **`python3 tools/decor_qa.py /tmp/stills`** : chaque image hors cible (une seule couleur, zones vides ou floues, pas assez de détails,
    trop de vert, couleurs ternes) se corrige dans le décor ou le cadrage (section « Décors remplis ») ; 75 % des images au moins doivent être OK.

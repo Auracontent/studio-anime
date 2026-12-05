@@ -62,6 +62,12 @@ if story:
         for r in json.load(open(f'{EP}/camstats.json'))['rows']: row('Caméra : ' + r['point'], r['etat'], r['mesure'], r['cible'])
     except Exception as e:
         row('Caméra', 'INFO', f'non mesurée ({e})', 'tools/camstats.mjs')
+    # lisibilité : personnage caché par le décor, tête sous les sous-titres, caméra dans un objet (tools/occlusion.mjs)
+    try:
+        subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'occlusion.mjs'), EP, '3'], capture_output=True, timeout=1800)
+        for r in json.load(open(f'{EP}/occlusion.json'))['rows']: row('Lisibilité : ' + r['point'], r['etat'], r['mesure'], r['cible'], r.get('images', ''))
+    except Exception as e:
+        row('Lisibilité', 'INFO', f'non mesurée ({e})', 'tools/occlusion.mjs')
 
 if os.path.exists(f'{EP}/phrases.json'):
     src = json.load(open(f'{EP}/phrases.json')).get('source', '?')

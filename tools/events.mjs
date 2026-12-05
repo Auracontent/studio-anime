@@ -14,7 +14,7 @@ try { S = await import(pathToFileURL(path.join(tmp, 'story.js')).href + '?t=' + 
 finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 if (S.setupCast) try { S.setupCast(T); } catch {}
 const N = S.TOTAL, ev = [], loops = [];
-const GAP = { whoosh: 8, swish: 8, flash: 8, pop: 6, impact: 10, step: 4, surprise: 15, jump: 6, land: 6, fall: 12 }, lastAt = {};
+const GAP = { bounce: 3, whoosh: 8, swish: 8, flash: 8, pop: 6, impact: 10, step: 4, surprise: 15, jump: 6, land: 6, fall: 12 }, lastAt = {};
 const push = (f, type, k = 1) => {                                    // one sound per beat: no machine-gun repeats
   const fam = type === 'flash' || type === 'swish' ? 'whoosh' : type, g = GAP[type] ?? 4;
   if (lastAt[fam] !== undefined && f - lastAt[fam] < g) return; lastAt[fam] = f;
@@ -75,6 +75,9 @@ for (let f = 0; f < N; f++) {
   prevS = sh; prevC = C; prevDir = dir;
 }
 for (const k of Object.keys(loopState)) loop(k, false, N, 0);
+// physical falls (engine/physics.js): one knock per bounce, louder for a hard hit (story.js: export const PHYSICS = [CHUTE, ...])
+for (const sim of S.PHYSICS || []) for (const h of sim.hits || []) if (h.f < N) push(h.f, 'bounce', h.k);
+ev.sort((a, b) => a.f - b.f);
 // Kipa, the end signature drawn by main.js (TOTAL-96 .. TOTAL-24): a pop when he jumps in, a swish when he leaves
 if (S.MASCOT === true && N > 150) { for (const [f, type, k] of [[N - 92, 'pop', 0.7], [N - 55, 'pop', 0.5], [N - 30, 'swish', 0.5]]) ev.push({ f, t: +(f / 30).toFixed(3), type, k }); ev.sort((a, b) => a.f - b.f); }
 fs.writeFileSync(path.join(ep, 'events.json'), JSON.stringify({ fps: 30, total: N, events: ev, loops }, null, 1));

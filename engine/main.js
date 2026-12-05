@@ -383,5 +383,61 @@ window.renderFrame = (f) => {
   if (mascot) { drawMascot(f); renderer.autoClear = false; renderer.render(ovScene, fsCam); renderer.autoClear = true; }
   return true;
 };
+// ---------- readability audit (tools/occlusion.mjs, no render) ----------
+// For frame f: places the camera, world and actors exactly as drawFrame does, then raycasts on the CPU:
+//  - each big character (card ≥ 12 % of the frame height, head in frame): is its head / body hidden by the decor?
+//    is its head under the subtitles (70 % of the height)?
+//  - the camera: is it inside a solid object (most rays from it hit back faces) or glued to a wall (< 0.25 m ahead)?
+const rayc = new THREE.Raycaster(), auV = new THREE.Vector3(), auN = new THREE.Vector3(), auP = new THREE.Vector3();
+const AXES = [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]].map((a) => new THREE.Vector3(...a));
+const shownInScene = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
+window.auditFrame = (f) => {
+  const C = loopCam(f);
+  camera.position.set(...C.pos); camera.up.set(0, 1, 0); camera.lookAt(...C.look); camera.rotateZ(rx(C.roll || 0));
+  camera.fov = C.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+  WORLD.state(worldAt(f), f);
+  const CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;
+  const ACT = actorsAt(f, T).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
+  drawActors(ACT, camera);
+  FX3D.update(envAt(f), f, camera);
+  scene.updateMatrixWorld(true);
+  const cardSet = new Set(cards.flatMap((c) => [c.mesh, c.blob]));
+  const solid = [];
+  scene.traverse((o) => {
+    if (!o.isMesh || cardSet.has(o) || o === sky || o === plate || o.userData.sky || o.userData.ndSkip || !shownInScene(o)) return;
+    const m = Array.isArray(o.material) ? o.material[0] : o.material;
+    if (m && m.transparent && (m.opacity ?? 1) < 0.6) return;
+    solid.push(o);
+  });
+  const out = { f, chars: [], camInside: false, camGlued: false };
+  // camera inside a solid: most of the 6 axis rays first hit a back face, close by
+  let back = 0;
+  for (const d of AXES) {
+    rayc.set(camera.position, d); rayc.near = 0; rayc.far = 30;
+    const h = rayc.intersectObjects(solid, false)[0];
+    if (h && h.face) { auN.copy(h.face.normal).transformDirection(h.object.matrixWorld); if (auN.dot(d) > 0.05 && h.distance < 6) back++; }
+  }
+  out.camInside = back >= 4;
+  camera.getWorldDirection(auV); rayc.set(camera.position, auV); rayc.far = 0.25;
+  out.camGlued = rayc.intersectObjects(solid, false).length > 0;
+  // characters
+  ACT.forEach((a, i) => {
+    const c = getCard(i); if (!c.cast || !c.mesh.visible) return;
+    const pts = [0.82, 0.5, 0.12].map((k) => c.mesh.localToWorld(auP.set(0, CM * k, 0).clone()));   // head, torso, feet on the card
+    const scr = pts.map((p) => p.clone().project(camera));
+    if (scr[0].z > 1 || scr[0].z < -1) return;                     // behind the camera
+    const hFrac = Math.abs(scr[0].y - scr[2].y) / 2;               // height of the character on screen (0-1)
+    const headIn = Math.abs(scr[0].x) <= 1 && Math.abs(scr[0].y) <= 1;
+    if (hFrac < 0.12 || !headIn) return;                           // far extras and characters out of frame are not judged
+    const hidden = pts.map((p) => {
+      const dist = p.distanceTo(camera.position); auV.copy(p).sub(camera.position).normalize();
+      rayc.set(camera.position, auV); rayc.near = camera.near; rayc.far = Math.max(0, dist - 0.2);
+      return rayc.intersectObjects(solid, false).length > 0;
+    });
+    const headY = (1 - scr[0].y) / 2;                              // 0 = top of the frame, 1 = bottom
+    out.chars.push({ i, size: +hFrac.toFixed(2), head: hidden[0], torso: hidden[1], feet: hidden[2], underSubs: headY > 0.62 && headY < 0.78 && hFrac > 0.2 });
+  });
+  return out;
+};
 window.TOTAL = TOTAL;
 window.ready = true;

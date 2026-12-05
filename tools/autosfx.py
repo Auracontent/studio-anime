@@ -40,7 +40,7 @@ def busy(t): i = int(t * 100); return envm[max(0, i - 15): i + 30].max(initial=0
 auto = np.zeros(N, np.float32)
 ONE = {  # type -> (sound, gain)
     'whoosh': (lambda: S.whoosh(0.45), 0.35), 'swish': (S.swish, 0.55), 'flash': (lambda: S.whoosh(0.5), 0.45), 'impact': (S.thud, 0.6),
-    'pop': (S.pop, 0.4), 'jump': (S.boing, 0.5), 'land': (S.thud, 0.55), 'fall': (S.bonk, 0.7), 'surprise': (S.gasp, 0.35),
+    'pop': (S.pop, 0.4), 'jump': (S.boing, 0.5), 'land': (S.thud, 0.55), 'bounce': (lambda: S.thud(140), 0.45), 'fall': (S.bonk, 0.7), 'surprise': (S.gasp, 0.35),
     'step': (S.step_tap, 0.25), 'thunder': (S.thunder, 0.9), 'splash': (lambda: S.splash(1.0), 0.6), 'sparks': (lambda: S.crackle(1.4), 0.4), 'puff': (lambda: S.whoosh(0.35), 0.3),
 }
 added, skipped = {}, 0
