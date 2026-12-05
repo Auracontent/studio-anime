@@ -49,9 +49,9 @@ Write the narration only (no stage directions in the spoken text), 55-75 s (Fren
 
 1. **Hook** (0-3 s, 9-14 words, present tense): an act that makes no sense, drawable in one picture; the reason stays hidden. No date, no setup.  
 2. **Setting** (3-12 s): who, where, ONE exact number, what is at stake.  
-3. **The mocker** (12-20 s): someone laughs at the hero with a short sarcastic line (close-up). The hero stays calm and never explains.  
+3. **The mocker** (12-20 s): someone laughs at the hero with a short sarcastic line (close-up). The hero stays calm and never explains. Change the form of the mockery every video (no « ricane », « rit plus fort », « ne répond pas »: run `tools/repetitions.py`).  
 4. **Escalation ×3** (20-40 s): it gets weirder three times; the mocker gets cockier each time.  
-5. **« Tu vois, »** (once): the narrator explains the trick in 3-5 short lines with something the viewer has done before.  
+5. **The explanation** (once): the narrator explains the trick in 3-5 short lines with something the viewer has done before. Vary how it opens (« Tu vois, », « En fait, », « Le truc, c'est que… », or none), never the same as the 2 previous scripts.  
 6. **Payoff** (last 10 s): the result is SHOWN and lands on the mocker; the last line is the biggest reveal; no moral after it.
 
 Told like a friend explaining to a friend, present tense, sentences of 8-15 words, numbers as words, no dates or titles, one person's name at most, one exaggeration joke. Never describe what the viewer already sees. Every fact has two independent sources.

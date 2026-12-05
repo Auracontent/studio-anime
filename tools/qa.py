@@ -25,7 +25,16 @@ if script:
     n1 = len(re.findall(r"[\wÀ-ÿ'’-]+", sents[0])) if sents else 0
     row('Accroche (1re phrase)', 'OK' if 7 <= n1 <= 15 else 'A REVOIR', f'{n1} mots', '9-14 mots : un geste qui n\'a pas de sens, sans date ni contexte')
     tv = len(re.findall(r'\btu vois\b', script, re.I))
-    row('« Tu vois, » (explication)', 'OK' if tv == 1 else 'A REVOIR', f'{tv} fois', 'une seule fois, avant le résultat')
+    row('« Tu vois, » (explication)', 'OK' if tv <= 1 else 'A REVOIR', f'{tv} fois', 'au plus une fois ; varier la formule d\'une vidéo à l\'autre')
+    try:   # tics d'écriture d'une vidéo à l'autre (tools/repetitions.py)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from repetitions import check as rep_check
+        reps = rep_check(__import__('pathlib').Path(f'{EP}/script.txt').resolve())
+        row('Répétitions entre vidéos', 'OK' if not reps else 'A REVOIR', f'{len(reps)} répétition(s)',
+            'ni « ricane », ni « rit plus fort », ni « ne répond pas », ni formule déjà vue (tools/repetitions.py)',
+            ' | '.join(r.split('\n')[0][:90] for r in reps[:4]))
+    except Exception as e:
+        row('Répétitions entre vidéos', 'INFO', f'non mesurées ({e})', 'tools/repetitions.py')
     last = sents[-1] if sents else ''
     moral = bool(re.search(r"\b(la prochaine fois|retiens|moralité|la leçon|souviens-toi|n'oublie (jamais|pas)|toi aussi)\b", ' '.join(sents[-2:]), re.I))
     row('Fin sans morale', 'A REVOIR' if moral else 'OK', f'« {last[:70]}{"…" if len(last) > 70 else ""} »', 'la dernière phrase est la plus grosse révélation, pas une leçon')

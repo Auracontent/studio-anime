@@ -93,7 +93,7 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   (soleil haut, ocres, saturation ~1.15, luminosité moyenne ~110/255), et la lumière change **à chaque temps du script** :
   `lightFor = (S, f) => beatMood(BEATS, f, TOTAL)` de `engine/moods.js`, avec `BEATS = [['accroche', 0], ['decor', …], ['moqueur', …], ['montees', …],
   ['explication', …], ['resultat', …]]` (première image de chaque temps, d'après `phrases.json`) : jour chaud pour l'accroche, le décor et le moqueur,
-  du jour vers le coucher de soleil pendant les trois montées, **bleu lumineux (`explication`) pour « Tu vois, »**, lumière dorée (`dore`) pour le résultat.
+  du jour vers le coucher de soleil pendant les trois montées, **bleu lumineux (`explication`) pour l'explication (« Tu vois, » ou autre)**, lumière dorée (`dore`) pour le résultat.
   Remplacer un temps : `beatMood(BEATS, f, TOTAL, { decor: 'lampe', montees: ['soir', 'tempete'] })`. Autres ambiances : `matin`, `soir`, `nuit`
   (bleu lumineux, jamais noir), `tempete`, `lampe` (intérieur, feu), `froid` ; `blendMood(a, b, t)` pour passer de l'une à l'autre.
   Les personnages prennent la couleur de la lumière tout seuls (le moteur teinte leurs cartes : chaud au coucher, bleu la nuit, ambré à la lampe).
@@ -322,7 +322,7 @@ par l'heure de son lancement (`idees.yml` : 13h17 -> Vie quotidienne, 22h17 -> H
 - **Vie quotidienne** (nouveau) : une petite histoire **inventée** de la vie de tous les jours, qui touche une émotion que tout le monde connaît
   (la honte, la fierté, la jalousie, l'injustice, la gentillesse qu'on ne voit pas, l'amitié, le regret, la persévérance).
   Lieux de tous les jours : école, bureau, chantier, cuisine, marché, bus, café, famille.
-  - Structure : **la même que les histoires vraies** (section « Idées et scripts » : geste bizarre, moqueur, trois montées, « Tu vois, », retournement
+  - Structure : **la même que les histoires vraies** (section « Idées et scripts » : geste bizarre, moqueur, trois montées, explication, retournement
     qui retombe sur le moqueur). La leçon n'est **jamais dite** : on la comprend en voyant le moqueur se tromper. Pas de « retiens que », pas de « toi aussi ».
   - **Deux ou trois personnages, pas plus**, avec des prénoms simples et des rôles clairs (le nouveau, la cheffe, le grand frère...).
   - **C'est une fiction : ne jamais la présenter comme vraie.** Pas de date, pas de lieu réel précis, pas de « histoire vraie »,
@@ -344,18 +344,28 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
    (« Cet homme verse de l'huile sur la mer en pleine tempête. »). La raison reste cachée. Jamais une date, jamais du contexte en premier.
 2. **Le décor (3-12 s)** : qui, où, **un seul chiffre exact**, et ce qui est en jeu. La caméra glisse sur le lieu pendant que la voix parle.
 3. **Le moqueur (12-20 s)** : quelqu'un se moque du héros (un patron, la foule, un rival, un journaliste, un expert) avec **une réplique courte et
-   sarcastique**, dite par le narrateur (« Son voisin ricane : “Tu vas aussi arroser le désert ?” »), en gros plan sur le moqueur.
-   **Le héros reste calme et n'explique rien.** S'il n'y a pas de vrai moqueur dans l'histoire vraie, ce sont « les gens », « les journaux »,
+   sarcastique**, en gros plan sur le moqueur. **Le héros reste calme et n'explique rien**, et ce calme se montre par ce qu'il FAIT
+   (il continue, il en rajoute une, il sourit et repart), jamais par « il ne répond pas ».
+   **Change la forme de la moquerie à chaque vidéo** (voir « Pas de tics d'une vidéo à l'autre ») : un surnom, un pari, un panneau,
+   une une de journal, une foule qui montre du doigt, une imitation, un rival qui fait mieux à côté… et pas toujours « un voisin ». S'il n'y a pas de vrai moqueur dans l'histoire vraie, ce sont « les gens », « les journaux »,
    « ses collègues » — jamais un moqueur inventé et présenté comme réel : on dit ce que les sources disent (doute, refus, rire, procès).
 4. **Trois montées (20-40 s)** : la situation devient plus bizarre **trois fois**, et le moqueur est un peu plus sûr de lui à chaque fois
-   (il rit plus fort, parie, prévient tout le monde). Une petite question reste ouverte à chaque fois.
-5. **« Tu vois, » (une seule fois)** : le narrateur dit « Tu vois, » puis explique le truc en **3 à 5 phrases courtes**, avec une chose que le
+   (chaque fois sous une autre forme : il parie, il prévient tout le monde, il apporte une chaise pour regarder ; jamais deux fois le même verbe).
+   Une petite question reste ouverte à chaque fois.
+5. **L'explication (une seule fois)** : le narrateur ouvre l'explication (« Tu vois, », « En fait, », « Le truc, c'est que… », « Ce que personne
+   ne savait, c'est que… », ou directement) — **pas la même formule que les 2 scripts précédents** — puis explique le truc en **3 à 5 phrases courtes**, avec une chose que le
    spectateur a déjà vécue (« comme quand tu souffles sur ta soupe »). Le héros n'explique jamais lui-même.
 6. **Le résultat (10 dernières secondes)** : on **voit** le résultat, et il **retombe sur le moqueur** (sa tête, son pari perdu, son silence).
    La dernière phrase est **la plus grosse révélation**, courte, et la vidéo s'arrête sur son dernier mot : **pas de morale après**.
    Elle peut rappeler l'objet de la première image (la boucle visuelle du moteur fait le reste).
+- **Pas de tics d'une vidéo à l'autre** (constaté le 05/12/2026 : « ricane » dans 9 des 12 derniers scripts, « ne répond pas » dans 5,
+  « il rit plus fort » dans 4, « Tu vois, » dans 11, toujours le même enchaînement « X ricane : « … ? » / Y ne répond pas / X rit plus fort ») :
+  le spectateur qui voit deux vidéos entend la même mécanique et décroche. Les exemples de ce fichier montrent une **logique**, jamais des mots
+  à reprendre. Avant de commiter un script, lance **`python3 tools/repetitions.py inbox/<slug>/script.txt`** et réécris chaque phrase signalée
+  (formule interdite, explication ouverte comme les 2 précédentes, suite de mots déjà dans 3 des 10 derniers scripts) jusqu'à « OK ».
+  Varie aussi les prénoms, les rôles du moqueur (pas toujours un voisin) et les répliques (pas toujours une question « Tu … ? »).
 - **1 ou 2 plants par vidéo** (testé depuis le 03/12/2026) : un détail **montré** dans les 15 premières secondes et **jamais expliqué**
-  (un crochet glissé entre les pierres, une cicatrice, un objet dans une poche), qui **revient** pendant « Tu vois, » ou dans le résultat
+  (un crochet glissé entre les pierres, une cicatrice, un objet dans une poche), qui **revient** pendant l'explication ou dans le résultat
   et prend alors tout son sens (« Ah… c'était pour ça ! »). La voix peut le nommer en passant (« Et à chaque pierre, il ajoute un petit crochet. »),
   jamais dire à quoi il sert avant le retour. Pour une histoire vraie, le plant est **un vrai détail de l'histoire**, vérifié comme les autres
   faits (il a sa ligne dans le tableau des sources) : on choisit de le montrer tôt, on ne l'invente pas. Pour une Vie quotidienne, il est inventé
