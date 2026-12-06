@@ -280,7 +280,8 @@ const mopHair = (p, O, H, cx, hc, light, ow, u, facing) => {
     lobe(0, -0.55, 0.86, 0.42); }
   else { for (let i = 0; i <= 8; i++) { const t = i / 8, an = Math.PI * (1.02 + 0.96 * t); lobe(Math.cos(an) * 0.98, Math.sin(an) * 0.95 - 0.06, 0.26, 0.24); }
     for (let i = 0; i < 4; i++) lobe(-0.5 + i * 0.33 + 0.08 * f, -0.66 + (i % 2) * 0.05, 0.2, 0.16);   // fringe
-    lobe(0, -0.82, 0.8, 0.32); }
+    lobe(0, -0.82, 0.8, 0.32);
+    if (O.mop === "chignon") lobe(0.02, -1.3, 0.46, 0.4); }   // chignon : gros chignon rond sur le haut de la tête
   for (const l of L) p.poly(l, null, ow * 2);                      // outer ink (inner strokes get covered next)
   for (const l of L) p.shadedFill(l, col, dk, light, a, 0.4);
   if (O.mop !== "spiky") for (let i = 0; i < 3; i++) {   // three separate locks falling on the forehead
@@ -293,6 +294,11 @@ const mopHair = (p, O, H, cx, hc, light, ow, u, facing) => {
   p.g.save(); p.g.globalAlpha = 0.75;
   for (let i = -1; i <= 1; i++) p.stroke(ellPts(cx + i * 0.3 * a + 0.1 * a * f, hc - 0.78 * b, 0.14 * a, 0.16 * b, 200, 290, 0, 10), 2.2 * u, hi);
   p.g.restore();
+  if (O.mop === "chignon" && !O.noPin) {   // la longue épingle dorée plantée en travers du chignon (plant de l'épisode Bertha Benz)
+    const pa = [cx - 0.62 * a, hc - 1.52 * b], pb = [cx + 0.78 * a, hc - 1.12 * b];
+    p.stroke([pa, pb], 4.2 * u, "#271925"); p.stroke([pa, pb], 2.4 * u, "#f2d040");
+    p.ell(pb[0], pb[1], 3.4 * u, 3.4 * u, "#fff0a0", 1.4 * u); p.ell(pa[0], pa[1], 2.6 * u, 2.6 * u, "#f2d040", 1.2 * u);
+  }
 };
 const faceV2 = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache, stout = false, v3 = false, v4 = false, v5 = false) => {
   const u = W / 100, F = FACE[expr] || FACE.neutral, fx = cx + 6 * u * facing, ey = cy - 2 * u;

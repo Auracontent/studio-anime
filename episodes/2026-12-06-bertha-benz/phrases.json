@@ -1,0 +1,379 @@
+{
+ "duration": 68.101667,
+ "frames30": 2043,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.183083
+  ],
+  [
+   2.340875,
+   3.225625
+  ],
+  [
+   3.676375,
+   4.753292
+  ],
+  [
+   5.244417,
+   5.369167
+  ],
+  [
+   5.593417,
+   7.368458
+  ],
+  [
+   8.024292,
+   9.046125
+  ],
+  [
+   9.549708,
+   11.20925
+  ],
+  [
+   12.029042,
+   13.139333
+  ],
+  [
+   13.349417,
+   14.477625
+  ],
+  [
+   15.04125,
+   16.186792
+  ],
+  [
+   16.434083,
+   18.963333
+  ],
+  [
+   19.748708,
+   20.681583
+  ],
+  [
+   20.958833,
+   21.935167
+  ],
+  [
+   22.695417,
+   23.262125
+  ],
+  [
+   23.980083,
+   25.184042
+  ],
+  [
+   25.507833,
+   26.9685
+  ],
+  [
+   27.559917,
+   30.1715
+  ],
+  [
+   30.7635,
+   32.288333
+  ],
+  [
+   32.841125,
+   33.999792
+  ],
+  [
+   34.145208,
+   35.874042
+  ],
+  [
+   36.557125,
+   37.592208
+  ],
+  [
+   38.136958,
+   38.860958
+  ],
+  [
+   39.250917,
+   39.628125
+  ],
+  [
+   40.219125,
+   41.2445
+  ],
+  [
+   42.028875,
+   44.546833
+  ],
+  [
+   45.129458,
+   47.108167
+  ],
+  [
+   47.712625,
+   48.327708
+  ],
+  [
+   48.850833,
+   49.892125
+  ],
+  [
+   50.502958,
+   51.172792
+  ],
+  [
+   51.580958,
+   52.687833
+  ],
+  [
+   53.218042,
+   54.199958
+  ],
+  [
+   54.592,
+   55.405167
+  ],
+  [
+   55.711208,
+   56.395333
+  ],
+  [
+   57.216208,
+   57.77925
+  ],
+  [
+   58.082667,
+   59.181042
+  ],
+  [
+   59.476417,
+   60.500208
+  ],
+  [
+   61.188917,
+   62.089042
+  ],
+  [
+   62.489625,
+   63.323417
+  ],
+  [
+   64.118417,
+   65.097708
+  ],
+  [
+   65.661208,
+   67.517208
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette femme sort la voiture du garage \u00e0 l'aube,",
+   "s": 0.0,
+   "e": 2.28
+  },
+  {
+   "text": "sans pr\u00e9venir son mari.",
+   "s": 2.28,
+   "e": 3.16
+  },
+  {
+   "text": "Ses deux fils montent \u00e0 bord,",
+   "s": 3.16,
+   "e": 4.68
+  },
+  {
+   "text": "et une longue \u00e9pingle brille dans son chignon.",
+   "s": 4.68,
+   "e": 7.3
+  },
+  {
+   "text": "Il y a plus de cent trente ans,",
+   "s": 7.96,
+   "e": 9.06
+  },
+  {
+   "text": "personne n'a encore conduit \u00e7a loin de la ville.",
+   "s": 9.48,
+   "e": 11.14
+  },
+  {
+   "text": "Elle vise la maison de sa m\u00e8re,",
+   "s": 12.0,
+   "e": 13.08
+  },
+  {
+   "text": "\u00e0 une centaine de kilom\u00e8tres.",
+   "s": 13.08,
+   "e": 14.42
+  },
+  {
+   "text": "Un cocher se tape sur la cuisse :",
+   "s": 15.1,
+   "e": 16.27
+  },
+  {
+   "text": "\u00ab Une voiture sans cheval ?",
+   "s": 16.27,
+   "e": 17.8
+  },
+  {
+   "text": "Tu finiras \u00e0 pied avant le village !",
+   "s": 17.8,
+   "e": 19.26
+  },
+  {
+   "text": "\u00bb Elle appuie sur le levier,",
+   "s": 19.26,
+   "e": 20.62
+  },
+  {
+   "text": "et le moteur se met \u00e0 tousser.",
+   "s": 20.62,
+   "e": 22.0
+  },
+  {
+   "text": "Plus d'essence !",
+   "s": 22.62,
+   "e": 23.9
+  },
+  {
+   "text": "Alors elle entre dans une pharmacie et ach\u00e8te un produit de nettoyage.",
+   "s": 23.9,
+   "e": 26.92
+  },
+  {
+   "text": "Le cocher pr\u00e9vient tout le village :",
+   "s": 27.52,
+   "e": 28.63
+  },
+  {
+   "text": "\u00ab Venez voir,",
+   "s": 28.63,
+   "e": 29.08
+  },
+  {
+   "text": "elle roule au d\u00e9sinfectant !",
+   "s": 29.28,
+   "e": 30.47
+  },
+  {
+   "text": "\u00bb Plus loin,",
+   "s": 30.47,
+   "e": 31.38
+  },
+  {
+   "text": "une cha\u00eene casse.",
+   "s": 31.5,
+   "e": 32.26
+  },
+  {
+   "text": "Un forgeron la r\u00e9pare,",
+   "s": 32.8,
+   "e": 33.72
+  },
+  {
+   "text": "et le cocher s'installe sur une chaise pour regarder.",
+   "s": 33.72,
+   "e": 35.8
+  },
+  {
+   "text": "Puis vient la c\u00f4te.",
+   "s": 36.76,
+   "e": 37.54
+  },
+  {
+   "text": "Ses fils descendent et poussent,",
+   "s": 38.12,
+   "e": 39.64
+  },
+  {
+   "text": "et le cocher parie son chapeau.",
+   "s": 39.64,
+   "e": 41.2
+  },
+  {
+   "text": "Ce que personne ne savait,",
+   "s": 41.9,
+   "e": 42.84
+  },
+  {
+   "text": "c'est que cette voiture n'avait jamais quitt\u00e9 la ville.",
+   "s": 42.84,
+   "e": 44.48
+  },
+  {
+   "text": "Elle faisait donc le premier grand test du monde.",
+   "s": 45.02,
+   "e": 47.04
+  },
+  {
+   "text": "Tuyau bouch\u00e9 ?",
+   "s": 47.04,
+   "e": 48.8
+  },
+  {
+   "text": "Elle le d\u00e9bouche avec son \u00e9pingle.",
+   "s": 48.8,
+   "e": 49.9
+  },
+  {
+   "text": "Un fil d\u00e9nud\u00e9 ?",
+   "s": 50.48,
+   "e": 51.5
+  },
+  {
+   "text": "Elle l'entoure de sa jarreti\u00e8re.",
+   "s": 51.5,
+   "e": 53.26
+  },
+  {
+   "text": "Les freins en bois l\u00e2chent ?",
+   "s": 53.26,
+   "e": 54.6
+  },
+  {
+   "text": "On colle du cuir dessus,",
+   "s": 54.6,
+   "e": 55.36
+  },
+  {
+   "text": "comme une semelle neuve.",
+   "s": 55.68,
+   "e": 56.4
+  },
+  {
+   "text": "\u00c0 la nuit tomb\u00e9e,",
+   "s": 56.84,
+   "e": 57.82
+  },
+  {
+   "text": "elle entre dans Pforzheim,",
+   "s": 58.08,
+   "e": 59.1
+  },
+  {
+   "text": "et le cocher perd son chapeau.",
+   "s": 59.1,
+   "e": 60.52
+  },
+  {
+   "text": "Elle t\u00e9l\u00e9graphie \u00e0 son mari :",
+   "s": 61.06,
+   "e": 62.48
+  },
+  {
+   "text": "la voiture est arriv\u00e9e.",
+   "s": 62.48,
+   "e": 63.36
+  },
+  {
+   "text": "Et ce cuir sur ses freins,",
+   "s": 64.1,
+   "e": 65.26
+  },
+  {
+   "text": "on raconte que c'est la premi\u00e8re garniture de frein.",
+   "s": 65.48,
+   "e": 67.54
+  }
+ ]
+}
