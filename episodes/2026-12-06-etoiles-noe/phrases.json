@@ -1,0 +1,431 @@
+{
+ "duration": 63.311667,
+ "frames30": 1899,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.02925
+  ],
+  [
+   2.357333,
+   3.118417
+  ],
+  [
+   3.580917,
+   4.379792
+  ],
+  [
+   4.7255,
+   5.211708
+  ],
+  [
+   5.485792,
+   6.930917
+  ],
+  [
+   7.536958,
+   9.311458
+  ],
+  [
+   9.956417,
+   10.481
+  ],
+  [
+   10.622333,
+   12.05475
+  ],
+  [
+   12.643292,
+   13.172458
+  ],
+  [
+   13.687,
+   15.758958
+  ],
+  [
+   16.336333,
+   17.737167
+  ],
+  [
+   17.897833,
+   18.914167
+  ],
+  [
+   19.548375,
+   20.894542
+  ],
+  [
+   21.108167,
+   21.530958
+  ],
+  [
+   21.830917,
+   22.529917
+  ],
+  [
+   23.014083,
+   23.433208
+  ],
+  [
+   23.719917,
+   24.383833
+  ],
+  [
+   24.965208,
+   26.158875
+  ],
+  [
+   26.594792,
+   27.058542
+  ],
+  [
+   27.298583,
+   28.27575
+  ],
+  [
+   28.754083,
+   30.393583
+  ],
+  [
+   30.645542,
+   30.965792
+  ],
+  [
+   31.224583,
+   32.099875
+  ],
+  [
+   32.679458,
+   33.461542
+  ],
+  [
+   34.103792,
+   35.691167
+  ],
+  [
+   36.508917,
+   36.875125
+  ],
+  [
+   37.180875,
+   39.224958
+  ],
+  [
+   39.8165,
+   41.528167
+  ],
+  [
+   41.737083,
+   42.297458
+  ],
+  [
+   42.946167,
+   43.680667
+  ],
+  [
+   44.092833,
+   45.164458
+  ],
+  [
+   45.50525,
+   46.227833
+  ],
+  [
+   46.823708,
+   48.031875
+  ],
+  [
+   48.197083,
+   48.810208
+  ],
+  [
+   49.214333,
+   49.528458
+  ],
+  [
+   49.927417,
+   50.47925
+  ],
+  [
+   51.072417,
+   52.303625
+  ],
+  [
+   52.454833,
+   54.341
+  ],
+  [
+   55.063333,
+   56.743625
+  ],
+  [
+   56.891917,
+   58.071708
+  ],
+  [
+   58.802083,
+   59.158375
+  ],
+  [
+   59.503083,
+   60.840292
+  ],
+  [
+   61.585,
+   62.799083
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on colle des \u00e9toiles jaunes sur le sol,",
+   "s": 0.0,
+   "e": 1.94
+  },
+  {
+   "text": "entre les chaises vides.",
+   "s": 2.28,
+   "e": 3.08
+  },
+  {
+   "text": "No\u00e9 a douze ans,",
+   "s": 3.62,
+   "e": 4.38
+  },
+  {
+   "text": "et vendredi,",
+   "s": 4.38,
+   "e": 5.18
+  },
+  {
+   "text": "toute l'\u00e9cole joue sa pi\u00e8ce de No\u00ebl.",
+   "s": 5.5,
+   "e": 6.9
+  },
+  {
+   "text": "Capucine,",
+   "s": 7.48,
+   "e": 7.92
+  },
+  {
+   "text": "la reine du spectacle,",
+   "s": 8.04,
+   "e": 8.62
+  },
+  {
+   "text": "le regarde :",
+   "s": 8.88,
+   "e": 9.49
+  },
+  {
+   "text": "\u00ab Oh,",
+   "s": 9.49,
+   "e": 10.1
+  },
+  {
+   "text": "notre petit \u00e9lectricien des \u00e9toiles !",
+   "s": 10.18,
+   "e": 11.97
+  },
+  {
+   "text": "\u00bb No\u00e9 sourit.",
+   "s": 11.92,
+   "e": 13.16
+  },
+  {
+   "text": "Il pose une grosse lampe de poche jaune derri\u00e8re le rideau.",
+   "s": 13.66,
+   "e": 15.8
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 16.3,
+   "e": 16.7
+  },
+  {
+   "text": "il colle encore des \u00e9toiles,",
+   "s": 16.76,
+   "e": 17.7
+  },
+  {
+   "text": "jusqu'aux marches de la sc\u00e8ne.",
+   "s": 17.7,
+   "e": 18.84
+  },
+  {
+   "text": "Capucine imite sa fa\u00e7on de marcher,",
+   "s": 19.48,
+   "e": 20.88
+  },
+  {
+   "text": "accroupi,",
+   "s": 20.88,
+   "e": 21.84
+  },
+  {
+   "text": "la langue sortie.",
+   "s": 21.84,
+   "e": 23.02
+  },
+  {
+   "text": "Ses amies hurlent de rire.",
+   "s": 23.02,
+   "e": 24.32
+  },
+  {
+   "text": "Le jeudi,",
+   "s": 24.94,
+   "e": 25.28
+  },
+  {
+   "text": "elle accroche une pancarte :",
+   "s": 25.32,
+   "e": 26.32
+  },
+  {
+   "text": "\u00ab Attention,",
+   "s": 26.32,
+   "e": 26.82
+  },
+  {
+   "text": "voie lact\u00e9e en travaux !",
+   "s": 27.28,
+   "e": 28.305
+  },
+  {
+   "text": "\u00bb Puis elle d\u00e9roule une guirlande de deux cents ampoules :",
+   "s": 28.305,
+   "e": 30.52
+  },
+  {
+   "text": "\u00ab Moi,",
+   "s": 30.52,
+   "e": 30.9
+  },
+  {
+   "text": "j'ai de vraies lumi\u00e8res !",
+   "s": 30.9,
+   "e": 32.34
+  },
+  {
+   "text": "\u00bb No\u00e9 reste muet.",
+   "s": 32.34,
+   "e": 33.48
+  },
+  {
+   "text": "Il regarde les gros fils qui tra\u00eenent par terre.",
+   "s": 34.06,
+   "e": 35.6
+  },
+  {
+   "text": "Le truc,",
+   "s": 36.38,
+   "e": 36.82
+  },
+  {
+   "text": "c'est que ces \u00e9toiles boivent la lumi\u00e8re.",
+   "s": 36.82,
+   "e": 38.92
+  },
+  {
+   "text": "Quand la salle est \u00e9clair\u00e9e,",
+   "s": 39.74,
+   "e": 40.6
+  },
+  {
+   "text": "elles en gardent une r\u00e9serve,",
+   "s": 40.74,
+   "e": 41.46
+  },
+  {
+   "text": "comme une \u00e9ponge.",
+   "s": 41.62,
+   "e": 42.2
+  },
+  {
+   "text": "D\u00e8s que le noir tombe,",
+   "s": 42.94,
+   "e": 43.64
+  },
+  {
+   "text": "elles la rendent doucement,",
+   "s": 43.64,
+   "e": 45.16
+  },
+  {
+   "text": "et se mettent \u00e0 briller.",
+   "s": 45.16,
+   "e": 46.22
+  },
+  {
+   "text": "Vendredi soir,",
+   "s": 46.74,
+   "e": 47.28
+  },
+  {
+   "text": "en pleine pi\u00e8ce,",
+   "s": 47.4,
+   "e": 47.98
+  },
+  {
+   "text": "un fil l\u00e2che.",
+   "s": 48.24,
+   "e": 48.8
+  },
+  {
+   "text": "Tout s'\u00e9teint,",
+   "s": 49.16,
+   "e": 49.86
+  },
+  {
+   "text": "m\u00eame la guirlande.",
+   "s": 49.86,
+   "e": 50.42
+  },
+  {
+   "text": "Capucine avance \u00e0 t\u00e2tons,",
+   "s": 51.04,
+   "e": 52.54
+  },
+  {
+   "text": "rate les marches,",
+   "s": 52.54,
+   "e": 53.12
+  },
+  {
+   "text": "et reste coinc\u00e9e derri\u00e8re le rideau.",
+   "s": 53.12,
+   "e": 54.34
+  },
+  {
+   "text": "No\u00e9 la rejoint en suivant ses \u00e9toiles,",
+   "s": 54.88,
+   "e": 56.72
+  },
+  {
+   "text": "et lui tend la lampe de poche.",
+   "s": 56.72,
+   "e": 58.02
+  },
+  {
+   "text": "Au salut,",
+   "s": 58.28,
+   "e": 59.08
+  },
+  {
+   "text": "la reine ose enfin demander :",
+   "s": 59.48,
+   "e": 61.053
+  },
+  {
+   "text": "\u00ab Tu m'en colles une sur ma couronne ?",
+   "s": 61.053,
+   "e": 62.96
+  },
+  {
+   "text": "\u00bb",
+   "s": 62.96,
+   "e": 63.01
+  }
+ ]
+}

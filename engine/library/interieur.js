@@ -139,7 +139,7 @@ export function buildInterieur(ctx, MK, o = {}) {
     return put(n, x, z, { yaw: base.userData.yaw, ...op, y: base.userData.top - 0.01 });
   };
   const pick = (a) => a[Math.floor(r() * a.length)];
-  const K = { put, fond, gauche, droite, sur, pick, r, window: window_, suspension, pointLight, flame, add, box, M, g, W, D, H, Z0, XL, XR, THREE };
+  const K = { toon, P, put, fond, gauche, droite, sur, pick, r, window: window_, suspension, pointLight, flame, add, box, M, g, W, D, H, Z0, XL, XR, THREE };
   const spots = ST.build(K, MK) || {};
   if ((o.lampe ?? ST.lampe ?? true) && (o.plafond ?? ST.plafond ?? true)) suspension(0, -0.4);
   const L = (p) => [at[0] + p[0], (at[1] || 0) + (p[1] || 0), at[2] + p[2]];
@@ -153,6 +153,7 @@ export function buildInterieur(ctx, MK, o = {}) {
 }
 
 // ---------- helpers ----------
+const toonMat = (K, canvas, rx = 1, ry = 1) => K.toon({ map: K.P.tex(canvas, rx, ry) });
 function shade(hex, pct) {
   let c = String(hex).replace('#', ''); if (c.length === 3) c = c.split('').map((x) => x + x).join('');
   const n = parseInt(c, 16), f = (v) => Math.max(0, Math.min(255, Math.round(v + (pct / 100) * 255)));
@@ -279,6 +280,42 @@ const STYLES = {
       K.droite('meubles/armchair', -1.0); K.droite('meubles/cactus_medium_B', -2.7); K.droite('cuisine/door_A', 1.6); K.droite('meubles/pictureframe_medium', 0.2, { y: 1.5 });
       K.put('meubles/rug_rectangle_stripes_A', 0, 0.5, { s: 1.1 });
       return { bureau: [0, 0, K.Z0 + 0.9], visiteur: [0.4, 0, K.Z0 + 3.2] };
+    },
+  },
+  salle: {   // salle des fêtes d'une école aménagée en théâtre : estrade, rideau rouge, rangées de chaises, affiche, sapin, lampes (décembre)
+    w: 12, d: 9, h: 3.8, murs: { haut: '#f4dcae', bas: '#2f6f9a', liseré: '#fff0cc' }, sol: 'carreaux', solCol: ['#a8cce0', '#e8dcc0'], motif: 'pois', rideaux: '#d8342e', abatJour: '#e8872a', lambris: 1.1, lampe: false,
+    build(K) {
+      const { add, box, M, THREE } = K, z0 = K.Z0, g = K.g;
+      const cv = (w, h, fn) => { const c = document.createElement('canvas'); c.width = w; c.height = h; fn(c.getContext('2d'), w, h); return c; };
+      // estrade (0,4 m) + 2 marches + rideau rouge à plis, lambrequin doré, pendrillons de chaque côté
+      add(box(10.4, 0.4, 2.1), M('#9a6a8a'), 0, 0.2, z0 + 1.15, g, { cast: false }); add(box(10.5, 0.06, 2.2), M('#e8c8a0'), 0, 0.42, z0 + 1.15, g, { cast: false });
+      add(box(2.6, 0.2, 0.5), M('#9a6a8a'), 0, 0.1, z0 + 2.45, g, { cast: false }); add(box(2.6, 0.04, 0.55), M('#e8c8a0'), 0, 0.21, z0 + 2.45, g, { cast: false });
+      const curT = cv(256, 256, (x, w, h) => { x.fillStyle = '#c8302c'; x.fillRect(0, 0, w, h); for (let i = 0; i < 8; i++) { x.fillStyle = i % 2 ? '#a82424' : '#e0443c'; x.fillRect(i * 32, 0, 18, h); x.fillStyle = 'rgba(60,10,20,0.5)'; x.fillRect(i * 32 + 18, 0, 3, h); } });
+      const curM = toonMat(K, curT, 4, 1);
+      add(box(8.6, 3.2, 0.14), curM, 0, 1.95, z0 + 0.2, g, { cast: false });
+      for (const sx of [-1, 1]) add(box(1.7, 3.4, 0.2), curM, sx * 5.1, 1.9, z0 + 1.35, g, { cast: false });
+      add(box(10.6, 0.5, 0.3), M('#f2c230'), 0, 3.5, z0 + 0.5, g, { cast: false }); for (let i = -5; i <= 5; i++) add(box(0.22, 0.2, 0.3), M('#d9a020'), i * 0.9, 3.15, z0 + 0.5, g, { cast: false });
+      // étoile en carton doré au-dessus du rideau
+      { const sh = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? 0.28 : 0.7; sh[i ? 'lineTo' : 'moveTo'](Math.cos(a) * rr, Math.sin(a) * rr); }
+        const m = add(new THREE.ExtrudeGeometry(sh, { depth: 0.08, bevelEnabled: false }), M('#ffd23a'), 0, 3.1, z0 + 0.62, g, { cast: false }); m.position.y = 2.6; }
+      // chaises en rangées face à l'estrade, allée centrale
+      for (const [z, n] of [[2.9, 4], [3.9, 4]]) for (const sg of [-1, 1]) for (let i = 0; i < n; i++) K.put('meubles/chair_B_wood', sg * (2.0 + i * 0.95), z, { yaw: 180, s: 1.0, tint: K.pick(['#e0a030', '#3f8ac8', '#d86a9a']) });
+      // mur gauche : affiche de la pièce, étagère de livres, armoire, bannières ; mur droit : porte, sapin, banc, caisses
+      const afT = cv(256, 360, (x, w, h) => { x.fillStyle = '#2f4f9a'; x.fillRect(0, 0, w, h); x.fillStyle = '#f2c230'; x.fillRect(8, 8, w - 16, 14); x.fillRect(8, h - 22, w - 16, 14); x.fillStyle = '#fff4d0'; x.font = 'bold 40px sans-serif'; x.textAlign = 'center'; x.fillText('LA PIÈCE', w / 2, 90); x.fillText('DE NOËL', w / 2, 140); x.fillStyle = '#ffd23a'; x.font = 'bold 30px sans-serif'; x.fillText('VENDREDI', w / 2, 330); x.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? 26 : 70; x[i ? 'lineTo' : 'moveTo'](w / 2 + Math.cos(a) * rr, 230 + Math.sin(a) * rr); } x.closePath(); x.fill(); x.strokeStyle = '#271925'; x.lineWidth = 6; x.stroke(); x.strokeRect(3, 3, w - 6, h - 6); });
+      const af = add(box(1.1, 1.55, 0.05), toonMat(K, afT, 1, 1), K.XL + 0.15, 1.95, 0.0, g, { cast: false }); af.rotation.y = Math.PI / 2;
+      K.gauche('meubles/shelf_A_big', -1.6, { y: 1.8 }); K.put('meubles/book_set', K.XL + 0.3, -1.6, { y: 2.13, yaw: 90 }); K.gauche('meubles/cabinet_medium_decorated', -1.6, { s: 0.9 });
+      K.gauche('donjon/banner_patternA_yellow', 2.2, { y: 1.5, s: 0.6 }); K.gauche('meubles/pictureframe_medium', -0.2, { y: 1.4 });
+      K.droite('cuisine/door_A', -0.8, { s: 0.95 }); K.droite('donjon/banner_patternB_red', 1.4, { y: 1.5, s: 0.6 }); K.droite('meubles/pictureframe_large_B', 3.0, { y: 1.5, s: 0.8 }); K.droite('donjon/crates_stacked', -2.6, { s: 0.8 }); K.droite('meubles/cactus_medium_B', 2.2);
+      K.gauche('donjon/table_long', 3.4, { s: 0.8 }); K.gauche('donjon/box_small_decorated', -3.3, { s: 0.9 });
+      // sapin de Noël décoré (à droite) : cônes, boules, étoile
+      { const tg = new THREE.Group(); tg.position.set(K.XR - 0.9, 0, -1.2); g.add(tg); const gm = M('#2f8a4e');
+        add(new THREE.CylinderGeometry(0.1, 0.12, 0.5, 8), M('#6a4428'), 0, 0.25, 0, tg, { cast: false });
+        [[0.75, 0.9, 0.9], [0.58, 0.8, 1.55], [0.4, 0.7, 2.15]].forEach(([rr, hh, y]) => add(new THREE.ConeGeometry(rr, hh, 12), gm, 0, y, 0, tg, { cast: false }));
+        for (let i = 0; i < 12; i++) { const a = i * 2.1, y = 0.9 + i * 0.11, rr = 0.62 - i * 0.04; add(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({ color: ['#e8322e', '#f2c230', '#3f9ad8', '#fff4d0'][i % 4] }), Math.cos(a) * rr, y, Math.sin(a) * rr, tg, { cast: false }); }
+        add(new THREE.SphereGeometry(0.1, 8, 6), new THREE.MeshBasicMaterial({ color: '#fff08a' }), 0, 2.55, 0, tg, { cast: false }); }
+      // lampes murales allumées
+      K.pointLight(K.XL + 0.6, 2.5, 1.2, '#fff0d8', 2, 7); K.pointLight(K.XR - 0.6, 2.5, 1.2, '#fff0d8', 2, 7); K.pointLight(0, 2.8, 0.6, '#fff4e8', 3.5, 10);
+      return { estrade: [0, 0.4, z0 + 1.2], marches: [0, 0, z0 + 2.9], allee: [0, 0, 2.6] };
     },
   },
   chambre: {
