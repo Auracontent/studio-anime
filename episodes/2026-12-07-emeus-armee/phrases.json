@@ -1,0 +1,331 @@
+{
+ "duration": 64.471667,
+ "frames30": 1934,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.652708
+  ],
+  [
+   0.808917,
+   4.127917
+  ],
+  [
+   4.919375,
+   8.715417
+  ],
+  [
+   9.009333,
+   9.867625
+  ],
+  [
+   10.470958,
+   12.240083
+  ],
+  [
+   12.482792,
+   13.752875
+  ],
+  [
+   13.875,
+   14.058083
+  ],
+  [
+   14.320625,
+   15.014708
+  ],
+  [
+   15.502958,
+   16.816667
+  ],
+  [
+   17.133917,
+   18.064417
+  ],
+  [
+   18.842,
+   20.784167
+  ],
+  [
+   21.133333,
+   22.748042
+  ],
+  [
+   23.405417,
+   23.909292
+  ],
+  [
+   24.185708,
+   24.6685
+  ],
+  [
+   25.315375,
+   26.235042
+  ],
+  [
+   27.071875,
+   29.505667
+  ],
+  [
+   30.02075,
+   32.054083
+  ],
+  [
+   32.346875,
+   33.425583
+  ],
+  [
+   33.6145,
+   33.743417
+  ],
+  [
+   34.6135,
+   35.677667
+  ],
+  [
+   35.805917,
+   37.027958
+  ],
+  [
+   37.799417,
+   39.867
+  ],
+  [
+   40.470333,
+   41.344333
+  ],
+  [
+   41.5935,
+   43.169958
+  ],
+  [
+   43.45325,
+   44.517792
+  ],
+  [
+   45.441792,
+   46.644125
+  ],
+  [
+   47.125,
+   48.958792
+  ],
+  [
+   49.790083,
+   50.019625
+  ],
+  [
+   50.142583,
+   52.055583
+  ],
+  [
+   52.9465,
+   53.655125
+  ],
+  [
+   54.116708,
+   55.024792
+  ],
+  [
+   55.590542,
+   56.79225
+  ],
+  [
+   57.200125,
+   57.583125
+  ],
+  [
+   57.722292,
+   58.091958
+  ],
+  [
+   58.26125,
+   59.5065
+  ],
+  [
+   60.261833,
+   62.03875
+  ],
+  [
+   62.832042,
+   63.246083
+  ],
+  [
+   63.428,
+   63.988875
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Trois soldats avec deux mitrailleuses chargent une arm\u00e9e de vingt mille oiseaux.",
+   "s": 0.0,
+   "e": 4.12
+  },
+  {
+   "text": "Il y a presque cent ans,",
+   "s": 4.78,
+   "e": 5.8
+  },
+  {
+   "text": "en Australie,",
+   "s": 5.98,
+   "e": 6.46
+  },
+  {
+   "text": "des fermiers voient leur bl\u00e9 d\u00e9vor\u00e9 par des \u00e9meus,",
+   "s": 6.9,
+   "e": 8.98
+  },
+  {
+   "text": "aussi grands qu'un homme.",
+   "s": 8.98,
+   "e": 9.84
+  },
+  {
+   "text": "Alors le ministre de la D\u00e9fense envoie l'arm\u00e9e,",
+   "s": 10.44,
+   "e": 12.52
+  },
+  {
+   "text": "avec dix mille cartouches.",
+   "s": 12.52,
+   "e": 13.74
+  },
+  {
+   "text": "Les journaux rigolent :",
+   "s": 14.32,
+   "e": 15.327
+  },
+  {
+   "text": "\u00ab L'arm\u00e9e contre des volailles ?",
+   "s": 15.327,
+   "e": 17.08
+  },
+  {
+   "text": "Ils seront rentr\u00e9s pour le d\u00eener !",
+   "s": 17.08,
+   "e": 18.43
+  },
+  {
+   "text": "\u00bb Le major s'installe pr\u00e8s d'un r\u00e9servoir d'eau,",
+   "s": 18.43,
+   "e": 21.18
+  },
+  {
+   "text": "et les \u00e9meus arrivent par centaines.",
+   "s": 21.18,
+   "e": 22.7
+  },
+  {
+   "text": "Il vise,",
+   "s": 22.7,
+   "e": 23.91
+  },
+  {
+   "text": "il tire\u2026 et la mitrailleuse s'enraye.",
+   "s": 23.91,
+   "e": 26.98
+  },
+  {
+   "text": "Les oiseaux se s\u00e9parent en petits groupes et filent dans tous les sens.",
+   "s": 26.98,
+   "e": 29.36
+  },
+  {
+   "text": "Le camion qui les poursuit n'arrive pas \u00e0 les suivre,",
+   "s": 30.02,
+   "e": 31.92
+  },
+  {
+   "text": "et le tireur secou\u00e9 rate tout.",
+   "s": 32.18,
+   "e": 33.72
+  },
+  {
+   "text": "Au bout de quelques jours,",
+   "s": 34.52,
+   "e": 35.34
+  },
+  {
+   "text": "le ministre rappelle ses soldats.",
+   "s": 35.78,
+   "e": 36.98
+  },
+  {
+   "text": "Les fermiers supplient l'arm\u00e9e de revenir,",
+   "s": 37.8,
+   "e": 39.26
+  },
+  {
+   "text": "alors elle revient.",
+   "s": 39.36,
+   "e": 39.84
+  },
+  {
+   "text": "Le probl\u00e8me,",
+   "s": 40.7,
+   "e": 41.24
+  },
+  {
+   "text": "c'est qu'un \u00e9meu court plus vite qu'un camion,",
+   "s": 41.24,
+   "e": 43.1
+  },
+  {
+   "text": "et change de direction d'un coup.",
+   "s": 43.5,
+   "e": 44.5
+  },
+  {
+   "text": "Une balle ne touche qu'un oiseau,",
+   "s": 45.44,
+   "e": 46.66
+  },
+  {
+   "text": "et d\u00e8s qu'on tire,",
+   "s": 47.1,
+   "e": 47.6
+  },
+  {
+   "text": "le troupeau \u00e9clate en dix groupes.",
+   "s": 47.6,
+   "e": 48.96
+  },
+  {
+   "text": "Comme essayer d'attraper des gouttes de pluie avec un seul doigt.",
+   "s": 49.64,
+   "e": 52.06
+  },
+  {
+   "text": "Apr\u00e8s un mois,",
+   "s": 52.86,
+   "e": 53.6
+  },
+  {
+   "text": "l'arm\u00e9e repart pour de bon,",
+   "s": 53.6,
+   "e": 55.02
+  },
+  {
+   "text": "et les \u00e9meus broutent toujours le bl\u00e9.",
+   "s": 55.44,
+   "e": 56.82
+  },
+  {
+   "text": "Cette fois,",
+   "s": 57.58,
+   "e": 58.06
+  },
+  {
+   "text": "les journaux ne rient plus des oiseaux.",
+   "s": 58.26,
+   "e": 59.52
+  },
+  {
+   "text": "L'arm\u00e9e a battu en retraite deux fois\u2026 devant des oiseaux.",
+   "s": 59.52,
+   "e": 64.02
+  }
+ ]
+}
