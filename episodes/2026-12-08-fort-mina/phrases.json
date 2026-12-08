@@ -1,0 +1,405 @@
+{
+ "duration": 62.071667,
+ "frames30": 1862,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.961958
+  ],
+  [
+   3.635,
+   4.363417
+  ],
+  [
+   4.6795,
+   5.183292
+  ],
+  [
+   5.531958,
+   7.304375
+  ],
+  [
+   7.780292,
+   10.275708
+  ],
+  [
+   10.546125,
+   10.984833
+  ],
+  [
+   11.275292,
+   12.272042
+  ],
+  [
+   12.511,
+   13.368
+  ],
+  [
+   14.056292,
+   15.099958
+  ],
+  [
+   15.526458,
+   17.599917
+  ],
+  [
+   18.255458,
+   19.539667
+  ],
+  [
+   19.873375,
+   20.752708
+  ],
+  [
+   21.260208,
+   21.959333
+  ],
+  [
+   22.185292,
+   24.190375
+  ],
+  [
+   24.821125,
+   26.868875
+  ],
+  [
+   27.232208,
+   27.635083
+  ],
+  [
+   27.759083,
+   28.952708
+  ],
+  [
+   29.56375,
+   30.085375
+  ],
+  [
+   30.21875,
+   32.306333
+  ],
+  [
+   32.695375,
+   33.639042
+  ],
+  [
+   34.427083,
+   34.676542
+  ],
+  [
+   34.802167,
+   35.61225
+  ],
+  [
+   36.200167,
+   37.03
+  ],
+  [
+   37.559917,
+   39.134792
+  ],
+  [
+   39.375292,
+   40.059542
+  ],
+  [
+   40.676417,
+   41.542292
+  ],
+  [
+   41.834,
+   42.297
+  ],
+  [
+   42.623583,
+   43.571333
+  ],
+  [
+   43.748417,
+   44.319208
+  ],
+  [
+   44.86075,
+   46.865208
+  ],
+  [
+   47.65075,
+   49.206167
+  ],
+  [
+   49.680167,
+   51.296792
+  ],
+  [
+   51.821875,
+   53.527792
+  ],
+  [
+   53.654042,
+   54.209333
+  ],
+  [
+   54.918625,
+   57.0645
+  ],
+  [
+   57.411042,
+   58.266792
+  ],
+  [
+   59.001375,
+   59.489083
+  ],
+  [
+   59.667917,
+   60.2985
+  ],
+  [
+   60.699292,
+   61.61675
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille arrose son fort de neige avec un arrosoir,",
+   "s": 0.0,
+   "e": 2.24
+  },
+  {
+   "text": "par grand froid.",
+   "s": 2.24,
+   "e": 2.96
+  },
+  {
+   "text": "Mina a dix ans,",
+   "s": 3.58,
+   "e": 4.38
+  },
+  {
+   "text": "et dimanche,",
+   "s": 4.66,
+   "e": 5.1
+  },
+  {
+   "text": "tout le quartier fait la grande bataille de boules de neige.",
+   "s": 5.48,
+   "e": 7.3
+  },
+  {
+   "text": "Basile,",
+   "s": 7.78,
+   "e": 8.16
+  },
+  {
+   "text": "son cousin,",
+   "s": 8.3,
+   "e": 8.52
+  },
+  {
+   "text": "b\u00e2tit un \u00e9norme ch\u00e2teau \u00e0 c\u00f4t\u00e9,",
+   "s": 8.52,
+   "e": 10.24
+  },
+  {
+   "text": "et lui lance :",
+   "s": 10.56,
+   "e": 11.34
+  },
+  {
+   "text": "\u00ab Bravo,",
+   "s": 11.34,
+   "e": 11.5
+  },
+  {
+   "text": "Madame Arrosoir !",
+   "s": 11.5,
+   "e": 12.54
+  },
+  {
+   "text": "Ton fort va fondre !",
+   "s": 12.54,
+   "e": 13.54
+  },
+  {
+   "text": "\u00bb Mina ne r\u00e9pond rien.",
+   "s": 13.54,
+   "e": 15.06
+  },
+  {
+   "text": "Elle plante un petit thermom\u00e8tre dans la neige.",
+   "s": 15.54,
+   "e": 17.58
+  },
+  {
+   "text": "Le soir,",
+   "s": 18.22,
+   "e": 18.52
+  },
+  {
+   "text": "elle arrose encore,",
+   "s": 18.82,
+   "e": 19.44
+  },
+  {
+   "text": "mur apr\u00e8s mur.",
+   "s": 19.92,
+   "e": 20.7
+  },
+  {
+   "text": "Basile l'imite,",
+   "s": 21.16,
+   "e": 21.84
+  },
+  {
+   "text": "un seau sur la t\u00eate,",
+   "s": 22.2,
+   "e": 22.98
+  },
+  {
+   "text": "sous les hourras de ses copains.",
+   "s": 23.22,
+   "e": 24.18
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 24.8,
+   "e": 25.2
+  },
+  {
+   "text": "il plante une pancarte devant son ch\u00e2teau :",
+   "s": 25.48,
+   "e": 27.06
+  },
+  {
+   "text": "\u00ab Ici,",
+   "s": 27.06,
+   "e": 27.42
+  },
+  {
+   "text": "la neige reste bien s\u00e8che !",
+   "s": 27.76,
+   "e": 29.22
+  },
+  {
+   "text": "\u00bb Samedi,",
+   "s": 29.22,
+   "e": 29.88
+  },
+  {
+   "text": "il aligne tous les enfants pour une photo devant sa tour :",
+   "s": 30.18,
+   "e": 32.7
+  },
+  {
+   "text": "\u00ab Regardez,",
+   "s": 32.7,
+   "e": 33.04
+  },
+  {
+   "text": "c'est moi le roi !",
+   "s": 33.04,
+   "e": 34.04
+  },
+  {
+   "text": "\u00bb Mina regarde le thermom\u00e8tre.",
+   "s": 34.04,
+   "e": 35.6
+  },
+  {
+   "text": "Regarde la neige de pr\u00e8s :",
+   "s": 36.02,
+   "e": 37.38
+  },
+  {
+   "text": "c'est surtout de l'air entre des flocons,",
+   "s": 37.38,
+   "e": 39.1
+  },
+  {
+   "text": "comme un biscuit sec.",
+   "s": 39.42,
+   "e": 39.98
+  },
+  {
+   "text": "L'eau remplit tous les trous,",
+   "s": 39.98,
+   "e": 41.52
+  },
+  {
+   "text": "puis elle g\u00e8le,",
+   "s": 41.82,
+   "e": 42.28
+  },
+  {
+   "text": "et soude les flocons comme de la colle.",
+   "s": 42.68,
+   "e": 44.22
+  },
+  {
+   "text": "Le mur devient dur comme un caillou de rivi\u00e8re.",
+   "s": 44.86,
+   "e": 46.74
+  },
+  {
+   "text": "Dimanche,",
+   "s": 47.64,
+   "e": 48.0
+  },
+  {
+   "text": "les boules de neige pleuvent.",
+   "s": 48.3,
+   "e": 49.2
+  },
+  {
+   "text": "Le ch\u00e2teau de Basile s'\u00e9croule en poussi\u00e8re.",
+   "s": 49.66,
+   "e": 51.26
+  },
+  {
+   "text": "Les boules rebondissent sur le fort de Mina,",
+   "s": 51.84,
+   "e": 53.34
+  },
+  {
+   "text": "sans une marque..",
+   "s": 53.68,
+   "e": 54.16
+  },
+  {
+   "text": "Basile,",
+   "s": 54.9,
+   "e": 55.26
+  },
+  {
+   "text": "couvert de neige,",
+   "s": 55.3,
+   "e": 55.9
+  },
+  {
+   "text": "se glisse derri\u00e8re le mur,",
+   "s": 56.18,
+   "e": 56.98
+  },
+  {
+   "text": "et Mina lui fait de la place.",
+   "s": 57.38,
+   "e": 58.18
+  },
+  {
+   "text": "Lundi matin,",
+   "s": 58.18,
+   "e": 59.66
+  },
+  {
+   "text": "il sonne chez elle,",
+   "s": 59.66,
+   "e": 60.3
+  },
+  {
+   "text": "un arrosoir dans les mains.",
+   "s": 60.7,
+   "e": 61.58
+  }
+ ]
+}
