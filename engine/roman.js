@@ -403,6 +403,11 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
       p.poly([[hx - 20 * u, hy - 26 * u], [hx + 20 * u, hy - 26 * u], [hx + 24 * u, hy + 10 * u], [hx - 24 * u, hy + 10 * u]], "#3f9ad8", 2.6 * u);
       p.arc(hx - side * 22 * u, hy - 12 * u, 11 * u, 16 * u, side > 0 ? 90 : 270, side > 0 ? 270 : 450, 3 * u);
       p.stroke([[hx + side * 20 * u, hy - 2 * u], [hx + side * 44 * u, hy - 24 * u]], 5 * u, "#2f7ab8"); p.poly([[hx + side * 42 * u, hy - 30 * u], [hx + side * 54 * u, hy - 28 * u], [hx + side * 50 * u, hy - 16 * u], [hx + side * 40 * u, hy - 20 * u]], "#9ad0f0", 2.2 * u); break; }
+    case "parasol": { // parasol rouge ouvert (Pourkoipa original) : manche, dôme à festons rouges et crème, pointe
+      p.stroke([[hx, hy + 16 * u], [hx, hy - 78 * u]], 4 * u, "#6b4a2a");
+      const dm = ellPts(hx, hy - 74 * u, 66 * u, 34 * u, 180, 360, 0, 28); p.poly(dm, "#d8362c", 2.8 * u);
+      for (const k of [-1, 0, 1]) p.stroke([[hx + k * 14 * u, hy - 106 * u], [hx + k * 32 * u, hy - 76 * u]], 5 * u, "#f6ecd0");
+      p.dot(hx, hy - 109 * u, 4 * u, "#6b4a2a"); break; }
     case "flag": { p.stroke([[hx, hy + 10 * u], [hx, hy - 70 * u]], 3 * u, "#6b4a2a"); const f = [[hx, hy - 70 * u], [hx + side * 42 * u, hy - 62 * u], [hx, hy - 44 * u]];
       p.poly([[hx, hy - 70 * u], [hx + side * 14 * u, hy - 67 * u], [hx + side * 14 * u, hy - 47 * u], [hx, hy - 44 * u]], "#2f56a8", 0); p.poly([[hx + side * 14 * u, hy - 67 * u], [hx + side * 28 * u, hy - 64 * u], [hx + side * 28 * u, hy - 50 * u], [hx + side * 14 * u, hy - 47 * u]], "#ffffff", 0);
       p.poly([[hx + side * 28 * u, hy - 64 * u], [hx + side * 42 * u, hy - 62 * u], [hx + side * 42 * u, hy - 52 * u], [hx + side * 28 * u, hy - 50 * u]], "#d23a32", 0); p.poly([[hx, hy - 70 * u], [hx + side * 42 * u, hy - 62 * u], [hx + side * 42 * u, hy - 52 * u], [hx, hy - 44 * u]], null, 2 * u); break; }

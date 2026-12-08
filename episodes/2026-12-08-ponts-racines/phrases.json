@@ -1,0 +1,386 @@
+{
+ "duration": 73.331667,
+ "frames30": 2200,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.634333
+  ],
+  [
+   2.931917,
+   3.748167
+  ],
+  [
+   4.314792,
+   5.695958
+  ],
+  [
+   5.940792,
+   6.333958
+  ],
+  [
+   6.528333,
+   8.554167
+  ],
+  [
+   9.171625,
+   11.8335
+  ],
+  [
+   12.451083,
+   13.006375
+  ],
+  [
+   13.245292,
+   15.696208
+  ],
+  [
+   16.042417,
+   17.211792
+  ],
+  [
+   17.898375,
+   19.786458
+  ],
+  [
+   20.1385,
+   20.993875
+  ],
+  [
+   21.327542,
+   22.40175
+  ],
+  [
+   22.727208,
+   23.294583
+  ],
+  [
+   23.604208,
+   23.967833
+  ],
+  [
+   24.204625,
+   25.078125
+  ],
+  [
+   25.885875,
+   26.665542
+  ],
+  [
+   27.085125,
+   29.0735
+  ],
+  [
+   29.599333,
+   30.796125
+  ],
+  [
+   31.249833,
+   32.18625
+  ],
+  [
+   32.460833,
+   33.746375
+  ],
+  [
+   34.100833,
+   36.903542
+  ],
+  [
+   37.508917,
+   37.623792
+  ],
+  [
+   37.858708,
+   38.965125
+  ],
+  [
+   39.3395,
+   39.944083
+  ],
+  [
+   40.128208,
+   41.732708
+  ],
+  [
+   42.464167,
+   43.127708
+  ],
+  [
+   43.860667,
+   44.777333
+  ],
+  [
+   45.454667,
+   47.343708
+  ],
+  [
+   47.918292,
+   49.100042
+  ],
+  [
+   49.482625,
+   50.055042
+  ],
+  [
+   50.47875,
+   52.770375
+  ],
+  [
+   53.460458,
+   54.827542
+  ],
+  [
+   55.088083,
+   56.365625
+  ],
+  [
+   57.282625,
+   58.076125
+  ],
+  [
+   58.663958,
+   60.158875
+  ],
+  [
+   60.863417,
+   62.369208
+  ],
+  [
+   62.7935,
+   64.19225
+  ],
+  [
+   64.357458,
+   65.020667
+  ],
+  [
+   65.650583,
+   66.413542
+  ],
+  [
+   66.940333,
+   67.8355
+  ],
+  [
+   68.505208,
+   70.449708
+  ],
+  [
+   70.951208,
+   71.58125
+  ],
+  [
+   71.987625,
+   72.810958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme attache des racines vivantes au-dessus d'une rivi\u00e8re,",
+   "s": 0.0,
+   "e": 2.58
+  },
+  {
+   "text": "pour fabriquer un pont.",
+   "s": 2.58,
+   "e": 3.76
+  },
+  {
+   "text": "Il habite les collines du Meghalaya,",
+   "s": 4.32,
+   "e": 5.9
+  },
+  {
+   "text": "en Inde,",
+   "s": 5.9,
+   "e": 6.44
+  },
+  {
+   "text": "o\u00f9 les pluies de mousson sont parmi les plus fortes du monde.",
+   "s": 6.5,
+   "e": 8.48
+  },
+  {
+   "text": "Chaque ann\u00e9e,",
+   "s": 9.14,
+   "e": 9.6
+  },
+  {
+   "text": "la rivi\u00e8re gonfle et emporte les ponts en bambou.",
+   "s": 9.72,
+   "e": 11.82
+  },
+  {
+   "text": "Alors lui,",
+   "s": 12.4,
+   "e": 12.78
+  },
+  {
+   "text": "il glisse chaque racine dans un tronc creux de palmier,",
+   "s": 13.22,
+   "e": 15.74
+  },
+  {
+   "text": "et la guide vers l'autre rive.",
+   "s": 15.74,
+   "e": 17.16
+  },
+  {
+   "text": "Un voisin b\u00e2tit un pont de bambou \u00e0 c\u00f4t\u00e9,",
+   "s": 17.86,
+   "e": 19.76
+  },
+  {
+   "text": "en trois jours.",
+   "s": 20.12,
+   "e": 20.64
+  },
+  {
+   "text": "Il le traverse en sifflant :",
+   "s": 21.26,
+   "e": 22.507
+  },
+  {
+   "text": "\u00ab Le mien est pr\u00eat !",
+   "s": 22.507,
+   "e": 23.62
+  },
+  {
+   "text": "Le tien,",
+   "s": 23.62,
+   "e": 24.22
+  },
+  {
+   "text": "tu l'attendras longtemps !",
+   "s": 24.22,
+   "e": 25.43
+  },
+  {
+   "text": "\u00bb Au bout d'un an,",
+   "s": 25.43,
+   "e": 26.52
+  },
+  {
+   "text": "ce ne sont encore que de minces cordes vertes.",
+   "s": 27.02,
+   "e": 29.1
+  },
+  {
+   "text": "Le bambou du voisin pourrit,",
+   "s": 29.1,
+   "e": 30.84
+  },
+  {
+   "text": "alors il en refait un autre,",
+   "s": 31.2,
+   "e": 32.22
+  },
+  {
+   "text": "et pr\u00e9vient tout le village.",
+   "s": 32.22,
+   "e": 33.36
+  },
+  {
+   "text": "Puis il en b\u00e2tit un troisi\u00e8me,",
+   "s": 34.0,
+   "e": 35.1
+  },
+  {
+   "text": "et s'assoit au milieu avec un parasol.",
+   "s": 35.1,
+   "e": 36.9
+  },
+  {
+   "text": "Une vingtaine d'ann\u00e9es plus tard,",
+   "s": 37.54,
+   "e": 38.94
+  },
+  {
+   "text": "l'homme pose enfin le pied sur ses racines.",
+   "s": 38.94,
+   "e": 41.66
+  },
+  {
+   "text": "Elles le portent.",
+   "s": 41.66,
+   "e": 43.92
+  },
+  {
+   "text": "Voil\u00e0 le secret :",
+   "s": 43.92,
+   "e": 45.48
+  },
+  {
+   "text": "une racine vivante grossit chaque ann\u00e9e.",
+   "s": 45.48,
+   "e": 47.34
+  },
+  {
+   "text": "Quand deux racines se touchent,",
+   "s": 48.0,
+   "e": 49.14
+  },
+  {
+   "text": "elles se soudent,",
+   "s": 49.46,
+   "e": 50.34
+  },
+  {
+   "text": "comme un arbre qui avale la cl\u00f4ture o\u00f9 on l'a attach\u00e9e.",
+   "s": 50.34,
+   "e": 53.42
+  },
+  {
+   "text": "Le tronc creux a disparu,",
+   "s": 53.42,
+   "e": 54.58
+  },
+  {
+   "text": "et les racines tiennent seules.",
+   "s": 54.58,
+   "e": 57.12
+  },
+  {
+   "text": "Puis la mousson arrive,",
+   "s": 57.12,
+   "e": 58.06
+  },
+  {
+   "text": "et la rivi\u00e8re devient un torrent brun.",
+   "s": 58.06,
+   "e": 60.16
+  },
+  {
+   "text": "Le pont du voisin part comme une feuille,",
+   "s": 60.72,
+   "e": 62.44
+  },
+  {
+   "text": "et lui reste coinc\u00e9 sur la berge,",
+   "s": 62.44,
+   "e": 64.2
+  },
+  {
+   "text": "parasol \u00e0 la main.",
+   "s": 64.34,
+   "e": 65.02
+  },
+  {
+   "text": "Il traverse enfin\u2026 sur le pont qu'il moquait.",
+   "s": 65.68,
+   "e": 67.86
+  },
+  {
+   "text": "Certains de ces ponts ont plusieurs si\u00e8cles\u2026 et chaque ann\u00e9e,",
+   "s": 68.72,
+   "e": 71.58
+  },
+  {
+   "text": "ils deviennent plus forts.",
+   "s": 71.8,
+   "e": 72.72
+  }
+ ]
+}
