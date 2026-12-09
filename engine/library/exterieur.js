@@ -192,6 +192,24 @@ const STYLES = {
       return { quai: [0, 0, 3.8], bateau: [-6, 0, 5.2] };
     },
   },
+  quartier: {   // rue d'un quartier ouvrier au bord d'un port (1900-1920) : briques, ocres, bleu ardoise ; centre libre (x -9..9), façades au fond écartées (x = ±15, ±20)
+    sol: 'paves', mur: 'enduit', liseré: '#f1e6cc', toitCol: '#5a4a5a', vitrines: false, auvents: true, jardinieres: false, balcons: true,
+    couleurs: ['#b4553a', '#d9a45a', '#5a7aa0', '#e8d8b0', '#4a9a90', '#c8743a'], volets: ['#2f4f7f', '#2c6a5a', '#7a3a2a'], portes: ['#2f4f7f', '#7a3a2a', '#2c6a5a'],
+    auventsCol: [['#2f6f8f', '#fff4e0'], ['#b8403a', '#fff4e0']], enseigneFond: '#f4e8c8',
+    build(K, MK, o) {
+      const E = o.enseignes || ['ÉPICERIE', 'BARBIER', 'LAITERIE', 'TAVERNE'];
+      [-20.4, -15.3, 15.3, 20.4].forEach((x, i) => K.facade(x, -9, 0, { w: 5.0, etages: 2 + (i % 3), enseigne: E[i % E.length] }));
+      for (const z of [-3, 3, 9]) K.facade(-17, z, 90, { w: 5.0, etages: 3 - (z > 5 ? 1 : 0), enseigne: z === 3 ? E[1] : undefined });
+      K.facade(14.5, -3, -90, { w: 5.0, etages: 3, enseigne: E[0] });
+      K.fond('toits');
+      for (const [x, z] of [[-6.4, -4.6], [6.2, -5.0], [-3.2, 7.4], [8.2, 8.2]]) K.lampadaire(x, z);
+      K.put('donjon/barrel_large', -7.4, -5.2, { s: 0.6 }); K.put('donjon/barrel_small_stack', 7.4, -4.8, { s: 0.8 }); K.put('donjon/crates_stacked', -8.4, -2.0, { s: 0.7 });
+      K.put('donjon/box_large', 9.0, -1.6, { s: 0.8 }); K.put('donjon/box_small', 9.8, -1.2, { s: 0.7 }); K.put('donjon/barrel_small', -8.6, 4.2, { s: 0.9 });
+      K.fanions(-15, -12, 5.6, -5.6, ['#e8483a', '#ffd23a', '#2f6f8f']);
+      K.bords(['donjon/barrel_small', 'donjon/box_small', 'donjon/barrel_large', 'donjon/crates_stacked', 'cuisine/crate_potatoes']);
+      return { rue: [0, 0, 2] };
+    },
+  },
   chateau: {
     sol: 'pierre', mur: 'pierre', liseré: '#6a6a7a', toit: 'creneaux', vitrines: false, auvents: false, jardinieres: false,
     couleurs: ['#a8aab8', '#9a9cac', '#b4b4c2'], volets: ['#2f4f7f', '#b8322f'], portes: ['#6a4428'], enseigneFond: '#e8d8b0',

@@ -1,0 +1,353 @@
+{
+ "duration": 67.701667,
+ "frames30": 2031,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.7055
+  ],
+  [
+   3.566583,
+   4.785042
+  ],
+  [
+   5.041417,
+   5.746
+  ],
+  [
+   5.944042,
+   6.720083
+  ],
+  [
+   6.845083,
+   9.200792
+  ],
+  [
+   9.879667,
+   10.66825
+  ],
+  [
+   10.84825,
+   11.8635
+  ],
+  [
+   12.863167,
+   15.119375
+  ],
+  [
+   15.945208,
+   17.02025
+  ],
+  [
+   17.63625,
+   18.067875
+  ],
+  [
+   18.191875,
+   19.424958
+  ],
+  [
+   19.839167,
+   20.949625
+  ],
+  [
+   21.356958,
+   21.622292
+  ],
+  [
+   21.792083,
+   22.59925
+  ],
+  [
+   22.86325,
+   23.739083
+  ],
+  [
+   24.475208,
+   26.107
+  ],
+  [
+   26.321917,
+   27.035667
+  ],
+  [
+   28.116333,
+   28.250542
+  ],
+  [
+   28.43775,
+   29.313375
+  ],
+  [
+   29.5265,
+   30.416042
+  ],
+  [
+   31.074125,
+   31.724792
+  ],
+  [
+   31.870292,
+   32.52325
+  ],
+  [
+   33.462667,
+   34.346792
+  ],
+  [
+   34.775125,
+   35.734125
+  ],
+  [
+   36.037208,
+   38.250667
+  ],
+  [
+   38.507042,
+   39.212792
+  ],
+  [
+   40.036167,
+   41.223
+  ],
+  [
+   41.381417,
+   43.762792
+  ],
+  [
+   44.397125,
+   45.1565
+  ],
+  [
+   45.472375,
+   46.801708
+  ],
+  [
+   47.7265,
+   48.200875
+  ],
+  [
+   48.816167,
+   51.390083
+  ],
+  [
+   51.859333,
+   52.2415
+  ],
+  [
+   52.393417,
+   53.139667
+  ],
+  [
+   54.000542,
+   55.206833
+  ],
+  [
+   56.265375,
+   59.024917
+  ],
+  [
+   59.498292,
+   61.142458
+  ],
+  [
+   61.63025,
+   62.211958
+  ],
+  [
+   63.019125,
+   64.078958
+  ],
+  [
+   64.48325,
+   65.193
+  ],
+  [
+   65.522167,
+   67.701667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ces enfants remplissent leurs seaux sous un r\u00e9servoir g\u00e9ant qui fuit.",
+   "s": 0.0,
+   "e": 2.64
+  },
+  {
+   "text": "\u00c0 Boston,",
+   "s": 3.48,
+   "e": 3.88
+  },
+  {
+   "text": "il y a plus de cent ans,",
+   "s": 3.88,
+   "e": 4.78
+  },
+  {
+   "text": "ce r\u00e9servoir haut comme un immeuble contient huit millions de litres de m\u00e9lasse.",
+   "s": 5.04,
+   "e": 9.253
+  },
+  {
+   "text": "Il domine les maisons,",
+   "s": 9.253,
+   "e": 10.66
+  },
+  {
+   "text": "\u00e0 c\u00f4t\u00e9 d'un train a\u00e9rien.",
+   "s": 10.66,
+   "e": 11.84
+  },
+  {
+   "text": "Les voisins voient la m\u00e9lasse suinter,",
+   "s": 12.76,
+   "e": 14.36
+  },
+  {
+   "text": "et ils se plaignent.",
+   "s": 14.36,
+   "e": 15.14
+  },
+  {
+   "text": "L'entreprise ne r\u00e9pare rien :",
+   "s": 15.14,
+   "e": 17.56
+  },
+  {
+   "text": "elle repeint le r\u00e9servoir en marron,",
+   "s": 17.56,
+   "e": 19.42
+  },
+  {
+   "text": "pour qu'on ne voie plus les fuites.",
+   "s": 19.42,
+   "e": 20.9
+  },
+  {
+   "text": "Chaque fois qu'on le remplit,",
+   "s": 21.66,
+   "e": 22.6
+  },
+  {
+   "text": "il grince.",
+   "s": 22.6,
+   "e": 24.42
+  },
+  {
+   "text": "Personne n'a jamais v\u00e9rifi\u00e9 s'il fuyait en le remplissant d'eau.",
+   "s": 24.42,
+   "e": 27.8
+  },
+  {
+   "text": "Puis,",
+   "s": 27.8,
+   "e": 28.2
+  },
+  {
+   "text": "apr\u00e8s des jours de gel,",
+   "s": 28.2,
+   "e": 29.18
+  },
+  {
+   "text": "il fait soudain doux,",
+   "s": 29.54,
+   "e": 30.76
+  },
+  {
+   "text": "et le r\u00e9servoir est plein \u00e0 craquer.",
+   "s": 30.76,
+   "e": 32.5
+  },
+  {
+   "text": "Le probl\u00e8me,",
+   "s": 33.26,
+   "e": 33.84
+  },
+  {
+   "text": "c'est l'acier :",
+   "s": 33.84,
+   "e": 34.8
+  },
+  {
+   "text": "il est deux fois trop mince.",
+   "s": 34.8,
+   "e": 35.7
+  },
+  {
+   "text": "Comme un ballon qu'on gonfle encore et encore,",
+   "s": 36.22,
+   "e": 38.04
+  },
+  {
+   "text": "il finit par l\u00e2cher.",
+   "s": 38.48,
+   "e": 39.18
+  },
+  {
+   "text": "Des rivets partent comme des coups de feu,",
+   "s": 39.96,
+   "e": 41.22
+  },
+  {
+   "text": "et une vague plus haute qu'un tramway d\u00e9vale la rue.",
+   "s": 41.22,
+   "e": 43.78
+  },
+  {
+   "text": "Elle \u00e9crase des maisons et arrache un morceau du train a\u00e9rien.",
+   "s": 44.32,
+   "e": 46.8
+  },
+  {
+   "text": "Dans le froid,",
+   "s": 47.44,
+   "e": 48.14
+  },
+  {
+   "text": "la m\u00e9lasse \u00e9paissit comme du miel sorti du frigo,",
+   "s": 48.72,
+   "e": 51.3
+  },
+  {
+   "text": "et elle colle tout ce qu'elle touche.",
+   "s": 51.3,
+   "e": 53.12
+  },
+  {
+   "text": "Vingt et une personnes y perdent la vie.",
+   "s": 53.12,
+   "e": 55.24
+  },
+  {
+   "text": "L'entreprise accuse des anarchistes d'avoir fait sauter le r\u00e9servoir.",
+   "s": 55.24,
+   "e": 58.72
+  },
+  {
+   "text": "Mais le tribunal conclut qu'il \u00e9tait trop fragile,",
+   "s": 59.34,
+   "e": 60.98
+  },
+  {
+   "text": "et elle doit payer.",
+   "s": 60.98,
+   "e": 62.12
+  },
+  {
+   "text": "Pendant des dizaines d'ann\u00e9es,",
+   "s": 62.88,
+   "e": 64.5
+  },
+  {
+   "text": "les jours de chaleur,",
+   "s": 64.5,
+   "e": 65.18
+  },
+  {
+   "text": "tout le quartier sentait encore la m\u00e9lasse.",
+   "s": 65.54,
+   "e": 67.32
+  }
+ ]
+}
