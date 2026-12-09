@@ -1,0 +1,428 @@
+{
+ "duration": 72.641667,
+ "frames30": 2179,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.616875
+  ],
+  [
+   2.765083,
+   3.833375
+  ],
+  [
+   4.206375,
+   5.944667
+  ],
+  [
+   6.106083,
+   8.159167
+  ],
+  [
+   8.639667,
+   9.223542
+  ],
+  [
+   9.383875,
+   12.013083
+  ],
+  [
+   12.221167,
+   13.147042
+  ],
+  [
+   13.795625,
+   14.302042
+  ],
+  [
+   14.695458,
+   16.4855
+  ],
+  [
+   16.866083,
+   18.047875
+  ],
+  [
+   18.673792,
+   20.882375
+  ],
+  [
+   21.22325,
+   23.179833
+  ],
+  [
+   23.413833,
+   24.934083
+  ],
+  [
+   25.731708,
+   26.3635
+  ],
+  [
+   26.702417,
+   27.891708
+  ],
+  [
+   28.364958,
+   30.013375
+  ],
+  [
+   30.36675,
+   31.252708
+  ],
+  [
+   32.000292,
+   32.562167
+  ],
+  [
+   32.996083,
+   35.315333
+  ],
+  [
+   35.542042,
+   36.039708
+  ],
+  [
+   36.37875,
+   37.83025
+  ],
+  [
+   38.546458,
+   39.5805
+  ],
+  [
+   40.001667,
+   40.720625
+  ],
+  [
+   41.317167,
+   44.285125
+  ],
+  [
+   44.685667,
+   46.191792
+  ],
+  [
+   46.607583,
+   47.58
+  ],
+  [
+   48.002833,
+   51.5765
+  ],
+  [
+   52.255875,
+   54.682583
+  ],
+  [
+   55.287958,
+   56.276875
+  ],
+  [
+   56.548542,
+   56.749208
+  ],
+  [
+   56.925792,
+   57.562042
+  ],
+  [
+   58.388292,
+   59.281542
+  ],
+  [
+   59.631458,
+   62.430375
+  ],
+  [
+   62.561667,
+   63.06925
+  ],
+  [
+   63.702,
+   64.112417
+  ],
+  [
+   64.457167,
+   65.084208
+  ],
+  [
+   65.712292,
+   66.105167
+  ],
+  [
+   66.491167,
+   67.2035
+  ],
+  [
+   68.085208,
+   69.539042
+  ],
+  [
+   69.795167,
+   70.879458
+  ],
+  [
+   71.302667,
+   72.641667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille accroche des disques brillants dans son cerisier,",
+   "s": 0.0,
+   "e": 2.62
+  },
+  {
+   "text": "en pleine saison des cerises.",
+   "s": 2.8,
+   "e": 3.78
+  },
+  {
+   "text": "Jeanne a onze ans,",
+   "s": 4.14,
+   "e": 4.92
+  },
+  {
+   "text": "et samedi,",
+   "s": 5.26,
+   "e": 5.88
+  },
+  {
+   "text": "quarante voisins viennent go\u00fbter les cerises de sa grand-m\u00e8re.",
+   "s": 5.88,
+   "e": 8.72
+  },
+  {
+   "text": "Raymond,",
+   "s": 8.72,
+   "e": 8.88
+  },
+  {
+   "text": "qui vend des cerises au march\u00e9,",
+   "s": 9.36,
+   "e": 10.16
+  },
+  {
+   "text": "rigole :",
+   "s": 10.56,
+   "e": 10.845
+  },
+  {
+   "text": "\u00ab Un cerisier de bo\u00eete de nuit ?",
+   "s": 10.845,
+   "e": 12.4
+  },
+  {
+   "text": "Les merles vont adorer !",
+   "s": 12.4,
+   "e": 13.39
+  },
+  {
+   "text": "\u00bb Jeanne sourit,",
+   "s": 13.39,
+   "e": 14.3
+  },
+  {
+   "text": "et noue un fil de p\u00eache \u00e0 son poignet,",
+   "s": 14.78,
+   "e": 16.46
+  },
+  {
+   "text": "l'autre bout perdu dans les branches.",
+   "s": 16.46,
+   "e": 17.92
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 18.62,
+   "e": 19.12
+  },
+  {
+   "text": "elle accroche dix disques de plus.",
+   "s": 19.34,
+   "e": 20.72
+  },
+  {
+   "text": "Raymond installe un haut-parleur sur la cl\u00f4ture :",
+   "s": 21.24,
+   "e": 23.25
+  },
+  {
+   "text": "\u00ab Ce soir,",
+   "s": 23.25,
+   "e": 23.8
+  },
+  {
+   "text": "grand bal des merles !",
+   "s": 24.08,
+   "e": 25.24
+  },
+  {
+   "text": "\u00bb Le jour suivant,",
+   "s": 25.24,
+   "e": 26.34
+  },
+  {
+   "text": "elle astique chaque disque.",
+   "s": 26.7,
+   "e": 27.9
+  },
+  {
+   "text": "Raymond plante une chaise pliante devant l'arbre :",
+   "s": 27.9,
+   "e": 30.064
+  },
+  {
+   "text": "\u00ab S\u00e9ance \u00e0 quinze heures !",
+   "s": 30.064,
+   "e": 31.65
+  },
+  {
+   "text": "\u00bb Vendredi,",
+   "s": 31.65,
+   "e": 32.52
+  },
+  {
+   "text": "il dresse dans son verger un \u00e9pouvantail neuf,",
+   "s": 33.02,
+   "e": 35.3
+  },
+  {
+   "text": "\u00e9norme :",
+   "s": 35.46,
+   "e": 36.24
+  },
+  {
+   "text": "\u00ab Voil\u00e0 comment on prot\u00e8ge des cerises !",
+   "s": 36.24,
+   "e": 38.15
+  },
+  {
+   "text": "\u00bb Jeanne range son chiffon,",
+   "s": 38.15,
+   "e": 39.52
+  },
+  {
+   "text": "et pr\u00e9pare les paniers.",
+   "s": 39.52,
+   "e": 41.46
+  },
+  {
+   "text": "Le truc,",
+   "s": 41.46,
+   "e": 41.8
+  },
+  {
+   "text": "c'est qu'un oiseau se m\u00e9fie de ce qui brille et qui bouge.",
+   "s": 41.8,
+   "e": 44.26
+  },
+  {
+   "text": "Un \u00e9clat dans l'\u0153il te fait sursauter,",
+   "s": 44.66,
+   "e": 46.22
+  },
+  {
+   "text": "comme un flash d'appareil photo.",
+   "s": 46.52,
+   "e": 47.54
+  },
+  {
+   "text": "Chaque disque renvoie le soleil dans tous les sens,",
+   "s": 48.14,
+   "e": 50.18
+  },
+  {
+   "text": "et le merle ne sait plus o\u00f9 se poser.",
+   "s": 50.44,
+   "e": 51.52
+  },
+  {
+   "text": "Samedi matin,",
+   "s": 52.24,
+   "e": 52.76
+  },
+  {
+   "text": "les merles tournent au-dessus du verger de Raymond.",
+   "s": 53.14,
+   "e": 54.64
+  },
+  {
+   "text": "Son \u00e9pouvantail ne bouge pas,",
+   "s": 55.26,
+   "e": 56.26
+  },
+  {
+   "text": "alors ils s'installent dessus.",
+   "s": 56.5,
+   "e": 57.52
+  },
+  {
+   "text": "Les voisins arrivent.",
+   "s": 58.1,
+   "e": 59.26
+  },
+  {
+   "text": "Jeanne tire sur son fil,",
+   "s": 59.74,
+   "e": 60.84
+  },
+  {
+   "text": "et tous les disques tournent d'un coup,",
+   "s": 60.84,
+   "e": 62.4
+  },
+  {
+   "text": "en \u00e9clairs.",
+   "s": 62.4,
+   "e": 63.56
+  },
+  {
+   "text": "Chez elle,",
+   "s": 63.56,
+   "e": 64.06
+  },
+  {
+   "text": "pas un merle.",
+   "s": 64.4,
+   "e": 65.08
+  },
+  {
+   "text": "Chez Raymond,",
+   "s": 65.6,
+   "e": 66.06
+  },
+  {
+   "text": "plus une cerise.",
+   "s": 66.5,
+   "e": 67.16
+  },
+  {
+   "text": "Lundi,",
+   "s": 67.98,
+   "e": 68.42
+  },
+  {
+   "text": "il frappe \u00e0 la barri\u00e8re,",
+   "s": 68.72,
+   "e": 69.44
+  },
+  {
+   "text": "des vieux disques sous le bras :",
+   "s": 69.82,
+   "e": 70.95
+  },
+  {
+   "text": "\u00ab Tu as encore du fil de p\u00eache ?",
+   "s": 70.95,
+   "e": 72.5
+  },
+  {
+   "text": "\u00bb",
+   "s": 72.5,
+   "e": 72.55
+  }
+ ]
+}
