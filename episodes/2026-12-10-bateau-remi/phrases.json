@@ -1,0 +1,449 @@
+{
+ "duration": 70.901667,
+ "frames30": 2127,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.276833
+  ],
+  [
+   3.057583,
+   3.938292
+  ],
+  [
+   4.32075,
+   4.858125
+  ],
+  [
+   4.990458,
+   7.045667
+  ],
+  [
+   7.601958,
+   8.312042
+  ],
+  [
+   9.352292,
+   12.162708
+  ],
+  [
+   13.203583,
+   14.186667
+  ],
+  [
+   15.005458,
+   16.1305
+  ],
+  [
+   16.572167,
+   17.453083
+  ],
+  [
+   18.489917,
+   19.075458
+  ],
+  [
+   19.350875,
+   21.310792
+  ],
+  [
+   22.350125,
+   22.852458
+  ],
+  [
+   23.076208,
+   24.297833
+  ],
+  [
+   24.963,
+   27.583958
+  ],
+  [
+   28.512667,
+   30.430042
+  ],
+  [
+   30.951083,
+   32.413917
+  ],
+  [
+   33.51775,
+   33.987917
+  ],
+  [
+   34.142875,
+   35.100542
+  ],
+  [
+   35.910167,
+   36.150667
+  ],
+  [
+   36.2725,
+   36.601208
+  ],
+  [
+   37.434708,
+   39.457708
+  ],
+  [
+   40.250292,
+   40.713667
+  ],
+  [
+   41.030042,
+   41.506333
+  ],
+  [
+   42.048083,
+   43.322917
+  ],
+  [
+   43.899292,
+   44.973917
+  ],
+  [
+   45.184708,
+   46.81425
+  ],
+  [
+   47.511125,
+   48.385458
+  ],
+  [
+   48.57975,
+   49.1475
+  ],
+  [
+   49.31,
+   49.748042
+  ],
+  [
+   50.558958,
+   51.264083
+  ],
+  [
+   51.42,
+   51.878125
+  ],
+  [
+   52.346708,
+   53.380583
+  ],
+  [
+   54.388583,
+   54.764292
+  ],
+  [
+   55.015333,
+   55.595667
+  ],
+  [
+   56.013917,
+   57.029542
+  ],
+  [
+   57.210708,
+   58.111833
+  ],
+  [
+   58.87025,
+   60.519542
+  ],
+  [
+   60.871167,
+   61.62875
+  ],
+  [
+   62.543083,
+   63.661542
+  ],
+  [
+   64.140667,
+   65.009083
+  ],
+  [
+   65.273208,
+   65.670417
+  ],
+  [
+   66.533417,
+   66.925458
+  ],
+  [
+   67.130917,
+   68.577833
+  ],
+  [
+   68.935458,
+   69.756792
+  ],
+  [
+   70.0885,
+   70.901667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on frotte une bougie sur tout son bateau en carton.",
+   "s": 0.0,
+   "e": 2.32
+  },
+  {
+   "text": "R\u00e9mi est en CM2,",
+   "s": 2.98,
+   "e": 3.94
+  },
+  {
+   "text": "et samedi,",
+   "s": 4.3,
+   "e": 4.82
+  },
+  {
+   "text": "la piscine organise une course de bateaux en carton,",
+   "s": 5.06,
+   "e": 7.06
+  },
+  {
+   "text": "avec un vrai troph\u00e9e.",
+   "s": 7.06,
+   "e": 8.32
+  },
+  {
+   "text": "Mathis,",
+   "s": 9.32,
+   "e": 9.72
+  },
+  {
+   "text": "le plus grand de l'\u00e9cole,",
+   "s": 9.92,
+   "e": 10.9
+  },
+  {
+   "text": "arrive avec un bateau rouge brillant.",
+   "s": 10.9,
+   "e": 12.2
+  },
+  {
+   "text": "Il montre la bougie du doigt :",
+   "s": 12.96,
+   "e": 14.92
+  },
+  {
+   "text": "\u00ab Salut,",
+   "s": 14.92,
+   "e": 15.28
+  },
+  {
+   "text": "Capitaine Bougie !",
+   "s": 15.46,
+   "e": 16.58
+  },
+  {
+   "text": "Tu navigues au clair de lune ?",
+   "s": 16.58,
+   "e": 18.0
+  },
+  {
+   "text": "\u00bb R\u00e9mi sourit,",
+   "s": 18.0,
+   "e": 19.04
+  },
+  {
+   "text": "et glisse le petit bout de bougie dans la poche de son short.",
+   "s": 19.04,
+   "e": 21.22
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 22.04,
+   "e": 22.78
+  },
+  {
+   "text": "Mathis l'imite devant ses copains.",
+   "s": 23.12,
+   "e": 24.28
+  },
+  {
+   "text": "Il frotte un crayon sur une bo\u00eete,",
+   "s": 24.88,
+   "e": 26.22
+  },
+  {
+   "text": "et la cour se plie en deux.",
+   "s": 26.22,
+   "e": 27.6
+  },
+  {
+   "text": "Le soir,",
+   "s": 28.4,
+   "e": 28.84
+  },
+  {
+   "text": "il colle une affiche sur la porte du vestiaire :",
+   "s": 28.84,
+   "e": 30.7
+  },
+  {
+   "text": "\u00ab Ici,",
+   "s": 30.7,
+   "e": 31.22
+  },
+  {
+   "text": "on fait fondre les bateaux !",
+   "s": 31.4,
+   "e": 32.99
+  },
+  {
+   "text": "\u00bb Vendredi,",
+   "s": 32.99,
+   "e": 33.92
+  },
+  {
+   "text": "il pose une bou\u00e9e devant R\u00e9mi :",
+   "s": 34.22,
+   "e": 35.68
+  },
+  {
+   "text": "\u00ab Tiens,",
+   "s": 35.68,
+   "e": 36.06
+  },
+  {
+   "text": "c'est cadeau !",
+   "s": 36.06,
+   "e": 37.3
+  },
+  {
+   "text": "\u00bb R\u00e9mi sourit,",
+   "s": 37.3,
+   "e": 38.1
+  },
+  {
+   "text": "et frotte encore un coin de son bateau.",
+   "s": 38.1,
+   "e": 39.5
+  },
+  {
+   "text": "La cire,",
+   "s": 40.16,
+   "e": 40.72
+  },
+  {
+   "text": "c'est un gras,",
+   "s": 40.72,
+   "e": 41.44
+  },
+  {
+   "text": "et l'eau ne sait pas s'y accrocher.",
+   "s": 42.02,
+   "e": 43.82
+  },
+  {
+   "text": "Elle roule en petites gouttes,",
+   "s": 43.82,
+   "e": 45.12
+  },
+  {
+   "text": "comme la pluie sur un manteau cir\u00e9.",
+   "s": 45.12,
+   "e": 46.8
+  },
+  {
+   "text": "Le carton reste sec,",
+   "s": 47.46,
+   "e": 48.24
+  },
+  {
+   "text": "donc l\u00e9ger et solide.",
+   "s": 48.58,
+   "e": 49.7
+  },
+  {
+   "text": "Celui de Mathis,",
+   "s": 50.48,
+   "e": 51.1
+  },
+  {
+   "text": "juste peint,",
+   "s": 51.34,
+   "e": 51.86
+  },
+  {
+   "text": "boit l'eau comme un buvard.",
+   "s": 52.3,
+   "e": 53.3
+  },
+  {
+   "text": "Samedi,",
+   "s": 54.3,
+   "e": 54.7
+  },
+  {
+   "text": "au coup de sifflet,",
+   "s": 55.02,
+   "e": 55.54
+  },
+  {
+   "text": "le bateau rouge se plie en deux,",
+   "s": 55.54,
+   "e": 56.96
+  },
+  {
+   "text": "et Mathis coule avec lui.",
+   "s": 57.24,
+   "e": 58.08
+  },
+  {
+   "text": "Le petit bateau cir\u00e9 file jusqu'au bord,",
+   "s": 58.9,
+   "e": 60.5
+  },
+  {
+   "text": "et gagne le troph\u00e9e.",
+   "s": 60.5,
+   "e": 61.66
+  },
+  {
+   "text": "R\u00e9mi lance la bou\u00e9e \u00e0 Mathis,",
+   "s": 62.46,
+   "e": 63.62
+  },
+  {
+   "text": "puis sort le bout de bougie,",
+   "s": 64.04,
+   "e": 65.04
+  },
+  {
+   "text": "et le lui tend.",
+   "s": 65.04,
+   "e": 66.5
+  },
+  {
+   "text": "Lundi,",
+   "s": 66.5,
+   "e": 66.9
+  },
+  {
+   "text": "une affiche annonce \u00e0 l'entr\u00e9e de la piscine :",
+   "s": 67.2,
+   "e": 68.833
+  },
+  {
+   "text": "\u00ab Atelier cire,",
+   "s": 68.833,
+   "e": 69.74
+  },
+  {
+   "text": "avec Mathis.",
+   "s": 69.74,
+   "e": 70.66
+  },
+  {
+   "text": "\u00bb",
+   "s": 70.66,
+   "e": 70.71
+  }
+ ]
+}
