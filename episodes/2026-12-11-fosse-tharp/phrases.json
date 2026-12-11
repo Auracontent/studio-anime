@@ -1,0 +1,337 @@
+{
+ "duration": 71.141667,
+ "frames30": 2134,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.563625
+  ],
+  [
+   2.721292,
+   3.561
+  ],
+  [
+   4.19875,
+   5.963
+  ],
+  [
+   6.219,
+   8.497875
+  ],
+  [
+   9.209958,
+   11.934792
+  ],
+  [
+   12.237292,
+   12.816167
+  ],
+  [
+   13.580958,
+   14.591542
+  ],
+  [
+   15.053625,
+   16.449583
+  ],
+  [
+   16.857583,
+   18.494042
+  ],
+  [
+   19.370167,
+   20.305417
+  ],
+  [
+   20.910458,
+   22.010583
+  ],
+  [
+   22.706125,
+   23.696417
+  ],
+  [
+   23.908792,
+   24.982208
+  ],
+  [
+   25.237,
+   25.970875
+  ],
+  [
+   26.977125,
+   27.618792
+  ],
+  [
+   28.288625,
+   29.424
+  ],
+  [
+   30.19925,
+   31.808667
+  ],
+  [
+   32.131667,
+   33.649667
+  ],
+  [
+   34.344917,
+   35.489125
+  ],
+  [
+   36.191792,
+   36.30775
+  ],
+  [
+   36.513167,
+   39.030042
+  ],
+  [
+   40.004375,
+   41.022917
+  ],
+  [
+   41.207333,
+   42.808083
+  ],
+  [
+   43.426708,
+   44.966792
+  ],
+  [
+   45.357875,
+   46.698583
+  ],
+  [
+   47.404542,
+   49.602542
+  ],
+  [
+   50.088208,
+   51.500333
+  ],
+  [
+   52.132917,
+   52.7145
+  ],
+  [
+   52.847833,
+   54.257958
+  ],
+  [
+   55.123,
+   57.178
+  ],
+  [
+   58.2895,
+   59.015667
+  ],
+  [
+   59.290125,
+   59.732208
+  ],
+  [
+   60.585917,
+   63.177167
+  ],
+  [
+   63.327458,
+   64.900125
+  ],
+  [
+   65.994708,
+   67.818958
+  ],
+  [
+   68.445958,
+   69.466708
+  ],
+  [
+   69.880958,
+   71.141667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette femme dessine des montagnes au fond de l'oc\u00e9an,",
+   "s": 0.0,
+   "e": 2.54
+  },
+  {
+   "text": "sans jamais y aller.",
+   "s": 2.54,
+   "e": 3.54
+  },
+  {
+   "text": "Elle travaille dans un labo de New York.",
+   "s": 4.1,
+   "e": 5.66
+  },
+  {
+   "text": "Les hommes naviguent,",
+   "s": 6.22,
+   "e": 6.92
+  },
+  {
+   "text": "et elle ne peut pas monter sur leur bateau.",
+   "s": 6.92,
+   "e": 8.913
+  },
+  {
+   "text": "Elle re\u00e7oit des lignes de sondages et les redessine au crayon en montagnes.",
+   "s": 8.913,
+   "e": 13.56
+  },
+  {
+   "text": "Au milieu de l'Atlantique,",
+   "s": 13.56,
+   "e": 15.06
+  },
+  {
+   "text": "elle rep\u00e8re une cha\u00eene g\u00e9ante,",
+   "s": 15.06,
+   "e": 16.4
+  },
+  {
+   "text": "avec une entaille profonde en son centre.",
+   "s": 16.62,
+   "e": 18.46
+  },
+  {
+   "text": "Elle la montre \u00e0 son coll\u00e8gue,",
+   "s": 19.24,
+   "e": 20.32
+  },
+  {
+   "text": "celui qui ram\u00e8ne les mesures.",
+   "s": 20.84,
+   "e": 21.9
+  },
+  {
+   "text": "Il balaie \u00e7a d'un geste :",
+   "s": 22.62,
+   "e": 23.94
+  },
+  {
+   "text": "des bavardages de filles !",
+   "s": 23.94,
+   "e": 25.22
+  },
+  {
+   "text": "Qu'elle recalcule tout.",
+   "s": 25.22,
+   "e": 25.96
+  },
+  {
+   "text": "Elle recalcule.",
+   "s": 26.68,
+   "e": 27.56
+  },
+  {
+   "text": "L'entaille est toujours l\u00e0.",
+   "s": 27.56,
+   "e": 29.4
+  },
+  {
+   "text": "Alors elle dessine l'oc\u00e9an entier,",
+   "s": 30.12,
+   "e": 31.8
+  },
+  {
+   "text": "et l'entaille court d'un bout \u00e0 l'autre.",
+   "s": 32.08,
+   "e": 34.26
+  },
+  {
+   "text": "Lui,",
+   "s": 34.26,
+   "e": 34.58
+  },
+  {
+   "text": "il hausse les \u00e9paules,",
+   "s": 34.66,
+   "e": 35.44
+  },
+  {
+   "text": "puis punaise sur une carte les tremblements de terre de l'oc\u00e9an.",
+   "s": 36.02,
+   "e": 39.92
+  },
+  {
+   "text": "Ce que personne ne savait,",
+   "s": 39.92,
+   "e": 40.74
+  },
+  {
+   "text": "c'est que le fond de l'oc\u00e9an s'ouvre.",
+   "s": 40.74,
+   "e": 43.34
+  },
+  {
+   "text": "Deux morceaux d'\u00e9corce s'\u00e9cartent,",
+   "s": 43.34,
+   "e": 45.28
+  },
+  {
+   "text": "et la roche chaude monte au milieu.",
+   "s": 45.28,
+   "e": 46.6
+  },
+  {
+   "text": "C'est comme une miche de pain qui craque au four :",
+   "s": 46.6,
+   "e": 50.0
+  },
+  {
+   "text": "la cro\u00fbte s'ouvre l\u00e0 o\u00f9 \u00e7a pousse.",
+   "s": 50.0,
+   "e": 51.4
+  },
+  {
+   "text": "Et les secousses se produisent sur cette fissure.",
+   "s": 52.0,
+   "e": 54.18
+  },
+  {
+   "text": "Les punaises tombent une \u00e0 une dans son entaille.",
+   "s": 54.78,
+   "e": 57.32
+  },
+  {
+   "text": "Il pose son crayon sans un mot.",
+   "s": 57.32,
+   "e": 59.76
+  },
+  {
+   "text": "Plus tard,",
+   "s": 60.5,
+   "e": 60.84
+  },
+  {
+   "text": "une cam\u00e9ra tra\u00een\u00e9e sous un bateau filme des falaises,",
+   "s": 60.96,
+   "e": 63.16
+  },
+  {
+   "text": "exactement l\u00e0 o\u00f9 elle les avait dessin\u00e9es.",
+   "s": 63.24,
+   "e": 64.92
+  },
+  {
+   "text": "Cette fissure fait plus de soixante mille kilom\u00e8tres :",
+   "s": 65.8,
+   "e": 68.42
+  },
+  {
+   "text": "un tour et demi de la Terre,",
+   "s": 68.42,
+   "e": 69.4
+  },
+  {
+   "text": "trac\u00e9 d'abord au crayon.",
+   "s": 69.86,
+   "e": 70.96
+  }
+ ]
+}
