@@ -1,0 +1,406 @@
+{
+ "duration": 65.631667,
+ "frames30": 1969,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.834208
+  ],
+  [
+   1.005083,
+   2.388417
+  ],
+  [
+   2.595333,
+   4.045208
+  ],
+  [
+   4.704375,
+   7.016625
+  ],
+  [
+   7.217292,
+   8.836375
+  ],
+  [
+   9.406292,
+   9.763
+  ],
+  [
+   10.024333,
+   12.335667
+  ],
+  [
+   12.895375,
+   15.122708
+  ],
+  [
+   15.286708,
+   15.628208
+  ],
+  [
+   16.34025,
+   18.17275
+  ],
+  [
+   18.6965,
+   21.416542
+  ],
+  [
+   22.344125,
+   23.090458
+  ],
+  [
+   23.664,
+   24.551708
+  ],
+  [
+   25.927333,
+   27.062333
+  ],
+  [
+   27.309792,
+   27.984792
+  ],
+  [
+   28.604542,
+   29.297833
+  ],
+  [
+   30.262333,
+   30.367292
+  ],
+  [
+   30.621458,
+   31.571125
+  ],
+  [
+   31.749792,
+   32.243375
+  ],
+  [
+   32.406792,
+   33.133375
+  ],
+  [
+   33.876417,
+   34.721083
+  ],
+  [
+   35.053125,
+   36.070667
+  ],
+  [
+   36.226042,
+   37.052958
+  ],
+  [
+   37.799458,
+   38.685708
+  ],
+  [
+   39.353333,
+   39.582708
+  ],
+  [
+   39.775667,
+   40.17625
+  ],
+  [
+   40.600875,
+   41.112625
+  ],
+  [
+   41.346583,
+   43.29275
+  ],
+  [
+   43.896208,
+   44.375917
+  ],
+  [
+   44.889708,
+   46.245042
+  ],
+  [
+   46.4005,
+   47.543
+  ],
+  [
+   48.133708,
+   48.299542
+  ],
+  [
+   48.449208,
+   49.6355
+  ],
+  [
+   50.192417,
+   51.273542
+  ],
+  [
+   52.014542,
+   53.065
+  ],
+  [
+   53.319417,
+   53.643625
+  ],
+  [
+   53.984542,
+   54.507458
+  ],
+  [
+   55.218667,
+   56.582208
+  ],
+  [
+   56.808958,
+   58.339542
+  ],
+  [
+   59.107542,
+   59.774167
+  ],
+  [
+   60.487167,
+   61.0885
+  ],
+  [
+   61.243417,
+   62.67275
+  ],
+  [
+   63.217167,
+   65.631667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ces six hommes partent sur l'oc\u00e9an avec des troncs attach\u00e9s par de simples cordes.",
+   "s": 0.0,
+   "e": 4.06
+  },
+  {
+   "text": "Au P\u00e9rou,",
+   "s": 4.74,
+   "e": 5.2
+  },
+  {
+   "text": "ils assemblent neuf troncs de balsa,",
+   "s": 5.62,
+   "e": 7.2
+  },
+  {
+   "text": "un bois tr\u00e8s l\u00e9ger,",
+   "s": 7.2,
+   "e": 7.92
+  },
+  {
+   "text": "sans un seul clou.",
+   "s": 8.12,
+   "e": 8.84
+  },
+  {
+   "text": "Leur but :",
+   "s": 9.38,
+   "e": 9.94
+  },
+  {
+   "text": "la Polyn\u00e9sie,",
+   "s": 9.94,
+   "e": 10.78
+  },
+  {
+   "text": "\u00e0 plus de six mille kilom\u00e8tres de l\u00e0.",
+   "s": 10.88,
+   "e": 12.34
+  },
+  {
+   "text": "Et \u00e0 chaque tronc,",
+   "s": 12.86,
+   "e": 13.68
+  },
+  {
+   "text": "le chef serre une corde de plus,",
+   "s": 13.8,
+   "e": 14.98
+  },
+  {
+   "text": "tr\u00e8s fort.",
+   "s": 15.24,
+   "e": 15.6
+  },
+  {
+   "text": "Les experts du port viennent voir \u00e7a de pr\u00e8s.",
+   "s": 16.5,
+   "e": 18.16
+  },
+  {
+   "text": "Ils hochent la t\u00eate :",
+   "s": 18.66,
+   "e": 19.48
+  },
+  {
+   "text": "ce bois va boire l'eau,",
+   "s": 19.48,
+   "e": 20.46
+  },
+  {
+   "text": "et vos cordes vont casser !",
+   "s": 20.46,
+   "e": 22.08
+  },
+  {
+   "text": "Le chef ne dit rien,",
+   "s": 22.08,
+   "e": 23.08
+  },
+  {
+   "text": "il serre encore un n\u0153ud.",
+   "s": 23.62,
+   "e": 25.78
+  },
+  {
+   "text": "Un remorqueur les tire au large,",
+   "s": 25.78,
+   "e": 26.96
+  },
+  {
+   "text": "puis l\u00e2che la corde.",
+   "s": 27.32,
+   "e": 28.02
+  },
+  {
+   "text": "Plus personne autour.",
+   "s": 28.02,
+   "e": 29.2
+  },
+  {
+   "text": "Une temp\u00eate arrive,",
+   "s": 30.38,
+   "e": 31.44
+  },
+  {
+   "text": "et les vagues passent sur le radeau.",
+   "s": 31.44,
+   "e": 33.2
+  },
+  {
+   "text": "Les troncs boivent l'eau,",
+   "s": 33.84,
+   "e": 34.72
+  },
+  {
+   "text": "et le radeau s'enfonce,",
+   "s": 34.72,
+   "e": 36.04
+  },
+  {
+   "text": "un peu plus chaque semaine.",
+   "s": 36.04,
+   "e": 37.02
+  },
+  {
+   "text": "Les experts avaient raison,",
+   "s": 37.74,
+   "e": 38.54
+  },
+  {
+   "text": "non ?",
+   "s": 38.64,
+   "e": 39.66
+  },
+  {
+   "text": "Le truc,",
+   "s": 39.66,
+   "e": 40.1
+  },
+  {
+   "text": "c'est que l'eau entre dans le bois,",
+   "s": 40.1,
+   "e": 42.1
+  },
+  {
+   "text": "mais de moins en moins vite.",
+   "s": 42.1,
+   "e": 43.18
+  },
+  {
+   "text": "Et les cordes ?",
+   "s": 43.74,
+   "e": 44.64
+  },
+  {
+   "text": "Elles s'enfoncent dans le bois tendre,",
+   "s": 44.64,
+   "e": 46.22
+  },
+  {
+   "text": "comme un doigt dans de la p\u00e2te \u00e0 modeler.",
+   "s": 46.32,
+   "e": 48.02
+  },
+  {
+   "text": "L\u00e0,",
+   "s": 48.02,
+   "e": 48.26
+  },
+  {
+   "text": "elles sont \u00e0 l'abri du frottement :",
+   "s": 48.48,
+   "e": 50.16
+  },
+  {
+   "text": "les experts avaient oubli\u00e9 \u00e7a.",
+   "s": 50.16,
+   "e": 51.24
+  },
+  {
+   "text": "Le radeau flotte,",
+   "s": 52.2,
+   "e": 53.02
+  },
+  {
+   "text": "plein d'eau,",
+   "s": 53.36,
+   "e": 53.96
+  },
+  {
+   "text": "et il avance.",
+   "s": 53.96,
+   "e": 54.42
+  },
+  {
+   "text": "Apr\u00e8s cent un jours,",
+   "s": 55.34,
+   "e": 56.88
+  },
+  {
+   "text": "il s'\u00e9choue sur un r\u00e9cif de Polyn\u00e9sie,",
+   "s": 56.88,
+   "e": 58.4
+  },
+  {
+   "text": "les six hommes \u00e0 bord.",
+   "s": 59.04,
+   "e": 59.72
+  },
+  {
+   "text": "Et lui,",
+   "s": 60.72,
+   "e": 60.98
+  },
+  {
+   "text": "qui devait couler avant la fin du voyage,",
+   "s": 61.22,
+   "e": 62.58
+  },
+  {
+   "text": "on peut aujourd'hui le visiter dans un mus\u00e9e \u00e0 Oslo.",
+   "s": 63.2,
+   "e": 65.4
+  }
+ ]
+}
