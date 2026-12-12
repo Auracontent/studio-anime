@@ -1,0 +1,366 @@
+{
+ "duration": 68.561667,
+ "frames30": 2057,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.249167
+  ],
+  [
+   2.389792,
+   2.490333
+  ],
+  [
+   2.656333,
+   4.022333
+  ],
+  [
+   4.674292,
+   8.4235
+  ],
+  [
+   8.91325,
+   10.214083
+  ],
+  [
+   10.417458,
+   11.060125
+  ],
+  [
+   11.830167,
+   13.030667
+  ],
+  [
+   13.231958,
+   14.07225
+  ],
+  [
+   14.592667,
+   16.03625
+  ],
+  [
+   16.178083,
+   18.157417
+  ],
+  [
+   18.9425,
+   20.00175
+  ],
+  [
+   20.16075,
+   20.252792
+  ],
+  [
+   20.413208,
+   21.449833
+  ],
+  [
+   22.2235,
+   23.89775
+  ],
+  [
+   24.603875,
+   26.732083
+  ],
+  [
+   27.069375,
+   27.692458
+  ],
+  [
+   27.879,
+   29.339833
+  ],
+  [
+   29.99225,
+   31.055875
+  ],
+  [
+   31.6665,
+   32.491833
+  ],
+  [
+   32.695292,
+   33.908458
+  ],
+  [
+   34.628417,
+   35.093
+  ],
+  [
+   35.216167,
+   36.914667
+  ],
+  [
+   37.479708,
+   41.51175
+  ],
+  [
+   42.3785,
+   43.893125
+  ],
+  [
+   44.056333,
+   44.549375
+  ],
+  [
+   45.142042,
+   46.082292
+  ],
+  [
+   46.774375,
+   50.10975
+  ],
+  [
+   50.742583,
+   51.756917
+  ],
+  [
+   52.096208,
+   53.768333
+  ],
+  [
+   54.601458,
+   55.2435
+  ],
+  [
+   55.514125,
+   56.139542
+  ],
+  [
+   56.29,
+   57.252542
+  ],
+  [
+   57.52325,
+   58.710625
+  ],
+  [
+   58.899625,
+   59.454917
+  ],
+  [
+   60.195083,
+   63.623833
+  ],
+  [
+   64.489667,
+   65.975875
+  ],
+  [
+   66.26075,
+   66.679667
+  ],
+  [
+   67.0925,
+   68.561667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme fixe une tige de fer sur son toit,",
+   "s": 0.0,
+   "e": 2.24
+  },
+  {
+   "text": "et tout son quartier veut l'arracher.",
+   "s": 2.24,
+   "e": 4.54
+  },
+  {
+   "text": "\u00c0 Saint-Omer,",
+   "s": 4.54,
+   "e": 5.46
+  },
+  {
+   "text": "un ancien avocat visse une longue pointe de m\u00e9tal sur sa chemin\u00e9e.",
+   "s": 5.46,
+   "e": 8.42
+  },
+  {
+   "text": "Un fil la relie au sol,",
+   "s": 9.1,
+   "e": 10.12
+  },
+  {
+   "text": "tout en bas de la maison.",
+   "s": 10.42,
+   "e": 11.0
+  },
+  {
+   "text": "Ses voisins l\u00e8vent les yeux,",
+   "s": 11.88,
+   "e": 12.98
+  },
+  {
+   "text": "et ils ont peur.",
+   "s": 12.98,
+   "e": 13.88
+  },
+  {
+   "text": "Le plus bruyant de la rue lui crie :",
+   "s": 14.72,
+   "e": 16.16
+  },
+  {
+   "text": "\u00ab Ta pique va attirer la foudre chez nous tous !",
+   "s": 16.16,
+   "e": 18.84
+  },
+  {
+   "text": "\u00bb Il montre le toit du doigt,",
+   "s": 18.84,
+   "e": 19.94
+  },
+  {
+   "text": "et toute la rue fait pareil.",
+   "s": 19.94,
+   "e": 21.32
+  },
+  {
+   "text": "L'ancien avocat,",
+   "s": 21.32,
+   "e": 22.82
+  },
+  {
+   "text": "lui,",
+   "s": 22.82,
+   "e": 22.98
+  },
+  {
+   "text": "serre encore une vis.",
+   "s": 22.98,
+   "e": 23.76
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 24.42,
+   "e": 25.02
+  },
+  {
+   "text": "les voisins vont chercher le juge de la ville.",
+   "s": 25.14,
+   "e": 26.64
+  },
+  {
+   "text": "Il ordonne :",
+   "s": 27.12,
+   "e": 27.86
+  },
+  {
+   "text": "la machine doit descendre.",
+   "s": 27.86,
+   "e": 29.34
+  },
+  {
+   "text": "L'ancien avocat ob\u00e9it\u2026 puis il fait appel,",
+   "s": 29.34,
+   "e": 32.38
+  },
+  {
+   "text": "devant le conseil de la province.",
+   "s": 32.38,
+   "e": 33.7
+  },
+  {
+   "text": "L\u00e0-bas,",
+   "s": 33.7,
+   "e": 35.26
+  },
+  {
+   "text": "un jeune avocat inconnu prend sa d\u00e9fense.",
+   "s": 35.26,
+   "e": 36.86
+  },
+  {
+   "text": "Il parle de Galil\u00e9e et de Descartes,",
+   "s": 37.38,
+   "e": 39.42
+  },
+  {
+   "text": "que tout le monde avait trait\u00e9s de fous avant de leur donner raison.",
+   "s": 39.42,
+   "e": 41.5
+  },
+  {
+   "text": "Les voisins se serrent au fond de la salle,",
+   "s": 42.4,
+   "e": 43.86
+  },
+  {
+   "text": "bras crois\u00e9s :",
+   "s": 44.04,
+   "e": 45.22
+  },
+  {
+   "text": "leur juge a d\u00e9j\u00e0 dit non.",
+   "s": 45.22,
+   "e": 46.08
+  },
+  {
+   "text": "En fait,",
+   "s": 46.96,
+   "e": 47.3
+  },
+  {
+   "text": "la foudre cherche toujours le chemin le plus facile vers le sol.",
+   "s": 47.56,
+   "e": 50.06
+  },
+  {
+   "text": "Comme l'eau dans une goutti\u00e8re,",
+   "s": 50.64,
+   "e": 51.74
+  },
+  {
+   "text": "elle suit le m\u00e9tal,",
+   "s": 52.08,
+   "e": 52.84
+  },
+  {
+   "text": "parce qu'il la laisse passer.",
+   "s": 52.84,
+   "e": 53.76
+  },
+  {
+   "text": "Sans pointe,",
+   "s": 54.4,
+   "e": 55.28
+  },
+  {
+   "text": "elle frappe le toit.",
+   "s": 55.54,
+   "e": 56.14
+  },
+  {
+   "text": "Avec la pointe,",
+   "s": 56.44,
+   "e": 57.34
+  },
+  {
+   "text": "elle descend le long du fil,",
+   "s": 57.54,
+   "e": 58.64
+  },
+  {
+   "text": "dans la terre.",
+   "s": 58.64,
+   "e": 59.4
+  },
+  {
+   "text": "Le conseil donne raison \u00e0 l'ancien avocat,",
+   "s": 60.24,
+   "e": 62.08
+  },
+  {
+   "text": "et la tige retrouve sa chemin\u00e9e.",
+   "s": 62.08,
+   "e": 63.64
+  },
+  {
+   "text": "Et le jeune avocat qui a gagn\u00e9 ce jour-l\u00e0 s'appelle Maximilien de Robespierre.",
+   "s": 64.44,
+   "e": 68.4
+  }
+ ]
+}
