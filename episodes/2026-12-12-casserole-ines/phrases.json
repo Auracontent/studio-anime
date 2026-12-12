@@ -1,0 +1,373 @@
+{
+ "duration": 71.181667,
+ "frames30": 2135,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.455625
+  ],
+  [
+   3.581125,
+   4.31575
+  ],
+  [
+   5.361583,
+   6.079958
+  ],
+  [
+   6.912208,
+   11.438417
+  ],
+  [
+   12.577042,
+   13.415042
+  ],
+  [
+   14.007958,
+   14.725292
+  ],
+  [
+   16.002125,
+   19.271
+  ],
+  [
+   19.960125,
+   20.741708
+  ],
+  [
+   21.087,
+   22.035458
+  ],
+  [
+   22.818292,
+   23.48275
+  ],
+  [
+   23.849792,
+   25.506375
+  ],
+  [
+   26.586208,
+   28.163917
+  ],
+  [
+   28.579875,
+   29.238292
+  ],
+  [
+   29.429292,
+   29.8185
+  ],
+  [
+   29.986167,
+   30.525792
+  ],
+  [
+   31.421833,
+   34.242958
+  ],
+  [
+   35.327167,
+   38.953833
+  ],
+  [
+   39.880458,
+   42.04425
+  ],
+  [
+   43.104167,
+   43.891708
+  ],
+  [
+   44.011792,
+   45.254417
+  ],
+  [
+   45.400333,
+   46.843333
+  ],
+  [
+   47.523,
+   48.512625
+  ],
+  [
+   48.899208,
+   50.474708
+  ],
+  [
+   50.780625,
+   52.562333
+  ],
+  [
+   53.163583,
+   54.193542
+  ],
+  [
+   54.53625,
+   55.21875
+  ],
+  [
+   56.138917,
+   56.714083
+  ],
+  [
+   56.978125,
+   58.242333
+  ],
+  [
+   58.574833,
+   58.900917
+  ],
+  [
+   59.30175,
+   59.674458
+  ],
+  [
+   60.545333,
+   61.241583
+  ],
+  [
+   61.562958,
+   62.486958
+  ],
+  [
+   63.262958,
+   64.877125
+  ],
+  [
+   65.65525,
+   67.429458
+  ],
+  [
+   68.26725,
+   69.025625
+  ],
+  [
+   69.477708,
+   71.181667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille enveloppe sa casserole fumante dans trois couvertures,",
+   "s": 0.0,
+   "e": 3.06
+  },
+  {
+   "text": "en pleine montagne.",
+   "s": 3.06,
+   "e": 4.28
+  },
+  {
+   "text": "In\u00e8s a treize ans.",
+   "s": 5.14,
+   "e": 6.1
+  },
+  {
+   "text": "Ce soir,",
+   "s": 6.9,
+   "e": 7.3
+  },
+  {
+   "text": "sa colonie dort dans un refuge,",
+   "s": 7.48,
+   "e": 8.68
+  },
+  {
+   "text": "sans \u00e9lectricit\u00e9,",
+   "s": 8.9,
+   "e": 9.7
+  },
+  {
+   "text": "avec une seule petite bouteille de gaz.",
+   "s": 9.76,
+   "e": 11.34
+  },
+  {
+   "text": "D\u00e8s que son riz bout,",
+   "s": 12.5,
+   "e": 13.36
+  },
+  {
+   "text": "elle coupe la flamme.",
+   "s": 14.02,
+   "e": 14.72
+  },
+  {
+   "text": "Hugo,",
+   "s": 15.98,
+   "e": 16.2
+  },
+  {
+   "text": "le chef de l'autre \u00e9quipe,",
+   "s": 16.48,
+   "e": 17.36
+  },
+  {
+   "text": "installe son \u00e9norme r\u00e9chaud rouge :",
+   "s": 17.48,
+   "e": 19.56
+  },
+  {
+   "text": "\u00ab Bonne nuit,",
+   "s": 19.56,
+   "e": 20.22
+  },
+  {
+   "text": "la casserole !",
+   "s": 20.28,
+   "e": 21.06
+  },
+  {
+   "text": "Ton riz va dormir tout cru !",
+   "s": 21.06,
+   "e": 22.3
+  },
+  {
+   "text": "\u00bb In\u00e8s sourit,",
+   "s": 22.3,
+   "e": 23.46
+  },
+  {
+   "text": "et remonte une couverture jusqu'au couvercle.",
+   "s": 23.46,
+   "e": 25.46
+  },
+  {
+   "text": "Hugo pose un chronom\u00e8tre sur la table :",
+   "s": 26.28,
+   "e": 28.333
+  },
+  {
+   "text": "\u00ab Dix minutes,",
+   "s": 28.333,
+   "e": 29.0
+  },
+  {
+   "text": "et moi,",
+   "s": 29.28,
+   "e": 29.74
+  },
+  {
+   "text": "j'ai mang\u00e9 !",
+   "s": 29.74,
+   "e": 30.83
+  },
+  {
+   "text": "\u00bb Il punaise un menu sur la porte :",
+   "s": 30.83,
+   "e": 32.69
+  },
+  {
+   "text": "\u00ab Ce soir,",
+   "s": 32.69,
+   "e": 33.28
+  },
+  {
+   "text": "soupe de couette.",
+   "s": 33.64,
+   "e": 34.36
+  },
+  {
+   "text": "\u00bb Puis il appelle tous les randonneurs du refuge,",
+   "s": 34.36,
+   "e": 36.8
+  },
+  {
+   "text": "pour qu'ils viennent photographier la casserole endormie.",
+   "s": 36.8,
+   "e": 38.96
+  },
+  {
+   "text": "In\u00e8s pose un gros bonnet de laine sur le paquet.",
+   "s": 39.82,
+   "e": 42.04
+  },
+  {
+   "text": "Une casserole chaude perd sa chaleur par les c\u00f4t\u00e9s,",
+   "s": 42.94,
+   "e": 45.06
+  },
+  {
+   "text": "comme un seau perc\u00e9 perd son eau.",
+   "s": 45.3,
+   "e": 46.86
+  },
+  {
+   "text": "Les couvertures bouchent les trous,",
+   "s": 47.5,
+   "e": 48.48
+  },
+  {
+   "text": "alors la chaleur reste coinc\u00e9e dedans,",
+   "s": 48.84,
+   "e": 50.38
+  },
+  {
+   "text": "et le riz continue de cuire dans sa vapeur.",
+   "s": 50.7,
+   "e": 52.58
+  },
+  {
+   "text": "C'est le principe d'un thermos,",
+   "s": 52.58,
+   "e": 54.08
+  },
+  {
+   "text": "version laine.",
+   "s": 54.44,
+   "e": 55.14
+  },
+  {
+   "text": "Une heure plus tard,",
+   "s": 55.84,
+   "e": 56.7
+  },
+  {
+   "text": "la flamme d'Hugo siffle,",
+   "s": 57.04,
+   "e": 58.7
+  },
+  {
+   "text": "tousse,",
+   "s": 58.7,
+   "e": 59.28
+  },
+  {
+   "text": "et s'\u00e9teint :",
+   "s": 59.28,
+   "e": 60.5
+  },
+  {
+   "text": "sa bouteille est vide,",
+   "s": 60.5,
+   "e": 61.16
+  },
+  {
+   "text": "et son riz est encore dur.",
+   "s": 61.56,
+   "e": 62.38
+  },
+  {
+   "text": "Le refuge entier se tourne vers la casserole.",
+   "s": 63.14,
+   "e": 64.88
+  },
+  {
+   "text": "In\u00e8s soul\u00e8ve la derni\u00e8re couverture :",
+   "s": 65.64,
+   "e": 68.2
+  },
+  {
+   "text": "le riz fume,",
+   "s": 68.2,
+   "e": 68.98
+  },
+  {
+   "text": "et sa bouteille est encore \u00e0 moiti\u00e9 pleine.",
+   "s": 69.44,
+   "e": 70.98
+  }
+ ]
+}
