@@ -1,15 +1,15 @@
-# Nos chiffres (@Pourkoipa) — 2026-12-11
+# Nos chiffres (@Pourkoipa) — 2026-12-12
 
-145 abonnés, 45 vidéos, médiane 1304 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
+145 abonnés, 46 vidéos, médiane 1304 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
 
 Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :
 
 | Vidéo | Format | Durée | Vues | × médiane | J'aime+comm. | Diversité (NOTES.md) |
 |---|---|---|---|---|---|---|
 | Ce boulet ne bouge pas… c'est la Terre qui tourne 🌍 | Histoire vraie | 46 s | 10013 | 7.68× | 3.0 % | physique/science, 1851, français (Paris, Panthéon, Foucault). Différen |
-| Il remplit son sac de PIERRES… tout le monde rit 🎒 | Vie quotidienne | 67 s | 3997 | 3.06× | 0.7 % | vie quotidienne (chemin d'école puis sentier de colline en automne), é |
-| Tout le monde riait de son mur… jusqu'à la tempête 🧱 | Vie quotidienne | 61 s | 3893 | 2.98× | 1.3 % | vie quotidienne (chantier), émotion = patience / fierté face à la moqu |
-| Elle est tombée dix fois… puis plus jamais 🚲 | Vie quotidienne | 45 s | 2445 | 1.87× | 1.8 % | vie quotidienne (école, cour de récréation), émotion = persévérance /  |
+| Il remplit son sac de PIERRES… tout le monde rit 🎒 | Vie quotidienne | 67 s | 3997 | 3.07× | 0.7 % | vie quotidienne (chemin d'école puis sentier de colline en automne), é |
+| Tout le monde riait de son mur… jusqu'à la tempête 🧱 | Vie quotidienne | 61 s | 3893 | 2.99× | 1.3 % | vie quotidienne (chantier), émotion = patience / fierté face à la moqu |
+| Elle est tombée dix fois… puis plus jamais 🚲 | Vie quotidienne | 45 s | 2445 | 1.88× | 1.8 % | vie quotidienne (école, cour de récréation), émotion = persévérance /  |
 | Il a trouvé un portefeuille plein… et il est redescendu du b | Vie quotidienne | 54 s | 2378 | 1.82× | 1.9 % | vie quotidienne (bus puis arrêt et rue), émotion = honnêteté / tentati |
 | Pourquoi la SNCF CHAUFFE ses rails en hiver ? 🔥 | Histoire vraie | 55 s | 2360 | 1.81× | 2.2 % |  |
 | Il enferme des AVOCATS dans un sac… tout le quartier rit 🥑 | Vie quotidienne | 57 s | 2247 | 1.72× | 1.6 % | vie quotidienne (épicerie de quartier et rue en fête), émotion = patie |
@@ -18,14 +18,14 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 | Il a oublié de ranger son labo… et ça a sauvé des millions d | Histoire vraie | 43 s | 1874 | 1.44× | 2.2 % | science / médecine, 1928, universel (Londres, hôpital St Mary's). Prem |
 | Il allumait la lumière chaque matin… personne ne l'a vu 💡 | Vie quotidienne | 40 s | 1822 | 1.4× | 3.6 % | vie quotidienne (bureau), émotion = gratitude/gentillesse invisible ;  |
 | Le faux Paris qui a détourné les bombes allemandes 💣 #ww1 #s | Histoire vraie | 61 s | 1797 | 1.38× | 2.4 % |  |
-| Les TAXIS qui ont sauvé Paris en 1914 🚕 | Histoire vraie | 69 s | 1752 | 1.34× | 2.8 % |  |
+| Les TAXIS qui ont sauvé Paris en 1914 🚕 | Histoire vraie | 69 s | 1753 | 1.34× | 2.8 % |  |
 | Ce facteur a bâti un PALAIS avec des cailloux 🏰 | Histoire vraie | 53 s | 1712 | 1.31× | 4.4 % | métier insolite / art naïf, 1879-1912, français (Drôme). Différent des |
 | Ces pigeons ont livré 100 000 lettres à Paris 🕊️ | Histoire vraie | 47 s | 1592 | 1.22× | 2.1 % | communication / invention (microfilm), hiver 1870-1871, français (sièg |
+| Ce pont ne se construit pas… il POUSSE 🌳 | Histoire vraie | 74 s | 1577 | 1.21× | 1.5 % | ingénierie / nature (catégorie « guerre » dernier HV = émeus ; ensuite |
 | Elle s'est moquée de ses ÉTOILES… jusqu'à la panne ⭐ | Vie quotidienne | 64 s | 1562 | 1.2× | 1.0 % | vie quotidienne (grande salle d'école aménagée en théâtre, décembre),  |
-| Ce pont ne se construit pas… il POUSSE 🌳 | Histoire vraie | 74 s | 1558 | 1.19× | 1.5 % | ingénierie / nature (catégorie « guerre » dernier HV = émeus ; ensuite |
 | Il débranche sa pile… et le télégraphe MARCHE ☀️ | Histoire vraie | 70 s | 1458 | 1.12× | 2.5 % | science/histoire de la technique, 1859, États-Unis (Boston, Portland). |
 | Cet archet dessine dans le sable… sans le toucher 🎻 | Histoire vraie | 70 s | 1446 | 1.11× | 3.0 % | physique / acoustique + histoire des sciences, 1809-1816, français et  |
-| Cette armée de chars gonflables a trompé Hitler 🎈 | Histoire vraie | 67 s | 1376 | 1.05× | 4.4 % | guerre/tromperie, 1944-1945 (époque Seconde Guerre mondiale, pas la 14 |
+| Cette armée de chars gonflables a trompé Hitler 🎈 | Histoire vraie | 67 s | 1377 | 1.06× | 4.4 % | guerre/tromperie, 1944-1945 (époque Seconde Guerre mondiale, pas la 14 |
 | Ce phare a vu plus loin avec MOINS de verre 💡 | Histoire vraie | 58 s | 1305 | 1.0× | 2.8 % | ingénierie/optique + mer, 1823, français (invention + lieu) ; diffère  |
 | Ils ont payé pour tuer les rats… il y en a eu PLUS 🐀 | Histoire vraie | 42 s | 1304 | 1.0× | 3.1 % | argent / incitations (catégorie jamais traitée), 1902, universel avec  |
 | Ce bouton piéton ne fait RIEN… et tu appuies quand même 🚦 | Histoire vraie | 123 s | 1303 | 1.0× | 3.1 % | psychologie / urbanisme (illusion de contrôle), sujet imposé, universe |
@@ -33,14 +33,15 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 | Tout Paris a prêté de l'argent à un coffre vide 🔒 | Histoire vraie | 50 s | 1292 | 0.99× | 2.3 % |  |
 | Pourquoi HUIT hommes tirent comme quatre 🪢 | Histoire vraie | 61 s | 1288 | 0.99× | 2.6 % | psychologie, fin XIXe / 1913 puis années 1970, universel avec un cherc |
 | Cet aimant tombe au ralenti… et rien ne le touche 🧲 | Histoire vraie | 59 s | 1277 | 0.98× | 3.4 % | physique (électromagnétisme), 1855, français (Foucault, Paris), famill |
+| Ce réservoir fuyait… alors ils l'ont REPEINT 🟤 | Histoire vraie | 68 s | 1260 | 0.97× | 2.5 % | catastrophe industrielle / ingénierie ratée, 1919, États-Unis (Boston) |
 | Elle prend la voiture de son mari en CACHETTE 🚗 | Histoire vraie | 69 s | 1187 | 0.91× | 2.9 % | transport / invention, 1888, Allemagne (Mannheim -> Pforzheim), univer |
-| Elle arrose son fort de neige… tout le monde rit ⛄ | Vie quotidienne | 63 s | 1137 | 0.87× | 1.5 % | vie quotidienne (jardin enneigé / rue de quartier, plein hiver), émoti |
+| Elle arrose son fort de neige… tout le monde rit ⛄ | Vie quotidienne | 63 s | 1169 | 0.9× | 1.5 % | vie quotidienne (jardin enneigé / rue de quartier, plein hiver), émoti |
+| Il rit de ses disques dans l'arbre… puis plus de CERISES 🍒 | Vie quotidienne | 73 s | 1152 | 0.88× | 2.6 % | vie quotidienne, été (verger et chemin de village), émotion = fierté t |
 | Ce ballon tord l'eau du robinet… sans la toucher 🎈 | Histoire vraie | 76 s | 1133 | 0.87× | 2.5 % | physique (électricité statique), XVIIIe (1746), français (cour, Paris) |
 | Cette MONTRE a sauvé des milliers de marins ⌚ | Histoire vraie | 71 s | 1129 | 0.87× | 2.3 % | navigation / horlogerie (transport-mer), XVIIIe, Angleterre. Différent |
-| Il rit de ses disques dans l'arbre… puis plus de CERISES 🍒 | Vie quotidienne | 73 s | 1123 | 0.86× | 2.7 % | vie quotidienne, été (verger et chemin de village), émotion = fierté t |
 | Ce carnet est encore DANGEREUX… après cent ans 📓 | Histoire vraie | 70 s | 1119 | 0.86× | 2.8 % | science/histoire des sciences (radioactivité), 1898-1904 puis aujourd' |
 | Cet empereur a taxé les TOILETTES 🪙 | Histoire vraie | 70 s | 1112 | 0.85× | 3.0 % | argent / impôt (catégorie rare chez nous), Antiquité romaine, Rome. Di |
-| L'armée a perdu contre des OISEAUX 🦤 | Histoire vraie | 65 s | 1096 | 0.84× | 2.5 % | guerre/animaux, 1932, Australie, ton drôle. Différent des 3 derniers ( |
+| L'armée a perdu contre des OISEAUX 🦤 | Histoire vraie | 65 s | 1102 | 0.85× | 2.5 % | guerre/animaux, 1932, Australie, ton drôle. Différent des 3 derniers ( |
 | Il a gagné le MARATHON olympique… en voiture 🚗 | Histoire vraie | 70 s | 1092 | 0.84× | 2.3 % | sport / triche, 1904, États-Unis (Saint-Louis), universel. Différent d |
 | Il met un pot de terre au FRIGO… tout l'immeuble rit 🌷 | Vie quotidienne | 65 s | 1081 | 0.83× | 2.0 % | vie quotidienne (cour d'immeuble, balcon, cuisine ; automne -> hiver - |
 | Cet immeuble n'a pas d'appartements… il respire 🏢 | Histoire vraie | 61 s | 1078 | 0.83× | 3.0 % | urbanisme / ingénierie souterraine, début des années 1980, français (P |
@@ -51,10 +52,10 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Il frotte une BOUGIE sur son bateau… tout le monde rit 🕯️ : 1221 vues en 6.3 h
-- Il saute à l'ENVERS… tout le monde rit 🤸 : 2153 vues en 12.1 h
-- Ce réservoir fuyait… alors ils l'ont REPEINT 🟤 : 1182 vues en 36.1 h
+- Ils traversent l'océan sur des TRONCS… les experts rient 🌊 : 0 vues en 1.0 h
+- Il frotte une BOUGIE sur son bateau… tout le monde rit 🕯️ : 1424 vues en 19.2 h
+- Il saute à l'ENVERS… tout le monde rit 🤸 : 2560 vues en 25.0 h
 
-**Histoire vraie** : 28 vidéos, médiane 1303 vues
+**Histoire vraie** : 29 vidéos, médiane 1303 vues
 
 **Vie quotidienne** : 14 vidéos, médiane 1692 vues
