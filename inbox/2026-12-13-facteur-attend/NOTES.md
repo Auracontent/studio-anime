@@ -1,7 +1,7 @@
 # 2026-12-13-facteur-attend
 Format : Vie quotidienne
 Série : aucune
-Durée : ~75 s, ~255 mots (fiction, bienveillance ; un peu au-dessus de la médiane car l'histoire est émotionnelle)
+Durée : ~85 s, 263 mots (fiction émotionnelle, sous la limite de 270)
 Titre proposé : Ce facteur n'a pas sonné… tout l'immeuble s'est moqué 📬
 Chiffres : les Vie quotidienne ont une médiane de 1692 vues contre 1304 pour les Histoires vraies ; les derniers VQ étaient tous « enfant + astuce de physique + moqueur au gros objet rouge ». Je garde la structure à moqueur mais change de famille : émotion (gentillesse invisible, patience), adulte, intérieur d'immeuble, pas d'astuce scientifique.
 Public : indisponible (secrets Analytics absents) ; rien d'ajouté.
