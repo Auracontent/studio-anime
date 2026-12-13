@@ -713,6 +713,13 @@ export const romanFront = (p, key, opts = {}) => {
     }
   });
   p.inkRing(tp, ow, thick);
+  if (O.satchel) { // sacoche de facteur : sac au flanc (bandoulière = O.sash), rabat et boucle
+    const bx = tcx + 1.05 * T.a, by = torsoBot - 0.16 * HH, bw = 0.62 * T.a, bh = 0.5 * HH;
+    const body = rrect(bx - bw, by - bh * 0.5, bx + bw, by + bh * 0.5, 5 * u);
+    p.poly(body, O.satchel, ow);
+    p.poly(rrect(bx - bw, by - bh * 0.5, bx + bw, by - bh * 0.08, 5 * u), mix(O.satchel, "#000000", 0.18), 2 * u);
+    p.poly(rrect(bx - 3 * u, by - bh * 0.12, bx + 3 * u, by + bh * 0.04, 1 * u), BRASS, 1.6 * u);
+  }
   if (O.medals) for (let i = 0; i < Math.min(4, O.medals); i++) { // medals pinned on the chest: ribbon + disc
     const mx = tcx - 0.55 * T.a + i * 0.2 * T.a * (O.medals > 2 ? 1 : 1.4), my = chin + 0.26 * HH, rc = ["#d23a32", "#2f6fd0", "#f0c419", "#2fa86a"][i % 4];
     p.poly([[mx - 4 * u, my - 6 * u], [mx + 4 * u, my - 6 * u], [mx + 4 * u, my + 4 * u], [mx - 4 * u, my + 4 * u]], rc, 1.6 * u);
