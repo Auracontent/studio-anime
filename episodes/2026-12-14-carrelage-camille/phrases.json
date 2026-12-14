@@ -1,0 +1,372 @@
+{
+ "duration": 71.361667,
+ "frames30": 2141,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   4.023625
+  ],
+  [
+   4.912875,
+   7.25325
+  ],
+  [
+   7.521292,
+   9.063833
+  ],
+  [
+   10.024292,
+   11.74525
+  ],
+  [
+   11.901458,
+   12.91475
+  ],
+  [
+   13.520708,
+   16.186417
+  ],
+  [
+   16.69925,
+   17.481292
+  ],
+  [
+   18.265375,
+   19.030292
+  ],
+  [
+   19.552583,
+   20.536917
+  ],
+  [
+   20.956583,
+   21.66
+  ],
+  [
+   22.230542,
+   24.386
+  ],
+  [
+   25.242625,
+   27.202917
+  ],
+  [
+   27.512292,
+   28.500417
+  ],
+  [
+   29.09825,
+   30.413583
+  ],
+  [
+   30.903125,
+   33.690125
+  ],
+  [
+   33.816542,
+   34.773833
+  ],
+  [
+   35.693667,
+   36.340375
+  ],
+  [
+   36.796833,
+   38.012708
+  ],
+  [
+   38.332167,
+   39.415625
+  ],
+  [
+   39.764417,
+   40.957875
+  ],
+  [
+   41.710875,
+   44.639083
+  ],
+  [
+   45.074333,
+   47.782083
+  ],
+  [
+   48.158375,
+   49.23825
+  ],
+  [
+   49.566375,
+   49.999917
+  ],
+  [
+   50.245542,
+   50.839583
+  ],
+  [
+   51.66325,
+   52.030917
+  ],
+  [
+   52.46275,
+   53.232458
+  ],
+  [
+   53.863958,
+   56.659083
+  ],
+  [
+   57.310917,
+   58.307083
+  ],
+  [
+   58.604417,
+   59.173083
+  ],
+  [
+   59.5605,
+   60.716292
+  ],
+  [
+   61.579583,
+   62.445083
+  ],
+  [
+   62.830167,
+   63.819417
+  ],
+  [
+   64.194375,
+   65.25875
+  ],
+  [
+   66.094167,
+   67.365542
+  ],
+  [
+   67.645875,
+   68.542208
+  ],
+  [
+   68.689458,
+   71.361667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette apprentie pose son carrelage de travers,",
+   "s": 0.0,
+   "e": 1.92
+  },
+  {
+   "text": "et v\u00e9rifie chaque rang\u00e9e avec une bille.",
+   "s": 1.92,
+   "e": 4.02
+  },
+  {
+   "text": "Camille refait la terrasse du caf\u00e9 de madame Rossi :",
+   "s": 4.76,
+   "e": 7.465
+  },
+  {
+   "text": "deux cents carreaux \u00e0 poser avant samedi.",
+   "s": 7.465,
+   "e": 9.1
+  },
+  {
+   "text": "Bruno,",
+   "s": 9.98,
+   "e": 10.28
+  },
+  {
+   "text": "un ouvrier plus ancien,",
+   "s": 10.58,
+   "e": 11.52
+  },
+  {
+   "text": "carrelle l'autre moiti\u00e9.",
+   "s": 11.52,
+   "e": 12.86
+  },
+  {
+   "text": "Il pose son grand niveau sur le sol de Camille et siffle :",
+   "s": 13.5,
+   "e": 16.78
+  },
+  {
+   "text": "\u00ab Madame Pente !",
+   "s": 16.78,
+   "e": 17.57
+  },
+  {
+   "text": "\u00bb Camille ne dit rien.",
+   "s": 17.57,
+   "e": 19.02
+  },
+  {
+   "text": "Elle pose le carreau suivant,",
+   "s": 19.48,
+   "e": 20.52
+  },
+  {
+   "text": "et l\u00e2che sa bille.",
+   "s": 20.52,
+   "e": 21.68
+  },
+  {
+   "text": "Elle roule lentement jusqu'au coin de la terrasse.",
+   "s": 22.14,
+   "e": 24.38
+  },
+  {
+   "text": "Le lendemain,",
+   "s": 25.24,
+   "e": 25.72
+  },
+  {
+   "text": "Bruno lui colle un panneau dans le dos :",
+   "s": 25.9,
+   "e": 27.48
+  },
+  {
+   "text": "\u00ab Attention,",
+   "s": 27.48,
+   "e": 27.86
+  },
+  {
+   "text": "toboggan.",
+   "s": 28.12,
+   "e": 28.48
+  },
+  {
+   "text": "\u00bb Les passants s'arr\u00eatent pour photographier.",
+   "s": 28.48,
+   "e": 30.4
+  },
+  {
+   "text": "Le troisi\u00e8me jour,",
+   "s": 31.02,
+   "e": 31.78
+  },
+  {
+   "text": "il apporte une chaise pliante et un sandwich,",
+   "s": 31.84,
+   "e": 33.48
+  },
+  {
+   "text": "et s'installe pour regarder.",
+   "s": 33.48,
+   "e": 34.72
+  },
+  {
+   "text": "Samedi matin,",
+   "s": 35.44,
+   "e": 36.2
+  },
+  {
+   "text": "la moiti\u00e9 de Bruno est parfaite,",
+   "s": 36.72,
+   "e": 38.0
+  },
+  {
+   "text": "plate comme une table.",
+   "s": 38.28,
+   "e": 39.3
+  },
+  {
+   "text": "La bulle de son niveau ne bouge pas.",
+   "s": 39.7,
+   "e": 40.94
+  },
+  {
+   "text": "Le truc,",
+   "s": 42.14,
+   "e": 42.54
+  },
+  {
+   "text": "c'est que l'eau cherche toujours le point le plus bas.",
+   "s": 42.54,
+   "e": 44.6
+  },
+  {
+   "text": "Une toute petite pente,",
+   "s": 45.04,
+   "e": 46.14
+  },
+  {
+   "text": "et elle file toute seule vers la grille.",
+   "s": 46.14,
+   "e": 47.58
+  },
+  {
+   "text": "Un sol parfaitement plat la garde,",
+   "s": 48.12,
+   "e": 49.96
+  },
+  {
+   "text": "comme une assiette.",
+   "s": 50.2,
+   "e": 50.86
+  },
+  {
+   "text": "\u00c0 midi,",
+   "s": 51.42,
+   "e": 52.02
+  },
+  {
+   "text": "l'orage \u00e9clate.",
+   "s": 52.02,
+   "e": 53.12
+  },
+  {
+   "text": "Du c\u00f4t\u00e9 de Camille,",
+   "s": 53.84,
+   "e": 54.56
+  },
+  {
+   "text": "l'eau glisse et dispara\u00eet dans la grille.",
+   "s": 54.56,
+   "e": 56.52
+  },
+  {
+   "text": "Du c\u00f4t\u00e9 de Bruno,",
+   "s": 57.18,
+   "e": 57.88
+  },
+  {
+   "text": "elle s'installe et monte autour de sa chaise.",
+   "s": 58.5,
+   "e": 60.7
+  },
+  {
+   "text": "Madame Rossi sort,",
+   "s": 61.46,
+   "e": 62.42
+  },
+  {
+   "text": "regarde les deux moiti\u00e9s,",
+   "s": 62.42,
+   "e": 63.74
+  },
+  {
+   "text": "et pointe la sienne du doigt.",
+   "s": 63.74,
+   "e": 65.28
+  },
+  {
+   "text": "Bruno reste assis,",
+   "s": 66.02,
+   "e": 67.36
+  },
+  {
+   "text": "les pieds dans le lac,",
+   "s": 67.36,
+   "e": 68.44
+  },
+  {
+   "text": "pendant que la bille de Camille roule tranquillement vers la grille.",
+   "s": 68.44,
+   "e": 71.02
+  }
+ ]
+}
