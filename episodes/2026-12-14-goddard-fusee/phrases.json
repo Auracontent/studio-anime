@@ -1,0 +1,356 @@
+{
+ "duration": 65.471667,
+ "frames30": 1964,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.609083
+  ],
+  [
+   1.80375,
+   3.059292
+  ],
+  [
+   3.985,
+   4.603167
+  ],
+  [
+   5.016833,
+   8.920375
+  ],
+  [
+   9.644375,
+   11.507
+  ],
+  [
+   11.999417,
+   13.421917
+  ],
+  [
+   14.041083,
+   15.593875
+  ],
+  [
+   15.845792,
+   17.522708
+  ],
+  [
+   18.011167,
+   18.780792
+  ],
+  [
+   19.609583,
+   21.187875
+  ],
+  [
+   21.832583,
+   21.953625
+  ],
+  [
+   22.128167,
+   23.14325
+  ],
+  [
+   23.435,
+   25.656292
+  ],
+  [
+   26.481542,
+   27.091333
+  ],
+  [
+   27.378583,
+   28.223
+  ],
+  [
+   28.409458,
+   29.406167
+  ],
+  [
+   30.256583,
+   32.888333
+  ],
+  [
+   33.120333,
+   33.746458
+  ],
+  [
+   34.937833,
+   35.822375
+  ],
+  [
+   36.337042,
+   37.944292
+  ],
+  [
+   38.539417,
+   40.412958
+  ],
+  [
+   41.00125,
+   42.401333
+  ],
+  [
+   42.841083,
+   44.214625
+  ],
+  [
+   45.009083,
+   46.533208
+  ],
+  [
+   46.727167,
+   47.207917
+  ],
+  [
+   47.438583,
+   47.997833
+  ],
+  [
+   48.7985,
+   49.232
+  ],
+  [
+   49.375417,
+   50.192667
+  ],
+  [
+   50.565458,
+   51.5985
+  ],
+  [
+   52.562875,
+   53.254875
+  ],
+  [
+   53.881917,
+   54.554333
+  ],
+  [
+   55.006083,
+   55.6745
+  ],
+  [
+   56.365708,
+   56.938875
+  ],
+  [
+   57.544792,
+   58.414625
+  ],
+  [
+   59.599958,
+   60.916458
+  ],
+  [
+   61.076542,
+   62.165958
+  ],
+  [
+   62.947792,
+   64.195458
+  ],
+  [
+   64.710292,
+   65.471667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme allume une fus\u00e9e au milieu d'un champ de choux.",
+   "s": 0.0,
+   "e": 3.8
+  },
+  {
+   "text": "Il y a cent ans,",
+   "s": 3.8,
+   "e": 4.6
+  },
+  {
+   "text": "Goddard,",
+   "s": 4.6,
+   "e": 5.54
+  },
+  {
+   "text": "un professeur am\u00e9ricain,",
+   "s": 5.54,
+   "e": 6.48
+  },
+  {
+   "text": "jure qu'une fus\u00e9e peut atteindre la Lune.",
+   "s": 6.76,
+   "e": 8.8
+  },
+  {
+   "text": "Le plus grand journal de New York lui rit au nez :",
+   "s": 9.6,
+   "e": 11.96
+  },
+  {
+   "text": "il n'a pas appris ce qu'on enseigne au lyc\u00e9e.",
+   "s": 11.96,
+   "e": 13.4
+  },
+  {
+   "text": "Selon le journal,",
+   "s": 14.18,
+   "e": 14.82
+  },
+  {
+   "text": "dans le vide,",
+   "s": 15.16,
+   "e": 15.48
+  },
+  {
+   "text": "une fus\u00e9e n'a rien contre quoi pousser.",
+   "s": 15.86,
+   "e": 17.48
+  },
+  {
+   "text": "Elle n'ira nulle part.",
+   "s": 17.98,
+   "e": 18.68
+  },
+  {
+   "text": "Les voisins l'appellent \u00ab l'homme de la Lune \u00bb.",
+   "s": 19.56,
+   "e": 21.77
+  },
+  {
+   "text": "Goddard serre ses boulons et remplit ses r\u00e9servoirs d'essence et d'oxyg\u00e8ne liquide.",
+   "s": 21.77,
+   "e": 25.64
+  },
+  {
+   "text": "Dr\u00f4le de b\u00eate :",
+   "s": 26.42,
+   "e": 27.01
+  },
+  {
+   "text": "le moteur est tout en haut,",
+   "s": 26.96,
+   "e": 28.22
+  },
+  {
+   "text": "et le r\u00e9servoir en dessous.",
+   "s": 28.22,
+   "e": 29.42
+  },
+  {
+   "text": "Un matin de mars,",
+   "s": 30.08,
+   "e": 30.94
+  },
+  {
+   "text": "il la fixe sur un cadre de tuyaux,",
+   "s": 31.3,
+   "e": 32.86
+  },
+  {
+   "text": "au bord du champ.",
+   "s": 32.86,
+   "e": 33.68
+  },
+  {
+   "text": "Ce que le journal oubliait,",
+   "s": 34.72,
+   "e": 35.96
+  },
+  {
+   "text": "c'est le principe le plus simple du monde.",
+   "s": 35.96,
+   "e": 37.86
+  },
+  {
+   "text": "Une fus\u00e9e ne pousse pas contre l'air.",
+   "s": 38.74,
+   "e": 40.82
+  },
+  {
+   "text": "Elle jette ses gaz vers le bas,",
+   "s": 40.82,
+   "e": 42.4
+  },
+  {
+   "text": "et ces gaz la poussent vers le haut.",
+   "s": 42.82,
+   "e": 44.26
+  },
+  {
+   "text": "Pense \u00e0 un ballon de baudruche qu'on l\u00e2che :",
+   "s": 44.94,
+   "e": 46.78
+  },
+  {
+   "text": "il file,",
+   "s": 46.78,
+   "e": 47.14
+  },
+  {
+   "text": "sans rien toucher.",
+   "s": 47.38,
+   "e": 48.0
+  },
+  {
+   "text": "Dans le vide,",
+   "s": 48.72,
+   "e": 49.16
+  },
+  {
+   "text": "c'est m\u00eame plus facile :",
+   "s": 49.16,
+   "e": 50.52
+  },
+  {
+   "text": "aucun air ne la freine.",
+   "s": 50.52,
+   "e": 51.54
+  },
+  {
+   "text": "Le feu part.",
+   "s": 52.26,
+   "e": 53.14
+  },
+  {
+   "text": "La fus\u00e9e monte,",
+   "s": 53.76,
+   "e": 54.5
+  },
+  {
+   "text": "deux secondes et demie,",
+   "s": 54.96,
+   "e": 55.68
+  },
+  {
+   "text": "douze m\u00e8tres,",
+   "s": 56.24,
+   "e": 56.94
+  },
+  {
+   "text": "puis elle retombe dans les choux.",
+   "s": 57.54,
+   "e": 58.4
+  },
+  {
+   "text": "Quarante-neuf ans plus tard,",
+   "s": 58.4,
+   "e": 60.64
+  },
+  {
+   "text": "le journal imprime une correction.",
+   "s": 61.08,
+   "e": 62.04
+  },
+  {
+   "text": "Le lendemain du d\u00e9part pour la Lune,",
+   "s": 62.86,
+   "e": 64.16
+  },
+  {
+   "text": "il s'excuse.",
+   "s": 64.64,
+   "e": 65.22
+  }
+ ]
+}
