@@ -1,0 +1,423 @@
+{
+ "duration": 66.881667,
+ "frames30": 2006,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.502625
+  ],
+  [
+   3.092375,
+   3.666542
+  ],
+  [
+   3.805042,
+   5.217
+  ],
+  [
+   5.388667,
+   7.20225
+  ],
+  [
+   7.746875,
+   10.440625
+  ],
+  [
+   10.840417,
+   11.096208
+  ],
+  [
+   11.506583,
+   13.541417
+  ],
+  [
+   13.765792,
+   15.704375
+  ],
+  [
+   16.422917,
+   16.7665
+  ],
+  [
+   17.480667,
+   18.973417
+  ],
+  [
+   19.117917,
+   20.003042
+  ],
+  [
+   20.76225,
+   21.466583
+  ],
+  [
+   21.944208,
+   22.578083
+  ],
+  [
+   22.892583,
+   23.272333
+  ],
+  [
+   23.422,
+   24.632708
+  ],
+  [
+   25.177167,
+   26.454167
+  ],
+  [
+   26.639042,
+   26.762042
+  ],
+  [
+   26.937042,
+   28.42725
+  ],
+  [
+   29.16875,
+   29.461167
+  ],
+  [
+   29.584917,
+   29.906792
+  ],
+  [
+   30.553333,
+   31.243333
+  ],
+  [
+   31.62225,
+   32.723625
+  ],
+  [
+   33.510667,
+   34.052458
+  ],
+  [
+   34.445083,
+   35.924583
+  ],
+  [
+   36.081792,
+   36.610917
+  ],
+  [
+   36.896542,
+   37.66
+  ],
+  [
+   38.309375,
+   38.991208
+  ],
+  [
+   39.404167,
+   39.76225
+  ],
+  [
+   39.890125,
+   41.096083
+  ],
+  [
+   41.886625,
+   43.518
+  ],
+  [
+   43.831875,
+   45.195083
+  ],
+  [
+   45.852125,
+   47.387083
+  ],
+  [
+   47.753208,
+   48.563792
+  ],
+  [
+   49.10625,
+   49.586625
+  ],
+  [
+   50.3715,
+   51.626583
+  ],
+  [
+   51.763042,
+   52.616333
+  ],
+  [
+   52.784083,
+   53.835708
+  ],
+  [
+   54.5705,
+   55.834875
+  ],
+  [
+   56.280542,
+   56.843292
+  ],
+  [
+   57.6975,
+   58.087208
+  ],
+  [
+   58.235083,
+   59.018375
+  ],
+  [
+   59.578375,
+   61.186042
+  ],
+  [
+   61.8055,
+   62.047458
+  ],
+  [
+   62.220875,
+   62.875792
+  ],
+  [
+   63.472125,
+   65.570667
+  ],
+  [
+   66.238708,
+   66.881667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme peint de grands yeux sur les fesses de ses vaches.",
+   "s": 0.0,
+   "e": 2.42
+  },
+  {
+   "text": "Au Botswana,",
+   "s": 3.1,
+   "e": 3.82
+  },
+  {
+   "text": "pr\u00e8s du delta de l'Okavango,",
+   "s": 3.82,
+   "e": 5.44
+  },
+  {
+   "text": "des lions r\u00f4dent chaque nuit autour des troupeaux.",
+   "s": 5.44,
+   "e": 7.18
+  },
+  {
+   "text": "Pour les \u00e9leveurs,",
+   "s": 7.66,
+   "e": 8.26
+  },
+  {
+   "text": "une vache tu\u00e9e,",
+   "s": 8.4,
+   "e": 8.94
+  },
+  {
+   "text": "c'est une partie de leur richesse qui dispara\u00eet.",
+   "s": 8.94,
+   "e": 10.46
+  },
+  {
+   "text": "Des chercheurs arrivent avec des pinceaux et de la peinture,",
+   "s": 11.26,
+   "e": 13.46
+  },
+  {
+   "text": "et dessinent deux yeux sur chaque croupe.",
+   "s": 13.46,
+   "e": 16.34
+  },
+  {
+   "text": "Tu souris ?",
+   "s": 16.34,
+   "e": 17.48
+  },
+  {
+   "text": "Des yeux de vache peints sur des fesses,",
+   "s": 17.48,
+   "e": 18.94
+  },
+  {
+   "text": "face \u00e0 un lion affam\u00e9 ?",
+   "s": 18.94,
+   "e": 20.66
+  },
+  {
+   "text": "Eux,",
+   "s": 20.66,
+   "e": 20.86
+  },
+  {
+   "text": "ils ne rient pas.",
+   "s": 20.86,
+   "e": 21.4
+  },
+  {
+   "text": "Dans chaque troupeau,",
+   "s": 21.9,
+   "e": 22.6
+  },
+  {
+   "text": "ils peignent un tiers des b\u00eates avec des yeux.",
+   "s": 22.92,
+   "e": 24.66
+  },
+  {
+   "text": "Un autre tiers re\u00e7oit une simple croix.",
+   "s": 25.14,
+   "e": 26.48
+  },
+  {
+   "text": "Le dernier tiers reste tout nu,",
+   "s": 26.94,
+   "e": 28.04
+  },
+  {
+   "text": "comme avant.",
+   "s": 28.04,
+   "e": 28.44
+  },
+  {
+   "text": "\u00c7a dure quatre ans,",
+   "s": 28.88,
+   "e": 29.94
+  },
+  {
+   "text": "quatorze troupeaux,",
+   "s": 30.58,
+   "e": 31.26
+  },
+  {
+   "text": "plus de deux mille vaches.",
+   "s": 31.64,
+   "e": 32.64
+  },
+  {
+   "text": "Chaque soir,",
+   "s": 33.48,
+   "e": 33.94
+  },
+  {
+   "text": "le lion avance dans l'herbe haute,",
+   "s": 34.42,
+   "e": 35.9
+  },
+  {
+   "text": "s\u00fbr de lui,",
+   "s": 36.08,
+   "e": 36.58
+  },
+  {
+   "text": "la langue pendante.",
+   "s": 36.58,
+   "e": 37.62
+  },
+  {
+   "text": "Mais le troupeau rentre,",
+   "s": 38.04,
+   "e": 39.0
+  },
+  {
+   "text": "et il ne voit que des regards braqu\u00e9s sur lui.",
+   "s": 39.0,
+   "e": 41.1
+  },
+  {
+   "text": "Tu vois,",
+   "s": 41.86,
+   "e": 42.08
+  },
+  {
+   "text": "le lion chasse en embuscade.",
+   "s": 42.24,
+   "e": 43.42
+  },
+  {
+   "text": "Son seul talent,",
+   "s": 43.82,
+   "e": 44.4
+  },
+  {
+   "text": "c'est de surprendre.",
+   "s": 44.4,
+   "e": 45.22
+  },
+  {
+   "text": "Comme quand tu t'approches d'un ami par-derri\u00e8re,",
+   "s": 45.8,
+   "e": 47.26
+  },
+  {
+   "text": "et qu'il se retourne trop t\u00f4t :",
+   "s": 47.26,
+   "e": 49.02
+  },
+  {
+   "text": "le jeu est fini.",
+   "s": 49.02,
+   "e": 49.52
+  },
+  {
+   "text": "Un lion qui se croit rep\u00e9r\u00e9 pr\u00e9f\u00e8re renoncer,",
+   "s": 50.3,
+   "e": 52.58
+  },
+  {
+   "text": "et chercher un repas plus facile.",
+   "s": 52.58,
+   "e": 53.72
+  },
+  {
+   "text": "Alors il fait demi-tour,",
+   "s": 54.48,
+   "e": 55.59
+  },
+  {
+   "text": "vex\u00e9,",
+   "s": 55.59,
+   "e": 56.24
+  },
+  {
+   "text": "les oreilles basses.",
+   "s": 56.24,
+   "e": 56.88
+  },
+  {
+   "text": "\u00c0 la fin,",
+   "s": 57.38,
+   "e": 58.04
+  },
+  {
+   "text": "on compte les pertes :",
+   "s": 58.26,
+   "e": 59.54
+  },
+  {
+   "text": "quinze vaches tu\u00e9es parmi celles sans rien,",
+   "s": 59.54,
+   "e": 61.14
+  },
+  {
+   "text": "quatre parmi celles \u00e0 croix.",
+   "s": 61.64,
+   "e": 63.38
+  },
+  {
+   "text": "Et parmi les six cent quatre-vingt-trois vaches aux yeux peints ?",
+   "s": 63.42,
+   "e": 66.16
+  },
+  {
+   "text": "Pas une seule.",
+   "s": 66.16,
+   "e": 66.58
+  }
+ ]
+}
