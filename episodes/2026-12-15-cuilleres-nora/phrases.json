@@ -1,0 +1,365 @@
+{
+ "duration": 72.631667,
+ "frames30": 2179,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.181667
+  ],
+  [
+   2.628417,
+   3.809167
+  ],
+  [
+   4.622042,
+   6.277583
+  ],
+  [
+   6.755042,
+   8.00675
+  ],
+  [
+   8.888167,
+   9.777708
+  ],
+  [
+   9.985625,
+   11.452625
+  ],
+  [
+   12.285375,
+   14.56125
+  ],
+  [
+   14.817375,
+   15.5725
+  ],
+  [
+   16.387625,
+   17.817667
+  ],
+  [
+   18.322083,
+   19.955542
+  ],
+  [
+   20.88475,
+   21.965458
+  ],
+  [
+   22.5955,
+   23.342042
+  ],
+  [
+   23.501958,
+   23.915083
+  ],
+  [
+   24.861208,
+   27.59475
+  ],
+  [
+   27.918333,
+   28.763667
+  ],
+  [
+   29.443417,
+   29.940167
+  ],
+  [
+   30.680875,
+   31.212458
+  ],
+  [
+   31.844875,
+   33.205625
+  ],
+  [
+   33.528042,
+   34.289125
+  ],
+  [
+   35.2275,
+   36.074667
+  ],
+  [
+   36.598458,
+   37.567792
+  ],
+  [
+   38.615292,
+   39.633458
+  ],
+  [
+   40.465125,
+   42.356167
+  ],
+  [
+   44.055375,
+   46.649208
+  ],
+  [
+   47.500833,
+   51.173083
+  ],
+  [
+   51.911583,
+   53.730292
+  ],
+  [
+   55.053417,
+   57.070583
+  ],
+  [
+   57.7595,
+   58.16925
+  ],
+  [
+   58.4075,
+   58.747375
+  ],
+  [
+   58.962,
+   59.26725
+  ],
+  [
+   59.85075,
+   60.830792
+  ],
+  [
+   60.988625,
+   61.0695
+  ],
+  [
+   61.225875,
+   61.724583
+  ],
+  [
+   61.869792,
+   62.878833
+  ],
+  [
+   63.780875,
+   64.744833
+  ],
+  [
+   65.150083,
+   65.57375
+  ],
+  [
+   66.137458,
+   67.359542
+  ],
+  [
+   68.33,
+   71.163292
+  ],
+  [
+   71.852875,
+   72.631667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille plante une cuill\u00e8re dans chaque verre,",
+   "s": 0.0,
+   "e": 2.5
+  },
+  {
+   "text": "avant d'y verser du th\u00e9 bouillant.",
+   "s": 2.5,
+   "e": 4.58
+  },
+  {
+   "text": "Nora aide sa tante au march\u00e9 de No\u00ebl :",
+   "s": 4.58,
+   "e": 6.66
+  },
+  {
+   "text": "quarante verres \u00e0 servir avant la nuit.",
+   "s": 6.66,
+   "e": 8.0
+  },
+  {
+   "text": "Sous le comptoir,",
+   "s": 8.8,
+   "e": 9.44
+  },
+  {
+   "text": "un seau d'eau ti\u00e8de fume doucement.",
+   "s": 10.02,
+   "e": 11.44
+  },
+  {
+   "text": "Au chalet d'\u00e0 c\u00f4t\u00e9,",
+   "s": 12.2,
+   "e": 12.94
+  },
+  {
+   "text": "Ga\u00e9tan vend du chocolat chaud dans de beaux verres fins.",
+   "s": 13.46,
+   "e": 15.56
+  },
+  {
+   "text": "Il regarde les cuill\u00e8res et s'esclaffe :",
+   "s": 16.36,
+   "e": 18.02
+  },
+  {
+   "text": "\u00ab Elle sert du th\u00e9,",
+   "s": 18.02,
+   "e": 19.04
+  },
+  {
+   "text": "ou elle plante des fleurs ?",
+   "s": 19.04,
+   "e": 20.32
+  },
+  {
+   "text": "\u00bb Nora trempe un verre dans le seau,",
+   "s": 20.32,
+   "e": 22.62
+  },
+  {
+   "text": "glisse la cuill\u00e8re,",
+   "s": 22.62,
+   "e": 23.34
+  },
+  {
+   "text": "et verse.",
+   "s": 23.34,
+   "e": 23.8
+  },
+  {
+   "text": "Un peu plus tard,",
+   "s": 24.8,
+   "e": 25.36
+  },
+  {
+   "text": "Ga\u00e9tan se plante trois cuill\u00e8res dans le bonnet et pose pour les clients.",
+   "s": 25.86,
+   "e": 28.72
+  },
+  {
+   "text": "La file rit.",
+   "s": 29.36,
+   "e": 30.62
+  },
+  {
+   "text": "Alors il parie :",
+   "s": 30.62,
+   "e": 31.51
+  },
+  {
+   "text": "\u00ab Si un seul de tes verres tient,",
+   "s": 31.51,
+   "e": 33.16
+  },
+  {
+   "text": "je te paie tous tes th\u00e9s !",
+   "s": 33.48,
+   "e": 34.833
+  },
+  {
+   "text": "\u00bb Il sort un m\u00e9gaphone :",
+   "s": 34.833,
+   "e": 36.28
+  },
+  {
+   "text": "\u00ab Venez voir la f\u00e9e Cuill\u00e8re !",
+   "s": 36.28,
+   "e": 37.87
+  },
+  {
+   "text": "\u00bb Puis la neige se met \u00e0 tomber,",
+   "s": 37.87,
+   "e": 39.62
+  },
+  {
+   "text": "et tout le march\u00e9 se rue sur les boissons chaudes.",
+   "s": 40.46,
+   "e": 42.36
+  },
+  {
+   "text": "Un verre craque quand son int\u00e9rieur chauffe plus vite que son ext\u00e9rieur.",
+   "s": 43.78,
+   "e": 46.52
+  },
+  {
+   "text": "La cuill\u00e8re avale une partie de la chaleur,",
+   "s": 47.46,
+   "e": 49.3
+  },
+  {
+   "text": "et l'eau ti\u00e8de a d\u00e9j\u00e0 r\u00e9veill\u00e9 le verre.",
+   "s": 49.66,
+   "e": 51.12
+  },
+  {
+   "text": "Comme quand tu rinces ta tasse avant d'y verser le caf\u00e9.",
+   "s": 51.76,
+   "e": 53.66
+  },
+  {
+   "text": "Ga\u00e9tan verse son chocolat bouillant dans ses verres fins.",
+   "s": 54.98,
+   "e": 57.04
+  },
+  {
+   "text": "Crac,",
+   "s": 57.78,
+   "e": 58.14
+  },
+  {
+   "text": "crac,",
+   "s": 58.14,
+   "e": 58.585
+  },
+  {
+   "text": "crac :",
+   "s": 58.585,
+   "e": 59.475
+  },
+  {
+   "text": "ils se fendent un par un,",
+   "s": 59.475,
+   "e": 60.84
+  },
+  {
+   "text": "et le chocolat inonde son comptoir.",
+   "s": 61.12,
+   "e": 62.8
+  },
+  {
+   "text": "Les verres de Nora fument,",
+   "s": 63.6,
+   "e": 64.68
+  },
+  {
+   "text": "intacts,",
+   "s": 64.68,
+   "e": 65.88
+  },
+  {
+   "text": "avec leurs cuill\u00e8res au garde-\u00e0-vous.",
+   "s": 65.88,
+   "e": 68.26
+  },
+  {
+   "text": "Le soir m\u00eame,",
+   "s": 68.26,
+   "e": 68.78
+  },
+  {
+   "text": "c'est Ga\u00e9tan qui vient lui emprunter son seau d'eau ti\u00e8de,",
+   "s": 68.78,
+   "e": 71.18
+  },
+  {
+   "text": "et une cuill\u00e8re.",
+   "s": 71.7,
+   "e": 72.4
+  }
+ ]
+}

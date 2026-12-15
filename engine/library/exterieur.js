@@ -14,6 +14,7 @@
 // Styles : 'village' (place française : façades colorées, volets, auvents rayés, terrasse de café, fontaine, étals),
 //          'western' (rue en terre : façades en bois à fronton, porches, saloon, tonneaux, abreuvoir, cactus, mesas au loin),
 //          'port' (quai en pierre, maisons de port colorées, bateaux, caisses, cordages, bittes d'amarrage, eau),
+//          'noel' (marché de Noël enneigé : façades aux toits blancs, sapins, grand sapin illuminé, guirlandes ; sol 'neige'),
 //          'chateau' (cour de château : remparts de pierre, bannières, torches, puits, charrette, râteliers d'armes).
 // Place : centrée sur `at`, façades du fond en z = -9 (tournées vers +z), deux rangées de côté en x = ±13 ; la caméra regarde vers -z.
 // Options : seed, enseignes [textes en français, un par façade du fond], couleurs [couleurs des façades], sol ('paves' | 'terre' | 'pierre' | 'herbe').
@@ -35,6 +36,8 @@ export function buildExterieur(ctx, MK, o = {}) {
   const solT = cv(256, 256, (x, w, h) => {
     if (solK === 'paves') { x.fillStyle = '#7a6a5a'; x.fillRect(0, 0, w, h); for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) { x.fillStyle = pick(['#b8a48a', '#a8947a', '#c4b094', '#9c8a72']); x.beginPath(); x.ellipse(i * 32 + (j % 2) * 16 + 16, j * 32 + 16, 14, 13, 0, 0, 7); x.fill(); } }
     else if (solK === 'terre') { x.fillStyle = '#e4cc98'; x.fillRect(0, 0, w, h); for (let k = 0; k < 900; k++) { x.fillStyle = pick(['rgba(160,100,50,0.18)', 'rgba(240,200,140,0.25)', 'rgba(120,80,40,0.15)']); x.fillRect(r() * w, r() * h, 2 + r() * 6, 1 + r() * 3); } }
+    else if (solK === 'neige') { x.fillStyle = '#e6edf8'; x.fillRect(0, 0, w, h); for (let k = 0; k < 260; k++) { x.fillStyle = pick(['rgba(255,255,255,0.7)', 'rgba(150,170,210,0.22)', 'rgba(120,140,190,0.15)']); x.beginPath(); x.ellipse(r() * w, r() * h, 6 + r() * 22, 3 + r() * 9, 0, 0, 7); x.fill(); }
+      for (let k = 0; k < 40; k++) { x.fillStyle = 'rgba(150,120,100,0.2)'; x.fillRect(r() * w, r() * h, 4 + r() * 10, 2 + r() * 3); } }
     else if (solK === 'pierre') { x.fillStyle = '#6a6460'; x.fillRect(0, 0, w, h); for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { x.fillStyle = pick(['#a89e92', '#988e84', '#b4aa9c']); x.fillRect(i * 64 + (j % 2) * 32 + 3, j * 64 + 3, 58, 58); } }
     else { x.fillStyle = '#8cb85a'; x.fillRect(0, 0, w, h); for (let k = 0; k < 1200; k++) { x.fillStyle = pick(['rgba(60,110,40,0.25)', 'rgba(180,210,110,0.3)']); x.fillRect(r() * w, r() * h, 2, 4); } }
   });
@@ -149,6 +152,37 @@ const STYLES = {
       K.put('meubles/cactus_medium_B', -11.4, -6.6, { s: 1.4 }); K.put('meubles/cactus_medium_A', 11.4, -6.6, { s: 1.4 });
       K.bords(['donjon/barrel_small', 'cuisine/crate_tomatoes', 'donjon/box_small', 'cuisine/crate_carrots', 'meubles/cactus_medium_A']); K.lampadaire(-7.4, 4.6); K.lampadaire(7.6, 4.8);
       return { terrasse: [-5.2, 0, -4.2], fontaine: [6.0, 0, -3.4], marche: [3.0, 0, -4.8] };
+    },
+  },
+  noel: {   // marché de Noël : place enneigée, façades colorées aux toits blancs, sapins, grand sapin illuminé, guirlandes, tonneaux, caisses (Pourkoipa original)
+    sol: 'neige', mur: 'enduit', liseré: '#fff4e0', toitCol: '#f0f4fb', vitrines: true, auvents: false, jardinieres: false,
+    couleurs: ['#e8846a', '#f2c14e', '#8fd3c7', '#f4a6a0', '#a8c8f0', '#f6d8a8'], volets: ['#2f6f8f', '#c8463a', '#2c8c86'],
+    portes: ['#7a3a2a', '#2f4f7f', '#2c6a5a'], enseigneFond: '#fff4e0',
+    build(K, MK, o) {
+      const E = o.enseignes || ['BOULANGERIE', 'LIBRAIRIE', 'MAIRIE', 'FLEURISTE', 'CAFÉ'];
+      [-10.2, -5.1, 0, 5.1, 10.2].forEach((x, i) => K.facade(x, -9, 0, { w: 5.0, etages: i === 2 ? 3 : 2 + (i % 2), enseigne: E[i % E.length] }));
+      for (const [z, s] of [[-4.5, -1], [0.6, -1], [-4.5, 1], [0.6, 1]]) K.facade(s * 13, z, s * -90, { w: 5.0, etages: 2 });
+      // collines blanches au loin
+      for (let i = 0; i < 6; i++) K.add(new K.THREE.SphereGeometry(12 + K.r() * 6, 12, 8), K.M(i % 2 ? '#f2f6fc' : '#dfe8f6'), -62 + i * 25, -4, -48, K.g, { cast: false });
+      const fir = (x, z, sc = 1, bauble = true) => { const h = 2.4 * sc;
+        K.add(new K.THREE.CylinderGeometry(0.16 * sc, 0.2 * sc, 0.7 * sc, 7), K.M('#5a3a22'), x, 0.35 * sc, z, K.g);
+        for (let i = 0; i < 3; i++) { const rr = (1.25 - i * 0.32) * sc, y = (0.7 + i * 0.85) * sc;
+          K.add(new K.THREE.ConeGeometry(rr, 1.35 * sc, 9), K.M('#2f6a4a'), x, y + 0.65 * sc, z, K.g);
+          K.add(new K.THREE.ConeGeometry(rr * 0.78, 0.62 * sc, 9), K.M('#f4f8ff'), x, y + 1.0 * sc, z, K.g, { cast: false }); }
+        if (bauble) for (let i = 0; i < 7; i++) { const a = i * 2.4, y = (0.9 + (i % 4) * 0.55) * sc, rr = (1.0 - (i % 4) * 0.25) * sc * 0.7;
+          K.add(new K.THREE.SphereGeometry(0.1 * sc, 6, 5), new K.THREE.MeshBasicMaterial({ color: ['#e8483a', '#ffd23a', '#ffffff'][i % 3] }), x + Math.cos(a) * rr, y, z + Math.sin(a) * rr + 0.1 * sc, K.g, { cast: false }); } };
+      // le grand sapin illuminé au milieu du fond
+      fir(0, -6.6, 2.5); K.add(new K.THREE.OctahedronGeometry(0.4, 0), new K.THREE.MeshBasicMaterial({ color: '#ffe27a' }), 0, 8.7, -6.6, K.g, { cast: false });
+      for (const [x, z, sc] of [[-8.6, -6.4, 1.3], [8.8, -6.2, 1.5], [-12, -2, 1.6], [12.2, -1, 1.4], [-7.4, 5.4, 1.0], [7.8, 5.8, 1.1], [-10.6, 3.2, 1.2], [10.8, 3.8, 1.3]]) fir(x, z, sc);
+      // petits chalets au loin, de chaque côté du sapin
+      for (const x of [-5.4, -3.0, 3.0, 5.4]) { K.add(K.box(1.8, 1.0, 1.0), K.M('#a8683a'), x, 0.5, -5.2, K.g); K.add(K.box(2.1, 0.12, 1.5), K.M(x < 0 ? '#d8321f' : '#2f6f8f'), x, 2.0, -5.3, K.g); K.add(K.box(0.1, 1.0, 0.1), K.M('#6a4428'), x - 0.85, 1.5, -4.8, K.g); K.add(K.box(0.1, 1.0, 0.1), K.M('#6a4428'), x + 0.85, 1.5, -4.8, K.g);
+        K.put('donjon/barrel_small', x + 0.3, -4.6, { s: 0.6 }); K.add(K.box(2.1, 0.1, 1.5), K.M('#f4f8ff'), x, 2.1, -5.3, K.g, { cast: false }); }
+      for (const x of [-8.6, 8.6]) K.lampadaire(x, -4.2);
+      K.put('donjon/barrel_small', -2.6, -6.6, { s: 0.9 }); K.put('donjon/crates_stacked', 2.6, -6.9, { s: 0.7 }); K.put('donjon/barrel_large', -9.8, -6.6, { s: 0.6 }); K.put('donjon/box_small', 9.8, -6.6, { s: 0.8 });
+      const bulbs = (x0, x1, y, z, n = 18) => { for (let i = 0; i < n; i++) { const t = i / (n - 1), sag = -0.7 * Math.sin(Math.PI * t); K.add(new K.THREE.SphereGeometry(0.08, 6, 5), new K.THREE.MeshBasicMaterial({ color: ['#ffe08a', '#ffb060', '#fff2c0'][i % 3] }), x0 + (x1 - x0) * t, y + sag, z, K.g, { cast: false }); } };
+      bulbs(-9, 9, 5.4, -5.0, 30); bulbs(-9, 0, 4.4, -8.0, 16); bulbs(0, 9, 4.4, -8.0, 16);
+      K.bords(['donjon/barrel_small', 'cuisine/crate_potatoes', 'donjon/box_small', 'donjon/crates_stacked']);
+      return { sapin: [0, 0, -6.6], marche: [3.0, 0, -4.8] };
     },
   },
   western: {

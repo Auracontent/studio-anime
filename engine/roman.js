@@ -402,6 +402,15 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
       const path = [[hx + side * 30 * u, hy - 15 * u], [hx, hy - 15 * u], [hx - side * 12 * u, hy - 8 * u], [hx - side * 14 * u, hy], [hx - side * 12 * u, hy + 8 * u], [hx, hy + 15 * u], [hx + side * 30 * u, hy + 15 * u]];
       p.stroke(path, 15 * u, "#271925"); p.stroke(path, 9 * u, "#e23d32");
       for (const k of [-1, 1]) { const tip = [[hx + side * 20 * u, hy + k * 15 * u], [hx + side * 31 * u, hy + k * 15 * u]]; p.stroke(tip, 15 * u, "#271925"); p.stroke(tip, 9 * u, "#d8dee6"); } break; }
+    case "verre": { // verre de thé fumant avec sa cuillère (Pourkoipa original) : verre bleuté, thé ambré, cuillère argentée qui dépasse
+      p.poly([[hx - 13 * u, hy - 30 * u], [hx + 13 * u, hy - 30 * u], [hx + 10 * u, hy + 6 * u], [hx - 10 * u, hy + 6 * u]], "#d6ecf6", 2.4 * u);
+      p.poly([[hx - 12 * u, hy - 22 * u], [hx + 12 * u, hy - 22 * u], [hx + 10 * u, hy + 4 * u], [hx - 10 * u, hy + 4 * u]], "#e0902a", 0);
+      p.stroke([[hx + 2 * u, hy - 12 * u], [hx + 13 * u, hy - 52 * u]], 6 * u, "#271925"); p.stroke([[hx + 2 * u, hy - 12 * u], [hx + 13 * u, hy - 52 * u]], 3.2 * u, "#dfe4ea");
+      g.save(); g.globalAlpha = 0.6; p.stroke([[hx - 5 * u, hy - 36 * u], [hx - 2 * u, hy - 46 * u], [hx - 6 * u, hy - 54 * u]], 2 * u, "#ffffff"); g.restore(); break; }
+    case "megaphone": { // mégaphone rouge (Pourkoipa original) : cône évasé, bande blanche, poignée
+      p.poly([[hx - 8 * u, hy + 6 * u], [hx + 8 * u, hy + 6 * u], [hx + 26 * u, hy - 38 * u], [hx - 26 * u, hy - 38 * u]], "#d8321f", 2.6 * u);
+      p.poly([[hx - 15 * u, hy - 14 * u], [hx + 15 * u, hy - 14 * u], [hx + 19 * u, hy - 24 * u], [hx - 19 * u, hy - 24 * u]], "#fff4e0", 0);
+      p.ell(hx, hy - 38 * u, 26 * u, 6 * u, "#8a1a14", 2.2 * u); p.poly(rrect(hx - 5 * u, hy + 4 * u, hx + 5 * u, hy + 16 * u, 2 * u), "#271925", 0); break; }
     case "mug": { const r = rrect(hx - 12 * u, hy - 22 * u, hx + 12 * u, hy + 6 * u, 3 * u); p.poly(r, "#e8e2d6", 2.4 * u); p.arc(hx + side * 13 * u, hy - 8 * u, 6 * u, 7 * u, side > 0 ? 270 : 90, side > 0 ? 450 : 270, 2.4 * u);
       g.save(); g.globalAlpha = 0.6; p.stroke([[hx - 4 * u, hy - 28 * u], [hx - 1 * u, hy - 38 * u], [hx - 5 * u, hy - 46 * u]], 2 * u, "#ffffff"); g.restore(); break; }
     case "mugCold": { const r = rrect(hx - 12 * u, hy - 22 * u, hx + 12 * u, hy + 6 * u, 3 * u); p.poly(r, "#bcd0e6", 2.4 * u); p.arc(hx + side * 13 * u, hy - 8 * u, 6 * u, 7 * u, side > 0 ? 270 : 90, side > 0 ? 450 : 270, 2.4 * u); break; }   // mug de café froid (bleuté, sans vapeur)
@@ -811,6 +820,11 @@ export const romanFront = (p, key, opts = {}) => {
     const sp = curve([px, py], [px + sd * 18 * u, py - 40 * u], [px + sd * 46 * u, py - 62 * u]);
     const n = sp.length, outline = [...sp.map(([x, y], i) => [x - sd * 8 * u * Math.sin(Math.PI * i / (n - 1)), y - 4 * u * Math.sin(Math.PI * i / (n - 1))]), ...sp.slice().reverse().map(([x, y], j) => { const i = n - 1 - j; return [x + sd * 8 * u * Math.sin(Math.PI * i / (n - 1)), y + 4 * u * Math.sin(Math.PI * i / (n - 1))]; })];
     p.poly(outline, O.plume, 2.4 * u); p.stroke(sp, 1.6 * u, mix(O.plume, INK, 0.35));
+  }
+  if (O.spoons) { // cuillères plantées dans le bonnet (Pourkoipa original) : O.spoons = nombre ; manches en éventail, cuillère argentée au bout
+    const n = O.spoons;
+    for (let i = 0; i < n; i++) { const k = n === 1 ? 0 : (i / (n - 1)) * 2 - 1, bx = cx + k * 0.55 * H.a, by = hc - (1.35 - 0.2 * k * k) * H.b, tx = bx + k * 36 * u, ty = by - 78 * u;
+      p.stroke([[bx, by], [tx, ty]], 8 * u, INK); p.stroke([[bx, by], [tx, ty]], 4.2 * u, "#c9ced6"); p.ell(tx + k * 4 * u, ty - 9 * u, 9.5 * u, 13 * u, "#e4e8ee", 2.4 * u); }
   }
   if (O.glasses) { // lorgnons / round spectacles: two thin rings and a bridge
     const gy = hc - 2 * u, gx = cx + 6 * u * facing;
