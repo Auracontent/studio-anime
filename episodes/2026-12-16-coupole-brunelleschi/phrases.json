@@ -1,0 +1,351 @@
+{
+ "duration": 72.04,
+ "frames30": 2161,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.620292
+  ],
+  [
+   2.985583,
+   3.781583
+  ],
+  [
+   4.752542,
+   5.596667
+  ],
+  [
+   5.776583,
+   6.78475
+  ],
+  [
+   7.23625,
+   7.849417
+  ],
+  [
+   7.997083,
+   8.8675
+  ],
+  [
+   9.289708,
+   10.389708
+  ],
+  [
+   11.25075,
+   14.657458
+  ],
+  [
+   15.40425,
+   16.638208
+  ],
+  [
+   17.037292,
+   17.831208
+  ],
+  [
+   18.311583,
+   19.849375
+  ],
+  [
+   20.562792,
+   21.110167
+  ],
+  [
+   21.284583,
+   21.942167
+  ],
+  [
+   22.417583,
+   24.227208
+  ],
+  [
+   24.471625,
+   24.85575
+  ],
+  [
+   25.738042,
+   26.498417
+  ],
+  [
+   26.956125,
+   28.1535
+  ],
+  [
+   28.454958,
+   30.684125
+  ],
+  [
+   31.588167,
+   34.941375
+  ],
+  [
+   35.609708,
+   37.097583
+  ],
+  [
+   38.005458,
+   39.122833
+  ],
+  [
+   39.666375,
+   40.643583
+  ],
+  [
+   41.338125,
+   41.917417
+  ],
+  [
+   42.930292,
+   44.352417
+  ],
+  [
+   44.509,
+   46.229333
+  ],
+  [
+   46.947542,
+   47.282583
+  ],
+  [
+   47.568083,
+   47.889208
+  ],
+  [
+   48.0175,
+   48.355042
+  ],
+  [
+   48.47575,
+   49.514625
+  ],
+  [
+   49.695583,
+   50.599792
+  ],
+  [
+   51.178208,
+   53.564083
+  ],
+  [
+   54.262208,
+   55.968625
+  ],
+  [
+   56.553917,
+   57.525958
+  ],
+  [
+   57.927417,
+   58.666125
+  ],
+  [
+   59.62875,
+   62.705625
+  ],
+  [
+   63.631917,
+   65.328833
+  ],
+  [
+   65.771583,
+   67.914
+  ],
+  [
+   68.729458,
+   72.04
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cet homme veut poser un d\u00f4me g\u00e9ant dans le vide,",
+   "s": 0.0,
+   "e": 2.5
+  },
+  {
+   "text": "sans rien dessous.",
+   "s": 2.9,
+   "e": 3.8
+  },
+  {
+   "text": "\u00c0 Florence,",
+   "s": 4.72,
+   "e": 5.02
+  },
+  {
+   "text": "la cath\u00e9drale n'a pas de toit :",
+   "s": 5.7,
+   "e": 7.26
+  },
+  {
+   "text": "un trou de quarante-cinq m\u00e8tres,",
+   "s": 7.26,
+   "e": 8.9
+  },
+  {
+   "text": "ouvert depuis un si\u00e8cle.",
+   "s": 9.18,
+   "e": 10.32
+  },
+  {
+   "text": "Aucun \u00e9chafaudage ne tiendrait,",
+   "s": 11.2,
+   "e": 12.44
+  },
+  {
+   "text": "et il n'y a plus assez de bois en Toscane.",
+   "s": 12.76,
+   "e": 14.6
+  },
+  {
+   "text": "Les experts de la ville rigolent :",
+   "s": 15.38,
+   "e": 16.82
+  },
+  {
+   "text": "\u00ab B\u00e2tir en l'air ?",
+   "s": 16.82,
+   "e": 18.28
+  },
+  {
+   "text": "M\u00eame un oiseau fait un meilleur plafond !",
+   "s": 18.28,
+   "e": 20.12
+  },
+  {
+   "text": "\u00bb Lui commence quand m\u00eame,",
+   "s": 20.12,
+   "e": 21.82
+  },
+  {
+   "text": "et chaque brique est pos\u00e9e de travers,",
+   "s": 22.42,
+   "e": 24.04
+  },
+  {
+   "text": "en \u00e9pi.",
+   "s": 24.46,
+   "e": 25.4
+  },
+  {
+   "text": "Les murs montent,",
+   "s": 25.4,
+   "e": 26.54
+  },
+  {
+   "text": "et il invente une machine :",
+   "s": 26.76,
+   "e": 28.36
+  },
+  {
+   "text": "un seul attelage de b\u0153ufs l\u00e8ve les pierres \u00e0 cinquante m\u00e8tres.",
+   "s": 28.36,
+   "e": 30.8
+  },
+  {
+   "text": "Les experts parient que tout s'\u00e9croulera d\u00e8s que la courbe avancera au-dessus du vide.",
+   "s": 31.6,
+   "e": 34.86
+  },
+  {
+   "text": "Ils apportent des chaises pour regarder.",
+   "s": 35.58,
+   "e": 37.02
+  },
+  {
+   "text": "Les ouvriers grimpent,",
+   "s": 38.14,
+   "e": 39.16
+  },
+  {
+   "text": "la vo\u00fbte se penche,",
+   "s": 39.58,
+   "e": 40.62
+  },
+  {
+   "text": "et rien ne bouge.",
+   "s": 41.04,
+   "e": 41.9
+  },
+  {
+   "text": "Mais le chef de chantier a l'air inquiet :",
+   "s": 42.86,
+   "e": 44.76
+  },
+  {
+   "text": "il reste des millions de briques.",
+   "s": 44.76,
+   "e": 46.2
+  },
+  {
+   "text": "Regarde :",
+   "s": 47.42,
+   "e": 47.91
+  },
+  {
+   "text": "chaque anneau de briques fini se verrouille tout seul.",
+   "s": 47.86,
+   "e": 50.5
+  },
+  {
+   "text": "Les briques en \u00e9pi se coincent entre elles et ne glissent plus.",
+   "s": 51.16,
+   "e": 53.54
+  },
+  {
+   "text": "C'est comme une ronde d'enfants qui se tiennent par les bras :",
+   "s": 53.54,
+   "e": 56.52
+  },
+  {
+   "text": "le cercle ne tombe pas,",
+   "s": 56.52,
+   "e": 57.48
+  },
+  {
+   "text": "et il porte le suivant.",
+   "s": 57.8,
+   "e": 58.68
+  },
+  {
+   "text": "Anneau apr\u00e8s anneau,",
+   "s": 59.54,
+   "e": 60.56
+  },
+  {
+   "text": "le d\u00f4me tient donc sans rien dessous.",
+   "s": 60.88,
+   "e": 62.74
+  },
+  {
+   "text": "Seize ans plus tard,",
+   "s": 62.74,
+   "e": 64.28
+  },
+  {
+   "text": "le trou est ferm\u00e9,",
+   "s": 64.7,
+   "e": 65.34
+  },
+  {
+   "text": "et les parieurs d\u00e9filent sous la vo\u00fbte,",
+   "s": 65.74,
+   "e": 67.18
+  },
+  {
+   "text": "la t\u00eate en l'air.",
+   "s": 67.32,
+   "e": 68.093
+  },
+  {
+   "text": "Six cents ans apr\u00e8s,",
+   "s": 68.093,
+   "e": 69.42
+  },
+  {
+   "text": "c'est toujours le plus grand d\u00f4me de briques du monde.",
+   "s": 69.42,
+   "e": 71.9
+  }
+ ]
+}
