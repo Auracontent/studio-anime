@@ -39,7 +39,9 @@ except urllib.error.HTTPError as e:
     sys.exit(f"erreur {e.code} : {e.read().decode()[:800]}")
 pcm = base64.b64decode(res["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voicefix import clean_pcm   # the API appends provenance metadata (C2PA/SynthID) after the audio: it would play as end noise
+from voicefix import clean_pcm, unwrap_wav   # the API appends provenance metadata (C2PA/SynthID) after the audio: it would play as end noise
+pcm, rate = unwrap_wav(pcm)          # 16/12/2026: the API returns a full WAV; keep its data chunk only (no header, no C2PA chunk)
+if rate and rate != 24000: print(f"attention : voix à {rate} Hz, écrite à 24000 Hz")
 pcm, cut = clean_pcm(pcm, 24000)    # standard library only: this step runs on a bare runner (no numpy)
 if cut: print(f"{cut:.2f} s de métadonnées en fin de fichier remplacées par du silence")
 with wave.open(dst, "wb") as w:  # PCM 16 bits mono 24 kHz
