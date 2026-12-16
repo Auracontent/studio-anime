@@ -107,8 +107,10 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   Caméra **basse** (à hauteur d'épaules ou plus bas), plans larges et plans à deux ; angle penché (`dutch` 4-5°) sur la tension et les chutes ;
   secousse (`shake`) sur les chocs. `tools/camstats.mjs episodes/<slug>` mesure tout ça sans rendu (aussi lancé par `qa.py`) :
   ≥ 60 % d'images calmes, ≤ 15 % d'images rapides, ≤ 3 mouvements de plus d'une seconde, ≤ 2 coupes sèches.
-- **Durée** : **55 à 75 s** (≈ 165 à 225 mots ; médiane de la référence 64 s, fourchette 56-78 s). Une histoire riche peut aller jusqu'à
-  **90 s**, jamais plus : nos vidéos de plus de 1 min 30 font moins de vues que la médiane (boutons piétons, 123 s : 0,76×).
+- **Durée** : **40 à 58 s** (≈ 120 à 175 mots), **60 s au plus** sauf histoire exceptionnelle (70 s, jamais plus). Mesuré sur nos
+  50 vidéos jugées (`stats.md`, 16/12/2026) : médiane **1 822 vues sous 50 s** et **1 924 de 50 à 60 s**, contre **1 296 de 60 à 70 s**
+  et **1 134 au-delà de 70 s** ; notre meilleure (Foucault, 10 014 vues) dure 46 s. Les plus longues font moins de vues que la médiane
+  (boutons piétons, 123 s : 1,0×).
   La règle reste : **on s'arrête quand l'histoire est finie**, sans remplissage. 1080x1920, 30 i/s.
   Surveille le % regardé dans `stats.md` selon la durée et ajuste la fourchette si nos chiffres disent autre chose.
 - **Son** : **musique rapide et rythmée (110 à 130 BPM)**, jamais une nappe lente sous toute la vidéo ; elle peut ralentir ou se couper
@@ -324,6 +326,9 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    && (cd episodes/<slug> && python3 ../../tools/mix.py voice.wav music.wav sfx.wav)`.
 9. Écrire `episodes/<slug>/meta.json` : `{ "slug", "total": <images>, "title": "<titre court>", "youtube_title", "description", "hashtags", "tiktok" }`
    (titre ≤ 45 caractères, un seul mot en majuscules, description courte + « Pourkoipa ? 🤔 », hashtags #pourkoipa + 5-7 pertinents + #shorts),
+   **titre = le paradoxe ou l'action absurde avec son but**, dit comme un fait (« Ce boulet ne bouge pas… c'est la Terre qui tourne »,
+   « Il a fait X pour Y… »), jamais la formule « … tout le monde rit » / « … tout le quartier rit » (11 titres, médiane 1 199 vues, sous
+   la médiane de la chaîne) ni la même tournure que les 3 titres précédents,
    plus `"keywords"` : 8 à 12 mots-clés de recherche **en français**, ce que les gens tapent vraiment pour trouver ce sujet
    (le nom de la personne ou de l'objet, l'événement, la question : « pénicilline », « alexander fleming », « découverte de la pénicilline »,
    « invention par accident »), du plus précis au plus large. Jamais de mot-clé hors sujet ou en anglais pour attirer du volume.
@@ -374,6 +379,22 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
 6. **Le résultat (10 dernières secondes)** : on **voit** le résultat, et il **retombe sur le moqueur** (sa tête, son pari perdu, son silence).
    La dernière phrase est **la plus grosse révélation**, courte, et la vidéo s'arrête sur son dernier mot : **pas de morale après**.
    Elle peut rappeler l'objet de la première image (la boucle visuelle du moteur fait le reste).
+- **Ce qu'un Short à 1 M de vues fait en plus** (analysé image par image le 16/12/2026 : sous-marin coulé, 62 s, 3 personnages,
+  même famille de style que la nôtre ; on reprend la **logique**, jamais l'histoire ni les répliques) :
+  - **Le moqueur est dans le même pétrin que le héros** (enfermé, dans la même barque, sur le même chantier) : chacune de ses piques fait rire
+    **et** monter la peur, parce qu'il risque autant que lui. Quand l'histoire le permet, préfère-le au moqueur spectateur.
+  - **Chaque phrase des montées ajoute une menace qu'on voit** (l'eau aux genoux, puis le froid, puis le noir, puis l'eau à la poitrine, puis
+    les sauveteurs qui risquent de les écraser) : les « trois montées » sont un minimum, pas un compte ; jamais deux phrases de suite sans pire.
+  - **Le héros calme perd son calme une seule fois, juste avant l'explication** (« pour la première fois, il a l'air inquiet ») :
+    c'est le sommet de la tension, et l'explication tombe dessus.
+  - **L'humour noir arrive au pire moment**, en une réplique courte (« parfait, on se noiera reposés ») : c'est ce qui fait partager.
+  - **L'explication se dessine sur le décor** : flèches de force ou de pression animées sur l'objet (bleu = ce qui pousse, jaune = ce qui
+    résiste), et la comparaison du quotidien dans une bulle de pensée ; 8 à 10 s, pas plus.
+  - **Rythme** : un plan toutes les 2,5 à 3 s, aucun silence de plus d'un quart de seconde, voix et musique fortes (≈ −14 LUFS, déjà notre cible).
+  - **Titre** : l'action absurde avec « il » comme sujet, puis une promesse courte (« Il a fait X pour Y… »), et le **doublage automatique**
+    YouTube activé (Studio → Langues) pour toucher les autres langues.
+  - **Pas de redite** : une histoire déjà racontée ainsi par une chaîne qui fait ces vues ne passe pas le test « frais » ; prends une autre
+    histoire vraie de la même famille (« il a fait l'inverse de ce qu'il fallait, et la physique l'a sauvé »).
 - **Pas de tics d'une vidéo à l'autre** (constaté le 05/12/2026 : « ricane » dans 9 des 12 derniers scripts, « ne répond pas » dans 5,
   « il rit plus fort » dans 4, « Tu vois, » dans 11, toujours le même enchaînement « X ricane : « … ? » / Y ne répond pas / X rit plus fort ») :
   le spectateur qui voit deux vidéos entend la même mécanique et décroche. Les exemples de ce fichier montrent une **logique**, jamais des mots
@@ -390,8 +411,9 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   (médiane ~13), nombres écrits en lettres ; **pas de date ni de titre**, et **un seul nom propre de personne au plus** (« un ingénieur écossais »
   plutôt que nom + prénom + titre) ; si une date est utile, une seule, après l'accroche (« il y a deux cents ans »). Aucune phrase qui décrit
   ce qu'on voit déjà. Une exagération drôle par vidéo. Variante possible : « Imagine que tu… » (deuxième personne) pour un phénomène universel.
-- **Longueur** : 55 à 75 s, **165 à 225 mots** (notre voix lit ~3 mots/s, mesuré sur 28 épisodes). Une histoire avec beaucoup d'étapes vraies
-  peut aller jusqu'à 90 s (270 mots), jamais plus. Écris dans `NOTES.md` une ligne « Durée : <secondes visées> s, <mots> mots ».
+- **Longueur** : 40 à 58 s, **120 à 175 mots** (notre voix lit ~3 mots/s, mesuré sur 28 épisodes ; voir « Durée » : nos vidéos de
+  moins d'une minute font ~1,5 fois plus de vues). Coupe le décor et les montées qui ne font pas monter la peur, jamais l'accroche,
+  l'explication ou le résultat. Une histoire exceptionnelle peut aller jusqu'à 70 s (210 mots), jamais plus. Écris dans `NOTES.md` une ligne « Durée : <secondes visées> s, <mots> mots ».
 - **Faits vérifiés, deux sources** : pour une histoire vraie, chaque fait dit dans le script (nom, lieu, chiffre, ce qui s'est passé, l'explication)
   a **deux sources indépendantes** (encyclopédie, musée, université, journal sérieux, livre ; un blog qui en copie un autre compte pour une).
   `NOTES.md` contient un tableau `fait | vrai / contesté / légende | source 1 | source 2`. Un fait contesté devient la version prudente
