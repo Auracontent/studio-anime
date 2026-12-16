@@ -28,7 +28,7 @@ COMMENT = "👉 Une autre histoire de la série {name} : {title} https://youtube
 used = 0   # quota units (10 000 per day by default)
 
 def token():
-    cid, sec, rt = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    cid, sec, rt = ((os.environ.get(k) or "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))   # pasted secrets often carry a space or newline
     if not (cid and sec and rt): print("YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN missing: channel upkeep skipped."); sys.exit(0)
     body = urllib.parse.urlencode({"client_id": cid, "client_secret": sec, "refresh_token": rt, "grant_type": "refresh_token"}).encode()
     with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=body), timeout=60) as r: t = json.load(r)

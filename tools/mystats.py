@@ -44,7 +44,7 @@ for i in range(0, len(ids), 50):
 
 # ---------- private numbers (Analytics API, optional): retention and subscribers gained per video ----------
 ana = False
-cid, csec, rtok = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+cid, csec, rtok = ((os.environ.get(k) or "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))   # pasted secrets often carry a space or newline
 if cid and csec and rtok:
     try:
         body = urllib.parse.urlencode({"client_id": cid, "client_secret": csec, "refresh_token": rtok, "grant_type": "refresh_token"}).encode()
@@ -136,7 +136,7 @@ head = "| Vidéo | Format | Durée | Vues | × médiane | J'aime+comm. |" + (" %
 sep = "|" + "---|" * (head.count("|") - 1)
 L = [f"# Nos chiffres (@{OWN.lstrip('@')}) — {NOW.date().isoformat()}", "",
      f"{subs} abonnés, {len(vids)} vidéos, médiane {int(med)} vues (vidéos de plus de 48 h)." +
-     ("" if ana else " Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents)."), "",
+     ("" if ana else " Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents ou refusés par Google : voir le journal du lancement)."), "",
      "Classement " + ("par abonnés gagnés puis vues" if ana else "par vues") + " (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :", "",
      head, sep, *[row(v) for v in old]]
 if young: L += ["", "Trop récentes pour juger (moins de 48 h) :", "", *[f"- {v['title'][:70]} : {v['views']} vues en {v['age_h']} h" for v in young]]
