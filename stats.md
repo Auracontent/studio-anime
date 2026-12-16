@@ -1,12 +1,12 @@
-# Nos chiffres (@Pourkoipa) — 2026-12-15
+# Nos chiffres (@Pourkoipa) — 2026-12-16
 
-150 abonnés, 53 vidéos, médiane 1305 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
+151 abonnés, 54 vidéos, médiane 1304 vues (vidéos de plus de 48 h). Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents).
 
 Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :
 
 | Vidéo | Format | Durée | Vues | × médiane | J'aime+comm. | Diversité (NOTES.md) |
 |---|---|---|---|---|---|---|
-| Ce boulet ne bouge pas… c'est la Terre qui tourne 🌍 | Histoire vraie | 46 s | 10014 | 7.67× | 3.0 % | physique/science, 1851, français (Paris, Panthéon, Foucault). Différen |
+| Ce boulet ne bouge pas… c'est la Terre qui tourne 🌍 | Histoire vraie | 46 s | 10014 | 7.68× | 3.0 % | physique/science, 1851, français (Paris, Panthéon, Foucault). Différen |
 | Il remplit son sac de PIERRES… tout le monde rit 🎒 | Vie quotidienne | 67 s | 3998 | 3.06× | 0.7 % | vie quotidienne (chemin d'école puis sentier de colline en automne), é |
 | Tout le monde riait de son mur… jusqu'à la tempête 🧱 | Vie quotidienne | 61 s | 3893 | 2.98× | 1.3 % | vie quotidienne (chantier), émotion = patience / fierté face à la moqu |
 | Il saute à l'ENVERS… tout le monde rit 🤸 | Histoire vraie | 61 s | 3113 | 2.39× | 1.7 % | sport / physique, 1968, États-Unis (Oregon puis Mexico), universel. Di |
@@ -28,29 +28,30 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 | Il débranche sa pile… et le télégraphe MARCHE ☀️ | Histoire vraie | 70 s | 1458 | 1.12× | 2.5 % | science/histoire de la technique, 1859, États-Unis (Boston, Portland). |
 | Cet archet dessine dans le sable… sans le toucher 🎻 | Histoire vraie | 70 s | 1446 | 1.11× | 3.0 % | physique / acoustique + histoire des sciences, 1809-1816, français et  |
 | Cette armée de chars gonflables a trompé Hitler 🎈 | Histoire vraie | 67 s | 1377 | 1.06× | 4.4 % | guerre/tromperie, 1944-1945 (époque Seconde Guerre mondiale, pas la 14 |
-| Ce réservoir fuyait… alors ils l'ont REPEINT 🟤 | Histoire vraie | 68 s | 1347 | 1.03× | 2.5 % | catastrophe industrielle / ingénierie ratée, 1919, États-Unis (Boston) |
+| Ce réservoir fuyait… alors ils l'ont REPEINT 🟤 | Histoire vraie | 68 s | 1346 | 1.03× | 2.5 % | catastrophe industrielle / ingénierie ratée, 1919, États-Unis (Boston) |
 | Ils ont payé pour tuer les rats… il y en a eu PLUS 🐀 | Histoire vraie | 42 s | 1306 | 1.0× | 3.1 % | argent / incitations (catégorie jamais traitée), 1902, universel avec  |
 | Ce phare a vu plus loin avec MOINS de verre 💡 | Histoire vraie | 58 s | 1305 | 1.0× | 2.8 % | ingénierie/optique + mer, 1823, français (invention + lieu) ; diffère  |
+| Il visse une TIGE de fer sur son toit… tout le quartier veut | Histoire vraie | 69 s | 1304 | 1.0× | 2.6 % | science / droit (procès), 1783, France (Saint-Omer, Artois), français  |
 | Ce bouton piéton ne fait RIEN… et tu appuies quand même 🚦 | Histoire vraie | 123 s | 1303 | 1.0× | 3.1 % | psychologie / urbanisme (illusion de contrôle), sujet imposé, universe |
 | Deux boules, un seul poids : ta main te ment 🤯 | Histoire vraie | 46 s | 1301 | 1.0× | 3.3 % | psychologie / perception, 1891 (Nancy), **universel** avec chercheur f |
 | Tout Paris a prêté de l'argent à un coffre vide 🔒 | Histoire vraie | 50 s | 1292 | 0.99× | 2.3 % |  |
-| Il visse une TIGE de fer sur son toit… tout le quartier veut | Histoire vraie | 69 s | 1289 | 0.99× | 2.6 % | science / droit (procès), 1783, France (Saint-Omer, Artois), français  |
 | Pourquoi HUIT hommes tirent comme quatre 🪢 | Histoire vraie | 61 s | 1288 | 0.99× | 2.6 % | psychologie, fin XIXe / 1913 puis années 1970, universel avec un cherc |
 | Cet aimant tombe au ralenti… et rien ne le touche 🧲 | Histoire vraie | 59 s | 1279 | 0.98× | 3.4 % | physique (électromagnétisme), 1855, français (Foucault, Paris), famill |
 | Elle arrose son fort de neige… tout le monde rit ⛄ | Vie quotidienne | 63 s | 1199 | 0.92× | 1.4 % | vie quotidienne (jardin enneigé / rue de quartier, plein hiver), émoti |
-| Ils traversent l'océan sur des TRONCS… les experts rient 🌊 | Histoire vraie | 66 s | 1191 | 0.91× | 1.8 % | exploration / mer, 1947, Pérou -> Pacifique -> Polynésie, universel. D |
+| Ils traversent l'océan sur des TRONCS… les experts rient 🌊 | Histoire vraie | 66 s | 1193 | 0.91× | 1.8 % | exploration / mer, 1947, Pérou -> Pacifique -> Polynésie, universel. D |
 | Elle prend la voiture de son mari en CACHETTE 🚗 | Histoire vraie | 69 s | 1187 | 0.91× | 2.9 % | transport / invention, 1888, Allemagne (Mannheim -> Pforzheim), univer |
 | Il rit de ses disques dans l'arbre… puis plus de CERISES 🍒 | Vie quotidienne | 73 s | 1180 | 0.9× | 2.5 % | vie quotidienne, été (verger et chemin de village), émotion = fierté t |
+| Elle a dessiné le fond de l'OCÉAN… sans y aller 🌊 | Histoire vraie | 72 s | 1140 | 0.87× | 3.0 % | science / géologie, années 1950, États-Unis (New York, labo Lamont) pu |
 | Ce ballon tord l'eau du robinet… sans la toucher 🎈 | Histoire vraie | 76 s | 1134 | 0.87× | 2.5 % | physique (électricité statique), XVIIIe (1746), français (cour, Paris) |
 | Cette MONTRE a sauvé des milliers de marins ⌚ | Histoire vraie | 71 s | 1129 | 0.87× | 2.3 % | navigation / horlogerie (transport-mer), XVIIIe, Angleterre. Différent |
 | Ce carnet est encore DANGEREUX… après cent ans 📓 | Histoire vraie | 70 s | 1119 | 0.86× | 2.8 % | science/histoire des sciences (radioactivité), 1898-1904 puis aujourd' |
 | Cet empereur a taxé les TOILETTES 🪙 | Histoire vraie | 70 s | 1113 | 0.85× | 3.0 % | argent / impôt (catégorie rare chez nous), Antiquité romaine, Rome. Di |
 | L'armée a perdu contre des OISEAUX 🦤 | Histoire vraie | 65 s | 1103 | 0.85× | 2.4 % | guerre/animaux, 1932, Australie, ton drôle. Différent des 3 derniers ( |
 | Il a gagné le MARATHON olympique… en voiture 🚗 | Histoire vraie | 70 s | 1092 | 0.84× | 2.3 % | sport / triche, 1904, États-Unis (Saint-Louis), universel. Différent d |
-| Il met un pot de terre au FRIGO… tout l'immeuble rit 🌷 | Vie quotidienne | 65 s | 1082 | 0.83× | 2.0 % | vie quotidienne (cour d'immeuble, balcon, cuisine ; automne -> hiver - |
+| Il met un pot de terre au FRIGO… tout l'immeuble rit 🌷 | Vie quotidienne | 65 s | 1083 | 0.83× | 2.0 % | vie quotidienne (cour d'immeuble, balcon, cuisine ; automne -> hiver - |
 | Cet immeuble n'a pas d'appartements… il respire 🏢 | Histoire vraie | 61 s | 1080 | 0.83× | 3.0 % | urbanisme / ingénierie souterraine, début des années 1980, français (P |
-| Ce facteur n'a pas SONNÉ… tout l'immeuble s'est moqué 📬 | Vie quotidienne | 82 s | 1059 | 0.81× | 2.6 % | émotion = gentillesse invisible / patience ; lieu = cage d'escalier d' |
-| Elle emballe sa casserole dans des COUVERTURES… tout le refu | Vie quotidienne | 72 s | 1057 | 0.81× | 2.0 % | vie quotidienne, refuge de montagne au soir, froid, émotion = calme /  |
+| Ce facteur n'a pas SONNÉ… tout l'immeuble s'est moqué 📬 | Vie quotidienne | 82 s | 1063 | 0.81× | 2.6 % | émotion = gentillesse invisible / patience ; lieu = cage d'escalier d' |
+| Elle emballe sa casserole dans des COUVERTURES… tout le refu | Vie quotidienne | 72 s | 1062 | 0.81× | 2.0 % | vie quotidienne, refuge de montagne au soir, froid, émotion = calme /  |
 | Le patron était malade… elle a fait le pain pour tout le vil | Vie quotidienne | 64 s | 1053 | 0.81× | 2.8 % | vie quotidienne (boulangerie, de la nuit à l'aube), émotion = confianc |
 | Ils se moquaient de sa TARTE à l'envers… 🥧 | Vie quotidienne | 71 s | 1052 | 0.81× | 1.8 % | vie quotidienne (halle de marché couverte, hiver), émotion = confiance |
 | Elle pose douze BOLS d'eau… tout le monde rit 🍅 | Vie quotidienne | 65 s | 1014 | 0.78× | 2.5 % | vie quotidienne (jardin partagé, abri de jardin, fin d'automne), émoti |
@@ -58,11 +59,11 @@ Classement par vues (le haut = ce qu'il faut refaire, sous un autre angle ; le b
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Il se moque de ses CUILLÈRES… puis ses verres explosent 🥄 : 1155 vues en 4.2 h
-- Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 : 769 vues en 10.0 h
-- Elle pose son carrelage de TRAVERS… tout le monde rit 🔧 : 1069 vues en 28.2 h
-- Elle a dessiné le fond de l'OCÉAN… sans y aller 🌊 : 1128 vues en 34.0 h
+- Il peint des YEUX sur ses vaches… et les lions renoncent 🦁 : 0 vues en 1.0 h
+- Il se moque de ses CUILLÈRES… puis ses verres explosent 🥄 : 1899 vues en 19.2 h
+- Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 : 1111 vues en 25.0 h
+- Elle pose son carrelage de TRAVERS… tout le monde rit 🔧 : 1087 vues en 43.2 h
 
-**Histoire vraie** : 32 vidéos, médiane 1304 vues
+**Histoire vraie** : 33 vidéos, médiane 1304 vues
 
 **Vie quotidienne** : 17 vidéos, médiane 1562 vues
