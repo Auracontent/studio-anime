@@ -44,12 +44,24 @@ for i in range(0, len(ids), 50):
 
 # ---------- private numbers (Analytics API, optional): retention and subscribers gained per video ----------
 ana = False
+ana_err = "secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents ou refusés par Google : voir le journal du lancement"
 cid, csec, rtok = ((os.environ.get(k) or "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))   # pasted secrets often carry a space or newline
 if cid and csec and rtok:
     try:
         body = urllib.parse.urlencode({"client_id": cid, "client_secret": csec, "refresh_token": rtok, "grant_type": "refresh_token"}).encode()
         with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=body), timeout=60) as r: at = json.load(r)["access_token"]
-        url = "https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode({"ids": "channel==MINE", "startDate": "2020-01-01", "endDate": NOW.date().isoformat(),
+        # The refresh token belongs to ONE channel of the Google account (brand accounts): if it is not ours, "channel==MINE"
+        # silently returns another channel's numbers (FR 100 %, no ages, none of our videos). Check, then ask for our channel only.
+        try:
+            req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {at}"})
+            with urllib.request.urlopen(req, timeout=60) as r: mine = (json.load(r).get("items") or [{}])[0]
+        except Exception as e:
+            mine = {}; print(f"could not check which channel the token belongs to ({e})")
+        if mine and mine.get("id") != ch["id"]:
+            ana_err = (f"le jeton YouTube (YT_REFRESH_TOKEN) est celui de la chaîne « {mine.get('snippet', {}).get('title', '?')} », "
+                       f"pas de {ch['snippet']['title']} : refais-le avec tools/yt_oauth.py en choisissant la chaîne {ch['snippet']['title']}")
+            raise RuntimeError(ana_err)
+        url = "https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode({"ids": f"channel=={ch['id']}", "startDate": "2020-01-01", "endDate": NOW.date().isoformat(),
               "metrics": "views,averageViewDuration,averageViewPercentage,subscribersGained", "dimensions": "video", "sort": "-views", "maxResults": 200})
         with urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": f"Bearer {at}"}), timeout=60) as r: rep = json.load(r)
         cols = [c["name"] for c in rep.get("columnHeaders", [])]
@@ -59,13 +71,14 @@ if cid and csec and rtok:
             if a: v.update(avg_pct=round(a["averageViewPercentage"], 1), avg_s=round(a["averageViewDuration"]), subs=int(a["subscribersGained"]))
         ana = True
     except Exception as e:   # never block the idea generator on analytics
+        ana_err = str(e) if isinstance(e, RuntimeError) else ana_err
         print(f"Analytics API unavailable ({e}): public numbers only")
 
 # ---------- audience (Analytics API, optional): who watches, from where, how they find us, where they drop off ----------
 aud = []
 if ana:
     def report(**q):
-        q = {"ids": "channel==MINE", "startDate": (NOW - datetime.timedelta(days=28)).date().isoformat(), "endDate": NOW.date().isoformat(), **q}
+        q = {"ids": f"channel=={ch['id']}", "startDate": (NOW - datetime.timedelta(days=28)).date().isoformat(), "endDate": NOW.date().isoformat(), **q}
         req = urllib.request.Request("https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode(q), headers={"Authorization": f"Bearer {at}"})
         with urllib.request.urlopen(req, timeout=60) as r: rep = json.load(r)
         return [c["name"] for c in rep.get("columnHeaders", [])], rep.get("rows", [])
@@ -136,7 +149,7 @@ head = "| Vidéo | Format | Durée | Vues | × médiane | J'aime+comm. |" + (" %
 sep = "|" + "---|" * (head.count("|") - 1)
 L = [f"# Nos chiffres (@{OWN.lstrip('@')}) — {NOW.date().isoformat()}", "",
      f"{subs} abonnés, {len(vids)} vidéos, médiane {int(med)} vues (vidéos de plus de 48 h)." +
-     ("" if ana else " Rétention et abonnés par vidéo indisponibles (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN absents ou refusés par Google : voir le journal du lancement)."), "",
+     ("" if ana else f" Rétention et abonnés par vidéo indisponibles ({ana_err})."), "",
      "Classement " + ("par abonnés gagnés puis vues" if ana else "par vues") + " (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :", "",
      head, sep, *[row(v) for v in old]]
 if young: L += ["", "Trop récentes pour juger (moins de 48 h) :", "", *[f"- {v['title'][:70]} : {v['views']} vues en {v['age_h']} h" for v in young]]
