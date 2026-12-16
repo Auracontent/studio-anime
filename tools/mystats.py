@@ -56,7 +56,8 @@ if cid and csec and rtok:
             req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {at}"})
             with urllib.request.urlopen(req, timeout=60) as r: mine = (json.load(r).get("items") or [{}])[0]
         except Exception as e:
-            mine = {}; print(f"could not check which channel the token belongs to ({e})")
+            detail = e.read().decode(errors="ignore")[:300] if hasattr(e, "read") else ""
+            mine = {}; print(f"could not check which channel the token belongs to ({e}) {detail}")
         if mine and mine.get("id") != ch["id"]:
             ana_err = (f"le jeton YouTube (YT_REFRESH_TOKEN) est celui de la chaîne « {mine.get('snippet', {}).get('title', '?')} », "
                        f"pas de {ch['snippet']['title']} : refais-le avec tools/yt_oauth.py en choisissant la chaîne {ch['snippet']['title']}")
@@ -72,7 +73,8 @@ if cid and csec and rtok:
         ana = True
     except Exception as e:   # never block the idea generator on analytics
         ana_err = str(e) if isinstance(e, RuntimeError) else ana_err
-        print(f"Analytics API unavailable ({e}): public numbers only")
+        detail = e.read().decode(errors="ignore")[:300] if hasattr(e, "read") else ""
+        print(f"Analytics API unavailable ({e}): public numbers only {detail}")
 
 # ---------- audience (Analytics API, optional): who watches, from where, how they find us, where they drop off ----------
 aud = []
