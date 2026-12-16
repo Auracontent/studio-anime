@@ -1,0 +1,350 @@
+{
+ "duration": 64.49,
+ "frames30": 1935,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.94175
+  ],
+  [
+   3.783667,
+   6.148958
+  ],
+  [
+   6.280292,
+   8.26875
+  ],
+  [
+   8.941625,
+   9.774875
+  ],
+  [
+   10.114375,
+   11.183792
+  ],
+  [
+   12.049,
+   14.031125
+  ],
+  [
+   14.571417,
+   15.674958
+  ],
+  [
+   16.5615,
+   18.049833
+  ],
+  [
+   18.202958,
+   19.865917
+  ],
+  [
+   20.7875,
+   22.682583
+  ],
+  [
+   23.482542,
+   26.111917
+  ],
+  [
+   26.897417,
+   27.860417
+  ],
+  [
+   28.077167,
+   29.547708
+  ],
+  [
+   29.784792,
+   31.026208
+  ],
+  [
+   32.000958,
+   32.9245
+  ],
+  [
+   33.052625,
+   34.31175
+  ],
+  [
+   34.96775,
+   36.606
+  ],
+  [
+   36.955667,
+   38.025833
+  ],
+  [
+   38.883583,
+   40.284458
+  ],
+  [
+   40.700542,
+   41.583625
+  ],
+  [
+   41.766792,
+   42.127917
+  ],
+  [
+   42.248833,
+   42.894042
+  ],
+  [
+   43.55675,
+   45.694417
+  ],
+  [
+   46.047875,
+   46.683792
+  ],
+  [
+   47.38525,
+   49.946333
+  ],
+  [
+   50.881042,
+   52.017
+  ],
+  [
+   52.499583,
+   53.187417
+  ],
+  [
+   53.957458,
+   55.168
+  ],
+  [
+   55.333292,
+   56.333375
+  ],
+  [
+   56.751875,
+   57.219417
+  ],
+  [
+   57.423042,
+   58.42425
+  ],
+  [
+   59.309042,
+   59.975708
+  ],
+  [
+   60.826958,
+   62.380542
+  ],
+  [
+   62.743417,
+   64.349542
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce pilote penche son avion de ligne de travers,",
+   "s": 0.0,
+   "e": 1.86
+  },
+  {
+   "text": "moteurs \u00e9teints.",
+   "s": 1.86,
+   "e": 3.72
+  },
+  {
+   "text": "\u00c0 douze mille m\u00e8tres,",
+   "s": 3.72,
+   "e": 4.6
+  },
+  {
+   "text": "un Boeing flambant neuf tombe en panne s\u00e8che,",
+   "s": 4.7,
+   "e": 6.78
+  },
+  {
+   "text": "avec soixante-neuf personnes \u00e0 bord.",
+   "s": 6.78,
+   "e": 8.16
+  },
+  {
+   "text": "Les alarmes hurlent,",
+   "s": 8.92,
+   "e": 10.02
+  },
+  {
+   "text": "puis les deux moteurs s'arr\u00eatent.",
+   "s": 10.02,
+   "e": 11.96
+  },
+  {
+   "text": "Le carburant a \u00e9t\u00e9 compt\u00e9 en livres au lieu de kilos :",
+   "s": 11.96,
+   "e": 14.48
+  },
+  {
+   "text": "il en restait \u00e0 peine la moiti\u00e9.",
+   "s": 14.48,
+   "e": 15.62
+  },
+  {
+   "text": "Sans moteur,",
+   "s": 16.5,
+   "e": 17.0
+  },
+  {
+   "text": "les \u00e9crans s'\u00e9teignent,",
+   "s": 17.1,
+   "e": 17.9
+  },
+  {
+   "text": "et il ne reste que quelques cadrans de secours.",
+   "s": 17.9,
+   "e": 19.84
+  },
+  {
+   "text": "L'a\u00e9roport de Winnipeg est beaucoup trop loin.",
+   "s": 19.84,
+   "e": 22.66
+  },
+  {
+   "text": "Le copilote se souvient d'une ancienne base militaire,",
+   "s": 23.4,
+   "e": 25.28
+  },
+  {
+   "text": "\u00e0 Gimli.",
+   "s": 25.68,
+   "e": 26.1
+  },
+  {
+   "text": "Sauf que,",
+   "s": 26.78,
+   "e": 27.26
+  },
+  {
+   "text": "ce jour-l\u00e0,",
+   "s": 27.34,
+   "e": 28.08
+  },
+  {
+   "text": "sa piste sert de circuit de course,",
+   "s": 28.08,
+   "e": 29.42
+  },
+  {
+   "text": "et elle est pleine de familles en f\u00eate.",
+   "s": 29.42,
+   "e": 31.9
+  },
+  {
+   "text": "Le commandant arrive trop haut,",
+   "s": 31.9,
+   "e": 32.94
+  },
+  {
+   "text": "sans moteur pour remettre les gaz.",
+   "s": 33.08,
+   "e": 34.2
+  },
+  {
+   "text": "Alors il fait ce qu'il fait pour son loisir :",
+   "s": 34.84,
+   "e": 36.9
+  },
+  {
+   "text": "il pilote des planeurs.",
+   "s": 36.9,
+   "e": 37.9
+  },
+  {
+   "text": "Le truc,",
+   "s": 38.82,
+   "e": 39.14
+  },
+  {
+   "text": "c'est qu'il croise les commandes :",
+   "s": 39.14,
+   "e": 40.68
+  },
+  {
+   "text": "le nez part d'un c\u00f4t\u00e9,",
+   "s": 40.68,
+   "e": 41.4
+  },
+  {
+   "text": "l'avion avance de l'autre.",
+   "s": 41.4,
+   "e": 43.16
+  },
+  {
+   "text": "C'est comme sortir la main \u00e0 plat par la fen\u00eatre d'une voiture :",
+   "s": 43.16,
+   "e": 45.89
+  },
+  {
+   "text": "l'air la freine.",
+   "s": 45.89,
+   "e": 46.64
+  },
+  {
+   "text": "L\u00e0,",
+   "s": 47.28,
+   "e": 47.6
+  },
+  {
+   "text": "l'avion perd de la hauteur sans prendre de vitesse.",
+   "s": 47.6,
+   "e": 49.76
+  },
+  {
+   "text": "Au dernier moment,",
+   "s": 50.7,
+   "e": 51.38
+  },
+  {
+   "text": "il redresse,",
+   "s": 51.56,
+   "e": 51.92
+  },
+  {
+   "text": "et les roues touchent.",
+   "s": 52.42,
+   "e": 53.18
+  },
+  {
+   "text": "Le train avant s'\u00e9crase,",
+   "s": 53.78,
+   "e": 55.16
+  },
+  {
+   "text": "l'avion frotte la piste,",
+   "s": 55.16,
+   "e": 56.32
+  },
+  {
+   "text": "et s'arr\u00eate \u00e0 quelques m\u00e8tres des familles.",
+   "s": 56.32,
+   "e": 58.5
+  },
+  {
+   "text": "Personne n'est mort.",
+   "s": 59.16,
+   "e": 59.88
+  },
+  {
+   "text": "R\u00e9par\u00e9,",
+   "s": 60.8,
+   "e": 61.24
+  },
+  {
+   "text": "il a encore vol\u00e9 vingt-cinq ans,",
+   "s": 61.32,
+   "e": 62.4
+  },
+  {
+   "text": "sous le surnom de planeur de Gimli.",
+   "s": 62.62,
+   "e": 64.34
+  }
+ ]
+}
