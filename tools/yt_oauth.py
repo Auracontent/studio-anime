@@ -27,4 +27,10 @@ if "error" in got: sys.exit("Refusé : " + got["error"])
 body = urllib.parse.urlencode({"code": got["code"], "client_id": CID, "client_secret": SEC, "redirect_uri": REDIR, "grant_type": "authorization_code"}).encode()
 with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=body), timeout=60) as r: tok = json.load(r)
 if "refresh_token" not in tok: sys.exit("Pas de refresh token reçu : " + json.dumps(tok))
+try:   # which channel did you pick? (a Google account can own several: the token only works for the one chosen here)
+    req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {tok['access_token']}"})
+    with urllib.request.urlopen(req, timeout=60) as r: ch = (json.load(r).get("items") or [{}])[0]
+    print(f"\nChaîne de ce jeton : « {ch.get('snippet', {}).get('title', '?')} » ({ch.get('id', '?')}). Si ce n'est pas la bonne, relance et choisis l'autre chaîne.")
+except Exception as e:
+    print(f"\n(Impossible de vérifier la chaîne : {e})")
 print("\nYT_REFRESH_TOKEN =\n" + tok["refresh_token"] + "\n\nAjoute-le dans GitHub : Settings > Secrets and variables > Actions > New repository secret.")
