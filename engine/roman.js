@@ -501,6 +501,15 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
       p.stroke([[hx - 12 * u, hy - 36 * u], [hx, hy - 50 * u], [hx + 12 * u, hy - 36 * u]], 2.6 * u); p.poly(rrect(hx - 15 * u, hy - 38 * u, hx + 15 * u, hy - 32 * u, 2 * u), "#2f3440", 2 * u);
       p.poly([[hx - 13 * u, hy - 32 * u], [hx + 13 * u, hy - 32 * u], [hx + 16 * u, hy + 4 * u], [hx - 16 * u, hy + 4 * u]], "#ffe27a", 2.4 * u); p.ell(hx, hy - 12 * u, 6 * u, 10 * u, "#fff8d0", 0);
       p.poly(rrect(hx - 18 * u, hy + 2 * u, hx + 18 * u, hy + 12 * u, 2 * u), "#2f3440", 2 * u); break; }
+    case "ecrin": case "ecrinF": { // écrin à bijou (Pourkoipa original) : boîte de velours rouge ; "ecrin" ouvert avec un collier en or, "ecrinF" fermé
+      const open = kind === "ecrin", bx0 = hx - 17 * u, bx1 = hx + 17 * u;
+      p.poly(rrect(bx0, hy - 18 * u, bx1, hy + 4 * u, 3 * u), "#a8182c", 2.6 * u);
+      if (open) { p.poly([[bx0 + 1 * u, hy - 18 * u], [bx1 - 1 * u, hy - 18 * u], [bx1 - 5 * u, hy - 40 * u], [bx0 + 5 * u, hy - 40 * u]], "#7a1020", 2.4 * u);
+        p.poly(rrect(bx0 + 4 * u, hy - 15 * u, bx1 - 4 * u, hy - 5 * u, 2 * u), "#f4e6c8", 1.6 * u);
+        p.stroke(ellPts(hx, hy - 12 * u, 11 * u, 7 * u, 0, 360, 0, 28), 3.2 * u, "#f2c230"); p.ell(hx, hy - 5 * u, 3.6 * u, 3.6 * u, "#6ad0ff", 1.6 * u);
+        for (const [dx, dy] of [[-17, -46], [18, -40], [4, -52]]) { p.stroke([[hx + dx * u - 4 * u, hy + dy * u], [hx + dx * u + 4 * u, hy + dy * u]], 2 * u, "#fff6c0"); p.stroke([[hx + dx * u, hy + dy * u - 4 * u], [hx + dx * u, hy + dy * u + 4 * u]], 2 * u, "#fff6c0"); } }
+      else { p.poly(rrect(bx0, hy - 28 * u, bx1, hy - 14 * u, 4 * u), "#c4203a", 2.6 * u); p.ell(hx, hy - 14 * u, 3.4 * u, 3.4 * u, "#f2c230", 1.6 * u); }
+      break; }
     case "scissors": { p.stroke([[hx - 10 * u, hy - 34 * u], [hx + 4 * u, hy - 2 * u]], 4 * u, "#c9ced6"); p.stroke([[hx + 10 * u, hy - 34 * u], [hx - 4 * u, hy - 2 * u]], 4 * u, "#aab2bc"); p.ell(hx - 6 * u, hy + 2 * u, 7 * u, 7 * u, "#d23a32", 2.4 * u); p.ell(hx + 6 * u, hy + 2 * u, 7 * u, 7 * u, "#d23a32", 2.4 * u); break; }
     case "tails": { for (const k of [-1, 0, 1]) p.stroke([[hx + k * 7 * u, hy - 14 * u], [hx + k * 11 * u, hy + 6 * u], [hx + k * 5 * u, hy + 26 * u], [hx + k * 12 * u, hy + 40 * u]], 3.6 * u, k ? "#c9a8a4" : "#b08a88"); p.stroke([[hx - 12 * u, hy - 15 * u], [hx + 12 * u, hy - 15 * u]], 4.5 * u, "#8a5a34"); break; }
     case "brick": { p.poly(rrect(hx - 26 * u, hy - 20 * u, hx + 26 * u, hy + 8 * u, 3 * u), "#c8573a", 2.6 * u); p.stroke([[hx - 20 * u, hy - 14 * u], [hx + 14 * u, hy - 14 * u]], 2 * u, "#e08a62"); p.dot(hx - 12 * u, hy - 4 * u, 2 * u, "#8a3a22"); p.dot(hx + 8 * u, hy - 2 * u, 2 * u, "#8a3a22"); break; }   // brique

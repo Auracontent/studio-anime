@@ -1,0 +1,423 @@
+{
+ "duration": 69.83,
+ "frames30": 2095,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.759625
+  ],
+  [
+   3.460333,
+   4.310833
+  ],
+  [
+   4.957708,
+   5.459958
+  ],
+  [
+   5.735583,
+   7.59075
+  ],
+  [
+   8.536042,
+   11.025083
+  ],
+  [
+   11.390917,
+   12.497708
+  ],
+  [
+   13.060583,
+   14.96475
+  ],
+  [
+   15.199042,
+   16.515
+  ],
+  [
+   17.195167,
+   18.374125
+  ],
+  [
+   18.848708,
+   19.946125
+  ],
+  [
+   20.471792,
+   21.264333
+  ],
+  [
+   21.59325,
+   22.127917
+  ],
+  [
+   23.056833,
+   24.090083
+  ],
+  [
+   24.4295,
+   25.510208
+  ],
+  [
+   26.146167,
+   28.979667
+  ],
+  [
+   29.114917,
+   30.172875
+  ],
+  [
+   30.765833,
+   31.993375
+  ],
+  [
+   32.154333,
+   32.815125
+  ],
+  [
+   33.347208,
+   34.32775
+  ],
+  [
+   34.696833,
+   36.414125
+  ],
+  [
+   37.02,
+   37.259167
+  ],
+  [
+   37.405125,
+   37.786875
+  ],
+  [
+   38.059542,
+   38.586708
+  ],
+  [
+   38.711292,
+   40.018292
+  ],
+  [
+   40.382958,
+   41.459083
+  ],
+  [
+   42.045667,
+   43.871667
+  ],
+  [
+   44.204,
+   44.918667
+  ],
+  [
+   45.588875,
+   46.873083
+  ],
+  [
+   47.268708,
+   47.950875
+  ],
+  [
+   48.377125,
+   49.265792
+  ],
+  [
+   49.849875,
+   51.490458
+  ],
+  [
+   51.984833,
+   52.980958
+  ],
+  [
+   53.593292,
+   54.356875
+  ],
+  [
+   54.653583,
+   55.386167
+  ],
+  [
+   55.657333,
+   56.359125
+  ],
+  [
+   56.514292,
+   57.184167
+  ],
+  [
+   57.828583,
+   58.321292
+  ],
+  [
+   58.690417,
+   60.3135
+  ],
+  [
+   61.222208,
+   62.315542
+  ],
+  [
+   62.569417,
+   63.146708
+  ],
+  [
+   63.740167,
+   63.848625
+  ],
+  [
+   63.984458,
+   64.429792
+  ],
+  [
+   64.70625,
+   65.340167
+  ],
+  [
+   65.732375,
+   66.804625
+  ],
+  [
+   67.330667,
+   68.3315
+  ],
+  [
+   69.012333,
+   69.83
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on emballe le cadeau de sa grand-m\u00e8re dans du vieux papier journal.",
+   "s": 0.0,
+   "e": 2.56
+  },
+  {
+   "text": "Sacha a quatorze ans,",
+   "s": 3.42,
+   "e": 4.3
+  },
+  {
+   "text": "et dimanche,",
+   "s": 4.9,
+   "e": 5.38
+  },
+  {
+   "text": "toute la famille f\u00eate les quatre-vingts ans de Mamie.",
+   "s": 5.72,
+   "e": 7.6
+  },
+  {
+   "text": "Au grenier,",
+   "s": 8.42,
+   "e": 8.94
+  },
+  {
+   "text": "il d\u00e9coupe un petit carr\u00e9 dans un journal jauni,",
+   "s": 9.3,
+   "e": 11.32
+  },
+  {
+   "text": "et il le glisse dans sa poche.",
+   "s": 11.32,
+   "e": 12.46
+  },
+  {
+   "text": "Son cousin Basile arrive avec un paquet immense,",
+   "s": 13.06,
+   "e": 14.7
+  },
+  {
+   "text": "papier dor\u00e9,",
+   "s": 15.12,
+   "e": 15.66
+  },
+  {
+   "text": "gros n\u0153ud rouge.",
+   "s": 15.66,
+   "e": 16.42
+  },
+  {
+   "text": "Il pointe le journal du doigt :",
+   "s": 17.08,
+   "e": 18.59
+  },
+  {
+   "text": "\u00ab Du papier poubelle ?",
+   "s": 18.59,
+   "e": 20.38
+  },
+  {
+   "text": "Mamie va tout jeter,",
+   "s": 20.38,
+   "e": 21.2
+  },
+  {
+   "text": "cadeau compris !",
+   "s": 21.58,
+   "e": 22.51
+  },
+  {
+   "text": "\u00bb Sacha serre sa ficelle,",
+   "s": 22.51,
+   "e": 24.06
+  },
+  {
+   "text": "et il fait un n\u0153ud bien droit.",
+   "s": 24.42,
+   "e": 25.48
+  },
+  {
+   "text": "Basile photographie le paquet pour toute la famille,",
+   "s": 26.44,
+   "e": 28.14
+  },
+  {
+   "text": "et il l'appelle Monsieur Recyclage.",
+   "s": 28.38,
+   "e": 30.1
+  },
+  {
+   "text": "Il installe une chaise au premier rang,",
+   "s": 30.66,
+   "e": 32.0
+  },
+  {
+   "text": "pour ne rien rater.",
+   "s": 32.0,
+   "e": 32.74
+  },
+  {
+   "text": "Puis il passe en premier,",
+   "s": 33.4,
+   "e": 34.28
+  },
+  {
+   "text": "et il annonce un collier en or devant tout le salon.",
+   "s": 34.72,
+   "e": 36.36
+  },
+  {
+   "text": "Le truc,",
+   "s": 37.26,
+   "e": 37.7
+  },
+  {
+   "text": "c'est qu'on ne garde pas un cadeau pour sa couleur,",
+   "s": 37.7,
+   "e": 39.84
+  },
+  {
+   "text": "mais pour ce qu'il r\u00e9veille.",
+   "s": 40.3,
+   "e": 41.38
+  },
+  {
+   "text": "Comme un vieux ticket de cin\u00e9ma au fond d'un manteau :",
+   "s": 41.88,
+   "e": 44.24
+  },
+  {
+   "text": "tout revient d'un coup.",
+   "s": 44.24,
+   "e": 44.92
+  },
+  {
+   "text": "Mamie ouvre le dor\u00e9,",
+   "s": 45.86,
+   "e": 46.86
+  },
+  {
+   "text": "sourit poliment,",
+   "s": 47.3,
+   "e": 47.86
+  },
+  {
+   "text": "et le pose \u00e0 c\u00f4t\u00e9 d'elle.",
+   "s": 48.4,
+   "e": 49.88
+  },
+  {
+   "text": "Puis elle d\u00e9fait la ficelle de Sacha,",
+   "s": 49.88,
+   "e": 51.48
+  },
+  {
+   "text": "et lisse le papier jauni.",
+   "s": 51.96,
+   "e": 53.48
+  },
+  {
+   "text": "Sur la une,",
+   "s": 53.48,
+   "e": 54.22
+  },
+  {
+   "text": "une fille en maillot,",
+   "s": 54.62,
+   "e": 55.38
+  },
+  {
+   "text": "un v\u00e9lo rouge,",
+   "s": 55.38,
+   "e": 56.28
+  },
+  {
+   "text": "les bras en l'air.",
+   "s": 56.54,
+   "e": 57.44
+  },
+  {
+   "text": "C'est elle,",
+   "s": 57.44,
+   "e": 58.24
+  },
+  {
+   "text": "le jour de la grande course du village.",
+   "s": 58.68,
+   "e": 60.16
+  },
+  {
+   "text": "Basile regarde son \u00e9crin,",
+   "s": 61.08,
+   "e": 62.5
+  },
+  {
+   "text": "rest\u00e9 ferm\u00e9.",
+   "s": 62.5,
+   "e": 63.9
+  },
+  {
+   "text": "Dans la bo\u00eete,",
+   "s": 63.9,
+   "e": 64.44
+  },
+  {
+   "text": "un cadre attend,",
+   "s": 64.72,
+   "e": 65.28
+  },
+  {
+   "text": "avec le petit carr\u00e9 d\u00e9coup\u00e9 :",
+   "s": 65.7,
+   "e": 67.32
+  },
+  {
+   "text": "un seul mot,",
+   "s": 67.32,
+   "e": 67.88
+  },
+  {
+   "text": "en gros,",
+   "s": 67.88,
+   "e": 68.26
+  },
+  {
+   "text": "CHAMPIONNE.",
+   "s": 69.0,
+   "e": 69.7
+  }
+ ]
+}
