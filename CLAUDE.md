@@ -374,6 +374,22 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
 6. **Le résultat (10 dernières secondes)** : on **voit** le résultat, et il **retombe sur le moqueur** (sa tête, son pari perdu, son silence).
    La dernière phrase est **la plus grosse révélation**, courte, et la vidéo s'arrête sur son dernier mot : **pas de morale après**.
    Elle peut rappeler l'objet de la première image (la boucle visuelle du moteur fait le reste).
+- **Ce qu'un Short à 1 M de vues fait en plus** (analysé image par image le 16/12/2026 : sous-marin coulé, 62 s, 3 personnages,
+  même famille de style que la nôtre ; on reprend la **logique**, jamais l'histoire ni les répliques) :
+  - **Le moqueur est dans le même pétrin que le héros** (enfermé, dans la même barque, sur le même chantier) : chacune de ses piques fait rire
+    **et** monter la peur, parce qu'il risque autant que lui. Quand l'histoire le permet, préfère-le au moqueur spectateur.
+  - **Chaque phrase des montées ajoute une menace qu'on voit** (l'eau aux genoux, puis le froid, puis le noir, puis l'eau à la poitrine, puis
+    les sauveteurs qui risquent de les écraser) : les « trois montées » sont un minimum, pas un compte ; jamais deux phrases de suite sans pire.
+  - **Le héros calme perd son calme une seule fois, juste avant l'explication** (« pour la première fois, il a l'air inquiet ») :
+    c'est le sommet de la tension, et l'explication tombe dessus.
+  - **L'humour noir arrive au pire moment**, en une réplique courte (« parfait, on se noiera reposés ») : c'est ce qui fait partager.
+  - **L'explication se dessine sur le décor** : flèches de force ou de pression animées sur l'objet (bleu = ce qui pousse, jaune = ce qui
+    résiste), et la comparaison du quotidien dans une bulle de pensée ; 8 à 10 s, pas plus.
+  - **Rythme** : un plan toutes les 2,5 à 3 s, aucun silence de plus d'un quart de seconde, voix et musique fortes (≈ −14 LUFS, déjà notre cible).
+  - **Titre** : l'action absurde avec « il » comme sujet, puis une promesse courte (« Il a fait X pour Y… »), et le **doublage automatique**
+    YouTube activé (Studio → Langues) pour toucher les autres langues.
+  - **Pas de redite** : une histoire déjà racontée ainsi par une chaîne qui fait ces vues ne passe pas le test « frais » ; prends une autre
+    histoire vraie de la même famille (« il a fait l'inverse de ce qu'il fallait, et la physique l'a sauvé »).
 - **Pas de tics d'une vidéo à l'autre** (constaté le 05/12/2026 : « ricane » dans 9 des 12 derniers scripts, « ne répond pas » dans 5,
   « il rit plus fort » dans 4, « Tu vois, » dans 11, toujours le même enchaînement « X ricane : « … ? » / Y ne répond pas / X rit plus fort ») :
   le spectateur qui voit deux vidéos entend la même mécanique et décroche. Les exemples de ce fichier montrent une **logique**, jamais des mots
