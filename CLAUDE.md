@@ -313,6 +313,22 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    (utilise `holdL` / `holdR`) ; un personnage qui entre dans une pièce ou un véhicule et disparaît (il reste visible à la fenêtre
    ou à la porte) ; un objet de l'histoire mal dessiné (une boîte plate à la place d'une vraie horloge) : l'objet clé a un vrai dessin. Vérifie aussi l'**attitude** : aucun visage neutre qui dure, au moins un plan qui montre tout l'espace (`crane` ou coupe),
    au moins deux contre-plongées, un objet flou au premier plan sur l'objet de l'histoire.
+   **Leçons de Gimli (16/12/2026, planche de la vidéo finie : accroche et carte bonnes, mais l'explication et l'atterrissage illisibles)** :
+   - **Ce que la voix nomme se voit, sur sa phrase** : lis la planche avec ses sous-titres ; si la voix dit « des familles », il y a des
+     familles reconnaissables dans le cadre à ce moment-là (pas une piste vide avec un abri) ; « la main par la fenêtre » = une vraie main
+     qui sort d'une vraie fenêtre de voiture. Un nom dit sans image = un plan à refaire.
+   - **La comparaison du quotidien est dessinée pour être reconnue en une seconde** : l'objet entier (voiture, main, soupe, verre) en plan
+     moyen, de face ou de profil, avec les flèches de force ; jamais des aplats de couleur, un détail coupé ou un fond uni qui ne disent rien.
+   - **Le moment fort est montré en entier, en 3 à 4 plans** (pour un atterrissage : les roues touchent, le train casse et le nez racle avec des
+     étincelles, l'avion s'arrête devant les gens, le visage du héros) : c'est la promesse du titre, il ne se résume jamais en un plan flou.
+   - **Pas de plan « technique » sans personnage ni action** : cockpit vide, volant ou cadran en très gros plan, panneau en filé, ciel vide,
+     queue d'avion coupée. Un cadran ou un écran n'apparaît que tenu, regardé ou commenté par un personnage dans le même cadre.
+   - **Le décor dit où l'on est** : vu d'avion, un paysage (champs, routes, lacs, nuages), jamais le sol en damier orange de la scène.
+   - **Le héros change de visage sur chaque mot fort** (choc sur l'alarme, concentration sur le geste, soulagement au résultat) ;
+     un pilote blasé de la première à la dernière image est un visage neutre qui dure.
+   - **Le plant est un vrai fait vérifié** : un objet ajouté pour l'occasion (une maquette sur le tableau de bord) est une invention ;
+     sans vrai détail qui se prête au jeu, montre le fait autrement (bulle de pensée sur la phrase qui le dit) et écris « Plant : aucun ».
+   - **Titre ≤ 45 caractères**, compté avec les espaces et l'emoji, avant de commiter `meta.json`.
    Puis **`python3 tools/decor_qa.py /tmp/stills`** : chaque image hors cible (une seule couleur, zones vides ou floues, pas assez de détails,
    trop de vert, couleurs ternes) se corrige dans le décor ou le cadrage (section « Décors remplis ») ; 75 % des images au moins doivent être OK.
    Recommencer jusqu'à ce que la planche soit propre. La planche `stills.jpg` est commitée.
