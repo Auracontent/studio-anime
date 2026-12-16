@@ -70,7 +70,13 @@ def episodes():
 def main():
     global AT
     AT = token()
-    ch = call("GET", "channels", {"part": "contentDetails,brandingSettings", "mine": "true"})["items"][0]
+    ch = call("GET", "channels", {"part": "snippet,contentDetails,brandingSettings", "mine": "true"})["items"][0]
+    # the refresh token belongs to ONE channel of the Google account: never touch another channel's playlists or page
+    own = json.load(open(os.path.join(ROOT, "tendances.json"), encoding="utf-8")).get("own", "@Pourkoipa") if os.path.exists(os.path.join(ROOT, "tendances.json")) else "@Pourkoipa"
+    want = call("GET", "channels", {"part": "id", **({"forHandle": own} if own.startswith("@") else {"id": own})}).get("items") or []
+    if want and want[0]["id"] != ch["id"]:
+        print(f"YT_REFRESH_TOKEN belongs to the channel « {ch['snippet']['title']} », not {own}: nothing changed. "
+              "Make a new token with tools/yt_oauth.py and pick the right channel."); sys.exit(0)
     ids = [x["contentDetails"]["videoId"] for x in pages("playlistItems", {"part": "contentDetails", "playlistId": ch["contentDetails"]["relatedPlaylists"]["uploads"]})]
     vids = []
     for i in range(0, len(ids), 50):
