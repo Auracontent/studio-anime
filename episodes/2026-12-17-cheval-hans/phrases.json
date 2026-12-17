@@ -1,0 +1,384 @@
+{
+ "duration": 63.3,
+ "frames30": 1899,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.66175
+  ],
+  [
+   2.973542,
+   3.79
+  ],
+  [
+   4.309583,
+   4.9765
+  ],
+  [
+   5.352792,
+   7.160667
+  ],
+  [
+   7.307708,
+   8.318083
+  ],
+  [
+   8.931375,
+   9.468542
+  ],
+  [
+   10.093417,
+   11.534292
+  ],
+  [
+   11.8785,
+   12.623708
+  ],
+  [
+   13.341083,
+   14.503792
+  ],
+  [
+   14.625333,
+   14.738167
+  ],
+  [
+   15.028292,
+   16.3665
+  ],
+  [
+   17.020208,
+   17.974792
+  ],
+  [
+   18.398583,
+   18.900417
+  ],
+  [
+   19.171375,
+   19.58075
+  ],
+  [
+   19.88775,
+   20.77225
+  ],
+  [
+   21.361875,
+   21.584125
+  ],
+  [
+   22.235,
+   23.887625
+  ],
+  [
+   24.484292,
+   25.4175
+  ],
+  [
+   26.087708,
+   26.873458
+  ],
+  [
+   27.37,
+   27.948375
+  ],
+  [
+   28.562333,
+   29.482667
+  ],
+  [
+   29.935208,
+   30.762583
+  ],
+  [
+   31.615625,
+   32.867958
+  ],
+  [
+   33.045542,
+   33.895375
+  ],
+  [
+   34.4795,
+   35.520708
+  ],
+  [
+   35.804458,
+   36.877792
+  ],
+  [
+   37.491208,
+   37.7185
+  ],
+  [
+   38.169708,
+   39.228917
+  ],
+  [
+   39.991625,
+   40.985125
+  ],
+  [
+   41.130833,
+   41.248667
+  ],
+  [
+   41.558792,
+   42.53675
+  ],
+  [
+   43.071542,
+   44.375
+  ],
+  [
+   44.573375,
+   45.293333
+  ],
+  [
+   45.849792,
+   46.366667
+  ],
+  [
+   47.068333,
+   47.646667
+  ],
+  [
+   47.772,
+   47.879167
+  ],
+  [
+   48.125625,
+   49.669792
+  ],
+  [
+   50.190542,
+   50.686333
+  ],
+  [
+   51.474917,
+   52.549792
+  ],
+  [
+   52.97375,
+   54.185917
+  ],
+  [
+   54.988667,
+   56.927167
+  ],
+  [
+   57.173333,
+   58.472792
+  ],
+  [
+   59.145,
+   60.034917
+  ],
+  [
+   60.541333,
+   61.6105
+  ],
+  [
+   61.832042,
+   63.3
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce cheval r\u00e9sout des multiplications en frappant du sabot,",
+   "s": 0.0,
+   "e": 2.64
+  },
+  {
+   "text": "devant une foule.",
+   "s": 2.88,
+   "e": 3.7
+  },
+  {
+   "text": "Il vit \u00e0 Berlin,",
+   "s": 4.28,
+   "e": 4.8
+  },
+  {
+   "text": "il appartient \u00e0 un vieux professeur de maths,",
+   "s": 5.4,
+   "e": 6.94
+  },
+  {
+   "text": "et il s'appelle Hans.",
+   "s": 6.94,
+   "e": 8.1
+  },
+  {
+   "text": "Trois fois sept ?",
+   "s": 8.88,
+   "e": 10.06
+  },
+  {
+   "text": "Le cheval frappe vingt et un coups,",
+   "s": 10.06,
+   "e": 11.82
+  },
+  {
+   "text": "puis s'arr\u00eate pile.",
+   "s": 11.82,
+   "e": 12.54
+  },
+  {
+   "text": "Un savant parie sa montre :",
+   "s": 13.36,
+   "e": 14.68
+  },
+  {
+   "text": "\u00ab Je trouve le truc avant ce soir.",
+   "s": 14.68,
+   "e": 16.28
+  },
+  {
+   "text": "\u00bb Alors les savants fouillent tout :",
+   "s": 16.28,
+   "e": 18.21
+  },
+  {
+   "text": "l'\u00e9table,",
+   "s": 18.21,
+   "e": 18.46
+  },
+  {
+   "text": "les harnais,",
+   "s": 18.46,
+   "e": 19.88
+  },
+  {
+   "text": "les poches du professeur.",
+   "s": 19.88,
+   "e": 20.78
+  },
+  {
+   "text": "Rien.",
+   "s": 21.28,
+   "e": 21.54
+  },
+  {
+   "text": "Ils laissent des inconnus poser les questions.",
+   "s": 22.38,
+   "e": 23.82
+  },
+  {
+   "text": "Hans r\u00e9pond quand m\u00eame.",
+   "s": 24.4,
+   "e": 25.32
+  },
+  {
+   "text": "Leur rapport tombe :",
+   "s": 26.06,
+   "e": 27.32
+  },
+  {
+   "text": "aucune ruse.",
+   "s": 27.32,
+   "e": 27.9
+  },
+  {
+   "text": "Le savant ne rit plus,",
+   "s": 28.4,
+   "e": 29.44
+  },
+  {
+   "text": "il fronce les sourcils.",
+   "s": 29.44,
+   "e": 31.84
+  },
+  {
+   "text": "Un jeune psychologue change une seule chose :",
+   "s": 31.84,
+   "e": 34.4
+  },
+  {
+   "text": "celui qui pose la question ne conna\u00eet pas la r\u00e9ponse.",
+   "s": 34.4,
+   "e": 36.68
+  },
+  {
+   "text": "Et l\u00e0,",
+   "s": 37.46,
+   "e": 37.68
+  },
+  {
+   "text": "Hans tape n'importe quoi.",
+   "s": 38.2,
+   "e": 39.18
+  },
+  {
+   "text": "Hans ne sait pas compter.",
+   "s": 39.86,
+   "e": 40.96
+  },
+  {
+   "text": "Il regarde ton visage.",
+   "s": 41.5,
+   "e": 42.46
+  },
+  {
+   "text": "Quand il approche du bon chiffre,",
+   "s": 43.12,
+   "e": 44.16
+  },
+  {
+   "text": "tu te penches un peu,",
+   "s": 44.6,
+   "e": 45.24
+  },
+  {
+   "text": "sans le savoir.",
+   "s": 45.76,
+   "e": 46.22
+  },
+  {
+   "text": "Quand il l'atteint,",
+   "s": 47.02,
+   "e": 48.08
+  },
+  {
+   "text": "ta t\u00eate fait un minuscule sursaut,",
+   "s": 48.08,
+   "e": 49.68
+  },
+  {
+   "text": "et il s'arr\u00eate.",
+   "s": 49.68,
+   "e": 50.96
+  },
+  {
+   "text": "C'est comme au jeu du chaud et froid :",
+   "s": 50.96,
+   "e": 52.94
+  },
+  {
+   "text": "tu devines tout \u00e0 la t\u00eate de l'autre.",
+   "s": 52.94,
+   "e": 55.14
+  },
+  {
+   "text": "Le professeur n'a jamais voulu le croire.",
+   "s": 55.14,
+   "e": 56.7
+  },
+  {
+   "text": "Mais le psychologue a tout montr\u00e9.",
+   "s": 56.7,
+   "e": 58.48
+  },
+  {
+   "text": "Pendant que le savant riait,",
+   "s": 59.1,
+   "e": 60.34
+  },
+  {
+   "text": "c'\u00e9tait sa propre t\u00eate qui soufflait les r\u00e9ponses au cheval.",
+   "s": 60.34,
+   "e": 63.18
+  }
+ ]
+}
