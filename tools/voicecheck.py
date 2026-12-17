@@ -34,7 +34,8 @@ def check(voice, script_text):
     sm = difflib.SequenceMatcher(None, H, S, autojunk=False)
     extra = sum((i2 - i1) - (j2 - j1) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag in ('delete', 'replace') and (i2 - i1) > (j2 - j1))
     lead = next((b.a - b.b for b in sm.get_matching_blocks() if b.size >= 3), 0)  # extra words heard before the script really starts (misheard script words don't count)
-    leak = any(k in H[:40] for k in ('narrateur', 'consigne', 'exactement', 'professoral', 'professorale', 'dynamique'))
+    leak = any(k in H[:40] for k in ('narrateur', 'consigne', 'exactement', 'professoral', 'professorale', 'dynamique',
+                                     'transcript', 'director', 'directors', 'storyteller', 'narrator'))  # mots de la consigne anglaise
     print(f'entendu ({len(H)} mots) : « {heard.strip()[:160]}… »')
     print(f'script : {len(S)} mots · mots en trop : {extra} · mots avant le début du script : {lead}')
     bad = leak or lead > 3 or extra > max(8, 0.12 * len(S)) or not head_ok

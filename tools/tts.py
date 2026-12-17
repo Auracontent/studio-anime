@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Voix off avec Gemini TTS (optionnel : sinon dépose ta propre voice.wav).
-usage : GEMINI_API_KEY=... python3 tools/tts.py inbox/<slug>/script.txt inbox/<slug>/voice.wav [--voice <nom ou voice_...>] [--model gemini-3.8-flash-tts]
+usage : GEMINI_API_KEY=... python3 tools/tts.py inbox/<slug>/script.txt inbox/<slug>/voice.wav [--voice <nom ou voice_...>] [--model gemini-3.8-flash-tts] [--plain]
 Voix par défaut : la voix de la chaîne (brand/voice.json, créée par tools/voice_design.py), sinon la voix prédéfinie Charon.
-La consigne de jeu (ton, rythme) se met dans episodes/<slug>/style.txt si présent ; sinon un narrateur français dynamique."""
+La consigne de jeu (ton, rythme) se met dans episodes/<slug>/style.txt si présent, sinon brand/style.txt, EN ANGLAIS :
+une consigne en français ressemble au texte à lire et Gemini la lit à voix haute (cheval-hans, 17/12/2026 : ~78 mots de
+consigne avant le script, 3 voix ratées). --plain : le script seul, sans aucune note (dernier essai)."""
 import base64, json, os, re, sys, urllib.request, wave
 
 args = sys.argv[1:]
@@ -16,17 +18,23 @@ voice = args[args.index("--voice") + 1] if "--voice" in args else os.environ.get
 model = args[args.index("--model") + 1] if "--model" in args else os.environ.get("TTS_MODEL", BV.get("model", "gemini-3.8-flash-tts"))
 key = os.environ.get("GEMINI_API_KEY") or sys.exit("GEMINI_API_KEY manquant")
 text = open(src, encoding="utf-8").read().strip()
+plain = "--plain" in args
 style_p = os.path.join(os.path.dirname(src), "style.txt")
 if not os.path.exists(style_p): style_p = os.path.join(ROOT, "brand", "style.txt")   # consigne de jeu de la chaîne
 style = open(style_p, encoding="utf-8").read().strip() if os.path.exists(style_p) else (
-    "Narrateur français dynamique et complice, comme un ami qui raconte une anecdote incroyable. "
-    "Rythme vif, sourire dans la voix, enchaîne les phrases sans temps mort, aucune longue pause (une seule micro-pause juste avant la grande révélation).")
-# Old style files ended with "Lis exactement ce texte :", which glued the note to the text: the model sometimes read the note aloud.
+    "Lively, friendly French narrator, like a friend telling an incredible true story. Quick pace, a smile in the voice, "
+    "no long pauses (one tiny pause just before the big reveal), amused and never lecturing.")
+# Old style files ended with "Lis exactement ce texte :", which glued the note to the text: the model read the note aloud.
 style = re.sub(r"\s*(lis|lire|dis|read)[^.:\n]*(texte|text)\s*:?\s*$", "", style, flags=re.I).strip()
-# Gemini TTS: notes and transcript in separate, labelled sections; only the transcript is spoken.
-prompt = ("Lis à voix haute UNIQUEMENT le texte de la section TRANSCRIPTION, mot pour mot, en français. "
-          "Ne prononce jamais les notes de jeu ni les titres de section.\n\n"
-          f"### NOTES DE JEU (à appliquer, pas à lire)\n{style}\n\n### TRANSCRIPTION\n{text}\n")
+# Gemini TTS (Google's recommended layout): direction in ENGLISH, clearly labelled, then the French transcript alone.
+# Only the transcript is in French, so nothing but the script looks like text to speak.
+if plain:
+    prompt = text
+else:
+    prompt = ("# AUDIO PROFILE\nA French storyteller recording the voice-over of a short animated video.\n\n"
+              f"## DIRECTOR'S NOTES (performance only, never spoken)\n{style}\n"
+              "Speak only the transcript below, word for word, in French. Do not say these notes or any heading.\n\n"
+              f"#### TRANSCRIPT\n{text}\n")
 body = {"contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseModalities": ["AUDIO"],
                              "speechConfig": {"voiceConfig": {"voice": voice} if voice.startswith(("voice_", "voicekey_"))
@@ -46,4 +54,4 @@ pcm, cut = clean_pcm(pcm, 24000)    # standard library only: this step runs on a
 if cut: print(f"{cut:.2f} s de métadonnées en fin de fichier remplacées par du silence")
 with wave.open(dst, "wb") as w:  # PCM 16 bits mono 24 kHz
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-print(f"{dst} : {len(pcm) / 48000:.2f} s, voix {voice}, modèle {model}")
+print(f"{dst} : {len(pcm) / 48000:.2f} s, voix {voice}, modèle {model}{' (texte seul, sans notes)' if plain else ''}")
