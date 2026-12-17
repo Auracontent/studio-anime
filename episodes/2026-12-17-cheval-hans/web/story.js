@@ -51,39 +51,39 @@ const C = (look, d, yaw = 0, up = 0, fov = 40, extra = {}) => { const a = (yaw *
 const PLANT = frameOn(S0, { headW: 0.38, yaw: -12, low: 6 });
 const CAMS = [
   { f: 0, ...C([0.8, 1.2, -3.4], 3.4, 8, -0.4) },                                  // accroche : le sabot qui frappe, le cheval remplit le cadre
-  { f: 80, ...C([0.7, 1.5, -3.8], 7.2, -6, -0.3, 44), move: 14 },                     // devant une foule
+  { f: 80, ...C([0.7, 1.5, -3.8], 7.2, -6, -0.3, 44), move: 8 },                     // devant une foule
   { f: 128, ...C([-1.0, 1.8, -3.0], 10.0, 12, -0.2, 50), move: 18 },                   // Berlin : toute la cour
   { f: 162, ...C([-0.2, 1.8, -2.8], 5.8, -8, -0.4, 40), move: 12 },                   // le vieux professeur et Hans
-  { f: 208, ...C([1.0, 1.85, -3.4], 3.7, -10, 0.1), move: 14 },                        // Hans, tête en gros plan
-  { f: 266, ...C([-1.5, 1.7, -3.2], 6.0, 6, -0.3, 40), move: 14 },                    // trois fois sept : le tableau
-  { f: 302, ...C([0.35, 1.3, -3.4], 5.4, 4, -0.3, 42), move: 14, punch: [304] },        // les coups, le compteur
+  { f: 208, ...C([1.0, 1.85, -3.4], 3.7, -10, 0.1), move: 8 },                        // Hans, tête en gros plan
+  { f: 266, ...C([-1.5, 1.7, -3.2], 6.0, 6, -0.3, 40), move: 8 },                    // trois fois sept : le tableau
+  { f: 302, ...C([0.35, 1.3, -3.4], 5.4, 4, -0.3, 42), move: 8, punch: [304] },        // les coups, le compteur
   { f: 345, ...PLANT, move: 9 },                                                      // le savant se penche, sa tête sursaute
-  { f: 401, ...frameOn(SAV(401), { headW: 0.42, yaw: 14, low: 8 }), move: 14 },        // il parie sa montre
+  { f: 401, ...frameOn(SAV(401), { headW: 0.42, yaw: 14, low: 8 }), move: 8 },        // il parie sa montre
   { f: 440, ...frameOn(SAV(440), { headW: 0.6, yaw: 8, low: 4, frameY: 0.42 }), move: 9, punch: [446] },
-  { f: 488, ...C([1.6, 1.4, -3.0], 6.4, 6, -0.3, 44), move: 14 },                     // les savants fouillent
-  { f: 546, ...C([7.4, 1.4, -2.0], 4.8, -34, -0.2, 42), move: 14 },                   // l'étable
-  { f: 566, ...C([1.5, 1.8, -3.0], 4.2, -4, -0.1), move: 14 },                        // les harnais
-  { f: 598, ...frameTwo(P, SAV(610), { headW: 0.22, yaw: 8, low: 6 }), move: 14 },    // les poches du professeur
-  { f: 636, ...frameOn(SAV(640), { headW: 0.4, yaw: 10, low: 4 }), move: 14 },         // rien
-  { f: 671, ...C([3.0, 1.5, -3.0], 6.4, -4, -0.3, 42), move: 14 },                    // des inconnus
-  { f: 732, ...C([1.4, 1.7, -3.2], 4.8, 0, -0.2), move: 14 },                         // Hans répond quand même
-  { f: 782, ...frameOn(SAV(790), { headW: 0.34, yaw: 10, low: 6 }), move: 14 },       // le rapport tombe
-  { f: 852, ...frameOn(SAV(860), { headW: 0.52, yaw: -6, low: 4, frameY: 0.42 }), move: 14 },   // il fronce les sourcils
+  { f: 488, ...C([1.6, 1.4, -3.0], 6.4, 6, -0.3, 44), move: 8 },                     // les savants fouillent
+  { f: 546, ...C([7.4, 1.4, -2.0], 4.8, -34, -0.2, 42), move: 8 },                   // l'étable
+  { f: 566, ...C([1.5, 1.8, -3.0], 4.2, -4, -0.1), move: 8 },                        // les harnais
+  { f: 598, ...frameTwo(P, SAV(610), { headW: 0.22, yaw: 8, low: 6 }), move: 8 },    // les poches du professeur
+  { f: 636, ...frameOn(SAV(640), { headW: 0.4, yaw: 10, low: 4 }), move: 8 },         // rien
+  { f: 671, ...C([3.0, 1.5, -3.0], 6.4, -4, -0.3, 42), move: 8 },                    // des inconnus
+  { f: 732, ...C([1.4, 1.7, -3.2], 4.8, 0, -0.2), move: 8 },                         // Hans répond quand même
+  { f: 782, ...frameOn(SAV(790), { headW: 0.34, yaw: 10, low: 6 }), move: 8 },       // le rapport tombe
+  { f: 852, ...frameOn(SAV(860), { headW: 0.52, yaw: -6, low: 4, frameY: 0.42 }), move: 8 },   // il fronce les sourcils
   { f: 955, ...frameOn([Y0[0], 0, Y0[2]], { headW: 0.36, yaw: 12, low: 8 }), move: 12 }, // le jeune psychologue
-  { f: 1032, ...frameOn([Y0[0], 0, Y0[2]], { headW: 0.3, yaw: -8, low: 6 }), move: 14 },
-  { f: 1118, ...C([0.7, 1.5, -3.4], 5.2, 0, -0.2, 42), move: 14 },                     // Hans tape n'importe quoi
-  { f: 1195, ...C([0.9, 2.0, -3.3], 4.2, -8, -0.2), move: 14 },                       // Hans ne sait pas compter
-  { f: 1245, ...C([1.65, 1.8, -3.2], 5.4, 0, -0.1), move: 14 },                       // il regarde ton visage
-  { f: 1293, ...C([1.0, 1.4, -3.4], 5.2, 0, -0.2, 42), move: 14 },                    // il approche du bon chiffre
-  { f: 1338, ...PLANT, move: 14, punch: [1444] },                                      // tu te penches / sursaut : le même cadre que le plant
-  { f: 1490, ...C([0.5, 1.3, -3.4], 5.2, 4, -0.2, 42), move: 14 },                     // il s'arrête
-  { f: 1528, ...C([2.0, 1.9, -3.0], 5.2, -4, -0.1), move: 14 },                       // chaud et froid
-  { f: 1588, ...C([1.6, 1.8, -3.2], 5.2, 2, -0.1), move: 14 },
+  { f: 1032, ...frameOn([Y0[0], 0, Y0[2]], { headW: 0.3, yaw: -8, low: 6 }), move: 8 },
+  { f: 1118, ...C([0.7, 1.5, -3.4], 5.2, 0, -0.2, 42), move: 8 },                     // Hans tape n'importe quoi
+  { f: 1195, ...C([0.9, 2.0, -3.3], 4.2, -8, -0.2), move: 8 },                       // Hans ne sait pas compter
+  { f: 1245, ...C([1.65, 1.8, -3.2], 5.4, 0, -0.1), move: 8 },                       // il regarde ton visage
+  { f: 1293, ...C([1.0, 1.4, -3.4], 5.2, 0, -0.2, 42), move: 8 },                    // il approche du bon chiffre
+  { f: 1338, ...PLANT, move: 8, punch: [1444] },                                      // tu te penches / sursaut : le même cadre que le plant
+  { f: 1490, ...C([0.5, 1.3, -3.4], 5.2, 4, -0.2, 42), move: 8 },                     // il s'arrête
+  { f: 1528, ...C([2.0, 1.9, -3.0], 5.2, -4, -0.1), move: 8 },                       // chaud et froid
+  { f: 1588, ...C([1.6, 1.8, -3.2], 5.2, 2, -0.1), move: 8 },
   { f: 1654, ...frameOn(P, { headW: 0.42, yaw: -14, low: 10, dutch: -3 }), move: 12 },// le professeur ne veut pas le croire
   { f: 1701, ...frameOn([Y0[0], 0, Y0[2]], { headW: 0.36, yaw: 10, low: 8 }), move: 12 },
-  { f: 1773, ...frameOn(S0, { headW: 0.42, yaw: 14, low: 8 }), move: 14 },            // pendant que le savant riait
-  { f: 1810, ...PLANT, move: 14, punch: [1832] },                                      // sa propre tête (retour du plant)
-  { f: 1858, ...C([0.8, 1.2, -3.4], 3.4, 8, -0.4), move: 14 },                     // la boucle : le sabot
+  { f: 1773, ...frameOn(S0, { headW: 0.42, yaw: 14, low: 8 }), move: 8 },            // pendant que le savant riait
+  { f: 1810, ...PLANT, move: 8, punch: [1832] },                                      // sa propre tête (retour du plant)
+  { f: 1858, ...C([0.8, 1.2, -3.4], 3.4, 8, -0.4), move: 8 },                     // la boucle : le sabot
 ];
 export const camAt = (f) => {
   let c = calm(CAMS, f);
