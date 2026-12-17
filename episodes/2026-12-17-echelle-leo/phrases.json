@@ -1,0 +1,401 @@
+{
+ "duration": 65.79,
+ "frames30": 1974,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.6935
+  ],
+  [
+   2.828833,
+   4.168958
+  ],
+  [
+   4.593625,
+   5.797375
+  ],
+  [
+   6.062458,
+   8.411917
+  ],
+  [
+   8.847958,
+   9.007292
+  ],
+  [
+   9.22775,
+   10.577708
+  ],
+  [
+   10.884333,
+   11.4455
+  ],
+  [
+   12.412333,
+   14.203875
+  ],
+  [
+   14.669792,
+   15.977333
+  ],
+  [
+   16.128083,
+   16.767292
+  ],
+  [
+   17.489125,
+   20.007833
+  ],
+  [
+   20.764375,
+   22.392417
+  ],
+  [
+   22.516458,
+   23.642667
+  ],
+  [
+   24.393958,
+   25.134042
+  ],
+  [
+   25.268583,
+   26.429542
+  ],
+  [
+   26.879167,
+   27.676333
+  ],
+  [
+   27.975917,
+   28.186333
+  ],
+  [
+   28.963458,
+   29.24075
+  ],
+  [
+   29.410458,
+   30.573292
+  ],
+  [
+   30.736167,
+   31.953917
+  ],
+  [
+   33.026958,
+   33.797333
+  ],
+  [
+   33.918792,
+   34.050042
+  ],
+  [
+   34.201833,
+   35.51675
+  ],
+  [
+   36.214375,
+   37.944583
+  ],
+  [
+   38.633708,
+   38.722333
+  ],
+  [
+   39.057833,
+   39.315917
+  ],
+  [
+   39.680833,
+   42.456292
+  ],
+  [
+   42.877167,
+   43.081
+  ],
+  [
+   43.228042,
+   44.189292
+  ],
+  [
+   44.40375,
+   45.976667
+  ],
+  [
+   46.63525,
+   48.305917
+  ],
+  [
+   48.695208,
+   49.791792
+  ],
+  [
+   50.572458,
+   50.927042
+  ],
+  [
+   51.314292,
+   54.029625
+  ],
+  [
+   54.344,
+   55.095792
+  ],
+  [
+   55.516083,
+   55.665458
+  ],
+  [
+   55.78925,
+   56.837833
+  ],
+  [
+   57.043875,
+   57.960458
+  ],
+  [
+   58.201292,
+   59.361833
+  ],
+  [
+   60.204417,
+   62.391083
+  ],
+  [
+   62.588333,
+   63.408583
+  ],
+  [
+   63.857167,
+   64.331083
+  ],
+  [
+   65.100083,
+   65.79
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on tra\u00eene une grande \u00e9chelle sur l'\u00e9tang gel\u00e9,",
+   "s": 0.0,
+   "e": 2.5
+  },
+  {
+   "text": "et rampe dessus \u00e0 plat ventre.",
+   "s": 2.5,
+   "e": 4.18
+  },
+  {
+   "text": "L\u00e9o a douze ans,",
+   "s": 4.86,
+   "e": 5.78
+  },
+  {
+   "text": "et tout le village patine sur l'\u00e9tang le premier dimanche de gel.",
+   "s": 5.78,
+   "e": 8.36
+  },
+  {
+   "text": "Une corde orange est nou\u00e9e \u00e0 l'\u00e9chelle,",
+   "s": 9.14,
+   "e": 10.76
+  },
+  {
+   "text": "comme \u00e0 un tra\u00eeneau.",
+   "s": 10.76,
+   "e": 11.52
+  },
+  {
+   "text": "Th\u00e9o glisse autour de lui sur ses patins neufs :",
+   "s": 12.4,
+   "e": 14.66
+  },
+  {
+   "text": "\u00ab Alors,",
+   "s": 14.66,
+   "e": 14.92
+  },
+  {
+   "text": "Capitaine \u00c9chelle,",
+   "s": 15.18,
+   "e": 15.84
+  },
+  {
+   "text": "tu p\u00eaches quoi ?",
+   "s": 16.16,
+   "e": 17.52
+  },
+  {
+   "text": "\u00bb L\u00e9o avance d'un m\u00e8tre,",
+   "s": 17.52,
+   "e": 18.6
+  },
+  {
+   "text": "et tapote la glace du poing.",
+   "s": 18.6,
+   "e": 20.44
+  },
+  {
+   "text": "Vingt patineurs le montrent du doigt,",
+   "s": 20.44,
+   "e": 22.4
+  },
+  {
+   "text": "et Th\u00e9o mime un crapaud.",
+   "s": 22.68,
+   "e": 24.24
+  },
+  {
+   "text": "Il parie m\u00eame ses patins contre un chocolat chaud :",
+   "s": 24.24,
+   "e": 26.71
+  },
+  {
+   "text": "\u00ab Rien ne craquera,",
+   "s": 26.71,
+   "e": 27.64
+  },
+  {
+   "text": "jamais !",
+   "s": 27.94,
+   "e": 28.65
+  },
+  {
+   "text": "\u00bb Puis il fonce au milieu de l'\u00e9tang,",
+   "s": 28.65,
+   "e": 30.54
+  },
+  {
+   "text": "et saute sous les applaudissements.",
+   "s": 30.54,
+   "e": 31.9
+  },
+  {
+   "text": "Le soleil tape,",
+   "s": 32.76,
+   "e": 33.66
+  },
+  {
+   "text": "et la glace se met \u00e0 grincer.",
+   "s": 33.66,
+   "e": 35.48
+  },
+  {
+   "text": "Pour la premi\u00e8re fois,",
+   "s": 36.12,
+   "e": 36.94
+  },
+  {
+   "text": "L\u00e9o a l'air inquiet.",
+   "s": 37.18,
+   "e": 37.92
+  },
+  {
+   "text": "Tu vois,",
+   "s": 38.84,
+   "e": 39.28
+  },
+  {
+   "text": "la glace ne c\u00e8de pas sous un poids lourd,",
+   "s": 39.7,
+   "e": 41.2
+  },
+  {
+   "text": "mais sous un poids concentr\u00e9.",
+   "s": 41.34,
+   "e": 42.44
+  },
+  {
+   "text": "Deux lames de patin,",
+   "s": 43.2,
+   "e": 44.18
+  },
+  {
+   "text": "c'est tout ton corps sur deux traits fins.",
+   "s": 44.18,
+   "e": 45.94
+  },
+  {
+   "text": "Une \u00e9chelle \u00e9tale tout sur sa longueur,",
+   "s": 46.62,
+   "e": 48.34
+  },
+  {
+   "text": "comme des raquettes dans la neige.",
+   "s": 48.58,
+   "e": 49.78
+  },
+  {
+   "text": "Crac !",
+   "s": 49.78,
+   "e": 50.62
+  },
+  {
+   "text": "Une \u00e9toile s'ouvre sous Th\u00e9o,",
+   "s": 51.28,
+   "e": 52.64
+  },
+  {
+   "text": "et il s'assoit dans l'eau glac\u00e9e,",
+   "s": 53.04,
+   "e": 54.04
+  },
+  {
+   "text": "les patins en l'air.",
+   "s": 54.36,
+   "e": 55.7
+  },
+  {
+   "text": "L\u00e9o glisse l'\u00e9chelle,",
+   "s": 55.7,
+   "e": 57.16
+  },
+  {
+   "text": "jette la corde orange,",
+   "s": 57.16,
+   "e": 57.9
+  },
+  {
+   "text": "et Th\u00e9o s'y accroche des deux mains.",
+   "s": 58.26,
+   "e": 59.36
+  },
+  {
+   "text": "Pour rentrer,",
+   "s": 60.02,
+   "e": 60.68
+  },
+  {
+   "text": "c'est Th\u00e9o qui rampe sur l'\u00e9chelle,",
+   "s": 60.68,
+   "e": 62.6
+  },
+  {
+   "text": "le nez dans la glace,",
+   "s": 62.6,
+   "e": 63.38
+  },
+  {
+   "text": "et murmure :",
+   "s": 63.84,
+   "e": 64.68
+  },
+  {
+   "text": "\u00ab Merci,",
+   "s": 64.68,
+   "e": 65.24
+  },
+  {
+   "text": "capitaine.",
+   "s": 65.24,
+   "e": 65.72
+  },
+  {
+   "text": "\u00bb",
+   "s": 65.72,
+   "e": 65.77
+  }
+ ]
+}
