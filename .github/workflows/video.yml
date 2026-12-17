@@ -24,7 +24,7 @@ jobs:
         if: ${{ github.event.inputs.slug != '' }}
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
-          S="${{ github.event.inputs.slug }}"
+          S="${{ github.event.inputs.slug }}"; S="${S//[[:space:]]/}"   # « 2026-…» collé avec une espace : dossier introuvable
           if [ -f "inbox/$S/script.txt" ] && ! ls inbox/$S/voice.* >/dev/null 2>&1 && [ ! -f "episodes/$S/voice.wav" ]; then
             [ -n "$GEMINI_API_KEY" ] || { echo "Pas de voix et pas de GEMINI_API_KEY"; exit 1; }
             python3 tools/tts.py inbox/$S/script.txt inbox/$S/voice.wav
@@ -34,7 +34,7 @@ jobs:
       - id: slug
         name: Trouver l'épisode
         run: |
-          S="${{ github.event.inputs.slug }}"
+          S="${{ github.event.inputs.slug }}"; S="${S//[[:space:]]/}"   # « 2026-…» collé avec une espace : dossier introuvable
           if [ -z "$S" ]; then S=$(git diff --name-only HEAD~1 HEAD | grep -E '^inbox/[^/]+/voice\.' | head -1 | cut -d/ -f2); fi
           [ -n "$S" ] || { echo "aucune voix trouvée dans inbox/"; exit 1; }
           # Décision automatique : réaliser si l'épisode n'existe pas encore, ou si une nouvelle voix vient d'être déposée,
@@ -75,7 +75,8 @@ jobs:
           # Voix ratée (souvent : Gemini a lu la consigne de jeu à voix haute) : on la régénère, deux essais au plus.
           [ -n "$GEMINI_API_KEY" ] || { echo "::error::La voix ne suit pas le script et GEMINI_API_KEY manque pour la refaire. Réenregistre inbox/$S/voice.wav."; exit 1; }
           for i in 1 2; do
-            echo "--- nouvelle voix, essai $i"; python3 tools/tts.py "$T" inbox/$S/voice.wav
+            P=""; [ $i -eq 2 ] && P="--plain"   # 2e essai : le script seul, sans notes de jeu (rien d'autre à lire)
+            echo "--- nouvelle voix, essai $i $P"; python3 tools/tts.py "$T" inbox/$S/voice.wav $P
             set +e; python3 tools/voicecheck.py inbox/$S/voice.wav "$T" --json inbox/$S/voicecheck.json; C=$?; set -e
             [ $C -ne 3 ] && break
           done
