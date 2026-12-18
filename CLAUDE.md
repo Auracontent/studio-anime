@@ -481,6 +481,19 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
 - Méthode : repère ce que les 3 meilleures ont en commun (catégorie, type d'objet, ton, lieu, format) et ce qui manque aux 3 dernières.
   Penche le choix du sujet vers ce qui marche (sans refaire le même sujet : autre histoire, même famille), et évite ce qui ne marche pas
   deux fois de suite. Les abonnés gagnés et le % regardé comptent plus que les vues. Moins de 6 vidéos jugées : signal faible, garde la diversité.
+- **La famille du boulet : une Histoire vraie sur deux** (décidé le 18/12/2026). Notre meilleure vidéo, et de loin (boulet de Foucault :
+  7,7 × la médiane, 80 % regardé, 23 abonnés, 46 s), n'a pas marché parce qu'elle parlait de physique : nos autres démonstrations de science
+  (aimant, archet, deux boules) font ~1 ×. Elle réunit **4 ingrédients**, et une Histoire vraie sur deux doit les cocher **tous** :
+  1. **un objet énorme ou célèbre qui bouge dès l'image 0** et remplit le cadre (balancier, pont qui se tord, boule géante, tour qui penche) ;
+  2. **un paradoxe dit en une phrase** qu'on voit en une image (« il ne bouge pas : c'est la Terre qui tourne ») ;
+  3. **un lieu ou un objet que tout le monde connaît**, n'importe où dans le monde ;
+  4. **court** : 40 à 50 s (120 à 150 mots).
+  Les sujets viennent de la section « Famille du boulet » de `sujets.md` (le premier non coché), sinon le générateur en trouve un qui coche
+  les 4 ingrédients. L'autre Histoire vraie suit les tendances (section « Tendances »). Dans `NOTES.md`, une ligne
+  « Famille du boulet : oui (les 4 ingrédients, un par un) » ou « Famille du boulet : non ». La diversité (« Jamais deux fois de suite… »)
+  porte sur le dernier épisode : deux vidéos de la famille ne se suivent jamais (les tendances s'intercalent), mais elles ne partagent ni
+  l'objet, ni le lieu, ni le phénomène. Si `stats.md` montre, après 4 vidéos de la famille, qu'elles restent sous 1,5 × la médiane, reviens
+  à la règle générale et note-le ici.
 - Écris dans `NOTES.md` une ligne « Chiffres : » (ex. « les 3 meilleures sont des expériences de science qu'on peut montrer avec un objet :
   je reste dans cette famille avec un autre objet »).
 - **Notre public** (partie de `stats.md`, si les secrets Analytics sont là) : âge et genre, pays, sources de trafic, et la **rétention**
