@@ -1,0 +1,249 @@
+{
+ "duration": 50.65,
+ "frames30": 1520,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.923417
+  ],
+  [
+   3.419958,
+   4.414083
+  ],
+  [
+   5.190833,
+   9.787
+  ],
+  [
+   10.31625,
+   11.308083
+  ],
+  [
+   11.653708,
+   13.439667
+  ],
+  [
+   14.3685,
+   15.245
+  ],
+  [
+   15.819958,
+   16.42675
+  ],
+  [
+   17.04625,
+   19.496958
+  ],
+  [
+   20.475625,
+   21.045958
+  ],
+  [
+   21.324792,
+   22.511208
+  ],
+  [
+   22.890208,
+   24.352958
+  ],
+  [
+   24.888125,
+   26.638
+  ],
+  [
+   27.680458,
+   30.355833
+  ],
+  [
+   30.728292,
+   31.295208
+  ],
+  [
+   32.0295,
+   33.357875
+  ],
+  [
+   33.496958,
+   35.331625
+  ],
+  [
+   35.664042,
+   36.78925
+  ],
+  [
+   37.447917,
+   37.575917
+  ],
+  [
+   37.716583,
+   39.01025
+  ],
+  [
+   39.6285,
+   41.403792
+  ],
+  [
+   42.304333,
+   42.734458
+  ],
+  [
+   43.276042,
+   46.03325
+  ],
+  [
+   46.763958,
+   48.2375
+  ],
+  [
+   48.499625,
+   49.468
+  ],
+  [
+   49.921208,
+   50.65
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette boule d'acier se balance en haut d'un gratte-ciel,",
+   "s": 0.0,
+   "e": 2.86
+  },
+  {
+   "text": "et personne ne la retient.",
+   "s": 2.86,
+   "e": 4.4
+  },
+  {
+   "text": "Elle p\u00e8se six cent soixante tonnes,",
+   "s": 5.24,
+   "e": 6.78
+  },
+  {
+   "text": "et elle pend dans une tour de Ta\u00efwan qui touche les nuages.",
+   "s": 6.78,
+   "e": 9.74
+  },
+  {
+   "text": "Les visiteurs rigolent :",
+   "s": 10.3,
+   "e": 11.46
+  },
+  {
+   "text": "\u00ab Une boule de p\u00e9tanque g\u00e9ante,",
+   "s": 11.46,
+   "e": 12.78
+  },
+  {
+   "text": "pour d\u00e9corer ?",
+   "s": 12.78,
+   "e": 13.76
+  },
+  {
+   "text": "\u00bb Quand le vent se l\u00e8ve,",
+   "s": 13.76,
+   "e": 15.18
+  },
+  {
+   "text": "elle bouge.",
+   "s": 15.9,
+   "e": 16.42
+  },
+  {
+   "text": "Mais elle part toujours dans le sens contraire de la tour.",
+   "s": 16.88,
+   "e": 19.34
+  },
+  {
+   "text": "Un jour,",
+   "s": 20.4,
+   "e": 20.78
+  },
+  {
+   "text": "un typhon frappe l'\u00eele,",
+   "s": 21.3,
+   "e": 22.5
+  },
+  {
+   "text": "et les rafales secouent le gratte-ciel.",
+   "s": 22.5,
+   "e": 24.98
+  },
+  {
+   "text": "La boule se balance d'un m\u00e8tre entier.",
+   "s": 24.98,
+   "e": 26.64
+  },
+  {
+   "text": "Pense \u00e0 une balan\u00e7oire :",
+   "s": 26.64,
+   "e": 28.92
+  },
+  {
+   "text": "si tu la pousses \u00e0 contretemps,",
+   "s": 28.92,
+   "e": 30.78
+  },
+  {
+   "text": "tu la freines.",
+   "s": 30.78,
+   "e": 31.24
+  },
+  {
+   "text": "Quand la tour penche \u00e0 droite,",
+   "s": 31.98,
+   "e": 32.98
+  },
+  {
+   "text": "la boule,",
+   "s": 33.52,
+   "e": 33.88
+  },
+  {
+   "text": "en retard,",
+   "s": 33.88,
+   "e": 34.34
+  },
+  {
+   "text": "part \u00e0 gauche et la tire en arri\u00e8re.",
+   "s": 34.34,
+   "e": 36.78
+  },
+  {
+   "text": "Elle avale la force du vent,",
+   "s": 37.36,
+   "e": 39.02
+  },
+  {
+   "text": "au lieu de laisser secouer les \u00e9tages.",
+   "s": 39.02,
+   "e": 41.38
+  },
+  {
+   "text": "En dessous,",
+   "s": 42.28,
+   "e": 42.74
+  },
+  {
+   "text": "le visiteur qui riait boit son caf\u00e9 sans presque rien sentir.",
+   "s": 43.3,
+   "e": 45.86
+  },
+  {
+   "text": "Cette boule bouge d'un m\u00e8tre\u2026 pour que la tour,",
+   "s": 46.76,
+   "e": 49.06
+  },
+  {
+   "text": "elle,",
+   "s": 49.12,
+   "e": 49.42
+  },
+  {
+   "text": "reste immobile.",
+   "s": 49.94,
+   "e": 50.46
+  }
+ ]
+}
