@@ -131,12 +131,12 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   (chute, choc, vague, tonnerre, porte), final à ~−14 LUFS. Sans musique, les bruitages comptent plus : aucun geste fort sans son.
 - **Sous-titres** : 1-2 mots, Montserrat gras blanc contour prune, centrés à 70 % de la hauteur, chiffres et mots-clés en jaune (`tools/subs.py`).
 
-## Personnages 3D v6 (expérimental, 20/12/2026)
-- `export const CHAR3 = true` dans `story.js` : les personnages de `romanFront` deviennent de **vrais personnages 3D** (système de
+## Personnages 3D v6 (par défaut depuis le 20/12/2026)
+- **Par défaut** (`export const CHAR3 = false` dans `story.js` pour l'ancien rendu en cartes 2D, qui reste disponible) : les personnages de `romanFront` deviennent de **vrais personnages 3D** (système de
   cartoon-shorts-kit, MIT, porté par `tools/char3_port.mjs` dans `engine/char3/`, non versionné ; adaptateur `engine/char3.js`) :
   corps en haricot autour d'un squelette, genoux et coudes pliés, pieds plantés, vêtements peints autour du corps (revers, boutons,
   ceinture, rayures qui s'enroulent), ombrage qui suit le soleil, vraie ombre portée. Même tenue `OUTFITS`, mêmes `expr`, `L` / `R`,
-  `look`, `step` : rien à changer dans l'épisode. Sans `CHAR3`, rien ne change (images identiques au pixel près).
+  `look`, `step` : rien à changer dans l'épisode. Avec `CHAR3 = false`, rendu 2D d'avant. Pas encore traduits : lunettes / monocle (`specs`), grandes bouches ouvertes des réactions de foule.
 - Aussi traduits : objets tenus (`holdL` / `holdR`, même dessin que les cartes, collé dans la main), coiffures en volume (`mop` :
   même dessin que les cartes, collé devant la tête ; les autres cheveux = calotte du kit), cravate (avec `lapels`, `tie: false` pour
   l'enlever, `tie: '<couleur>'`), boucle dorée (`belt`), `sit` (caisse ou `seat: 'stool'`), cape (`cape`), casque (`helmet`), foules

@@ -12,7 +12,7 @@ const envAt = STORY.envAt || (() => null);   // optional: 3D effects per frame (
 if (STORY.setupCast) STORY.setupCast(T);
 // Personnages 3D v6 (char3.js, cartoon-shorts-kit MIT) : opt-in par épisode, `export const CHAR3 = true` dans story.js.
 // TA = T dont romanFront peut être « interrogé » : drawActors y lit la tenue et les options de chaque personnage pour le construire en 3D.
-const C3 = STORY.CHAR3 ? await import('./char3.js').catch((e) => { console.warn('CHAR3 indisponible, cartes 2D :', e.message); return null; }) : null;
+const C3 = STORY.CHAR3 !== false ? await import('./char3.js').catch((e) => { console.warn('CHAR3 indisponible, cartes 2D :', e.message); return null; }) : null;
 // DECOR_SAT (2026-12-20): the whole picture is a bit less saturated (decors read calmer, like the channels that reach 1 M views);
 // character cards (and 3D characters with CHAR3) are pre-boosted by the inverse so costumes stay as vivid as before. export const DECOR_SAT = 1 for the old look.
 const DECOR_SAT = STORY.DECOR_SAT ?? 0.85, CARD_SATK = 1 / DECOR_SAT;
