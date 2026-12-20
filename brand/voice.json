@@ -1,6 +1,6 @@
 {
- "id": "Riko",
+ "id": "Fenrir",
  "model": "gemini-3.8-flash-tts",
  "language_code": "fr-FR",
- "note": "Voix de la chaîne : Riko (voix prédéfinie Gemini, celle des premières vidéos). Le workflow « Voix de la chaîne » peut la remplacer par une voix créée (voice_...)."
+ "note": "Voix de la chaîne : Fenrir (voix prédéfinie Gemini, choisie le 20/12/2026 : jeune, très claire, qui fait monter le suspense ; remplace Riko, jugée trop marquée par un accent canadien). Consigne de jeu dans brand/style.txt. Le workflow « Voix de la chaîne » peut la remplacer par une voix créée (voice_...)."
 }

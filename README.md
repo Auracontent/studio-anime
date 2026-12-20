@@ -47,13 +47,13 @@ The loop closes on itself: before choosing the next topic, the generator reads h
 **Option B: you want an idea + a script** (your upcoming topics: `sujets.md` list, used by the cron job)
 1. Actions → **Idée + script** → `Run workflow`. Leave the topic blank (Claude picks the most viral one) or enter one.
 2. Claude fact-checks the story and opens an **issue** with the script.
-3. Record it with the Riko voice (Google AI Studio), drop `voice.wav` into the indicated `inbox/` folder → Option A, step 3.
+3. Record it with the Fenrir voice (Google AI Studio, delivery notes in `brand/style.txt`), drop `voice.wav` into the indicated `inbox/` folder → Option A, step 3.
    (Or check `voix_auto` for an automatic Gemini TTS voice: the video pipeline starts right away.)
 
 **Tweaks**: in an issue, write `@claude shot 3 is too dark, and zoom in closer on the chef` → Claude fixes it and reruns the render.
 
 ## Channel Voice
-By default the channel voice is **Riko** (Gemini prebuilt voice, `gemini-3.8-flash-tts`), set in `brand/voice.json`, with the delivery prompt in `brand/style.txt`.
+By default the channel voice is **Fenrir** (Gemini prebuilt voice: young, very clear, builds suspense, `gemini-3.8-flash-tts`), set in `brand/voice.json`, with the delivery prompt in `brand/style.txt`.
 When a script has no `voice.wav`, the **Vidéo** workflow generates it automatically (needs the `GEMINI_API_KEY` secret).
 
 Optional, an **original** designed voice instead (Gemini Voice Design, prompt in `brand/voice_prompt.txt`):
