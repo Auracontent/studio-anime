@@ -81,9 +81,16 @@ if vc:
     if not V.get('ok'): blocking.append('la voix ne suit pas le script')
 
 # ---------- son ----------
-if os.path.exists(f'{EP}/music.wav'):
-    mdb = float(os.environ.get('MUSIC_DB', '-12'))   # mix.py sets the music bed exactly at this level under the voice (gated RMS)
+_M = json.load(open(f'{EP}/meta.json')) if os.path.exists(f'{EP}/meta.json') else {}
+_mdb = os.environ.get('MUSIC_DB') or ('-12' if _M.get('musique') else 'off')
+if _mdb.lower() in ('off', 'none', ''):
+    row('Musique', 'OK', 'aucune (voix + bruitages)', 'sans musique par défaut depuis le 20/12/2026')
+else:
+    mdb = float(_mdb)   # mix.py sets the music bed exactly at this level under the voice (gated RMS)
     row('Musique sous la voix', 'OK' if mdb <= -10 else 'A REVOIR', f'{mdb:.0f} dB (réglage mix.py)', '-10 à -14 dB : la voix doit rester claire')
+_H = _M.get('accroche') or {}
+row("Carton d'accroche", 'OK' if _H.get('texte') else 'A REVOIR', _H.get('texte', 'absent').replace('|', ' / ') + (' + cercle' if _H.get('cercle') else ' (sans cercle)'),
+    'question en 2 à 4 mots en haut des premières secondes (+ cercle jaune sur l\'objet) : "accroche" dans meta.json')
 if VID and os.path.exists(VID):
     out = subprocess.run(['ffmpeg', '-nostats', '-i', VID, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
     I = re.findall(r'^\s+I:\s+(-?[\d.]+) LUFS', out, re.M)
