@@ -23,7 +23,7 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | Il se moque de ses CUILLÈRES… puis ses verres explosent 🥄 | Vie quotidienne | 73 s | 2712 | 2.06× | 2.6 % | 60.2 % | 4 | émotion = prévoyance tranquille / modestie face à l'esbroufe ; lieu =  |
 | Pourquoi la SNCF CHAUFFE ses rails en hiver ? 🔥 | Histoire vraie | 55 s | 2367 | 1.8× | 2.2 % | 69.7 % | 4 |  |
 | Ce canari s'évanouissait exprès pour sauver les mineurs 🐤 | Histoire vraie | 46 s | 2141 | 1.63× | 2.2 % | 66.4 % | 4 | métier insolite / science, fin XIXe-XXe, universel (Grande-Bretagne) ; |
-| Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2136 | 1.62× | 2.0 % | 75.8 % | 4 | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
+| Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2136 | 1.63× | 2.0 % | 75.8 % | 4 | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
 | Ces pigeons ont livré 100 000 lettres à Paris 🕊️ | Histoire vraie | 47 s | 1592 | 1.21× | 2.2 % | 46.9 % | 4 | communication / invention (microfilm), hiver 1870-1871, français (sièg |
 | Elle s'est moquée de ses ÉTOILES… jusqu'à la panne ⭐ | Vie quotidienne | 64 s | 1563 | 1.19× | 1.0 % | 53.0 % | 4 | vie quotidienne (grande salle d'école aménagée en théâtre, décembre),  |
 | Ce bouton piéton ne fait RIEN… et tu appuies quand même 🚦 | Histoire vraie | 123 s | 1304 | 0.99× | 3.1 % | 35.0 % | 4 | psychologie / urbanisme (illusion de contrôle), sujet imposé, universe |
@@ -31,7 +31,7 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | L'armée a perdu contre des OISEAUX 🦤 | Histoire vraie | 65 s | 1103 | 0.84× | 2.5 % | 43.7 % | 4 | guerre/animaux, 1932, Australie, ton drôle. Différent des 3 derniers ( |
 | Il met un pot de terre au FRIGO… tout l'immeuble rit 🌷 | Vie quotidienne | 65 s | 1083 | 0.82× | 2.0 % | 51.6 % | 4 | vie quotidienne (cour d'immeuble, balcon, cuisine ; automne -> hiver - |
 | Le patron était malade… elle a fait le pain pour tout le vil | Vie quotidienne | 64 s | 1053 | 0.8× | 2.8 % | 36.5 % | 4 | vie quotidienne (boulangerie, de la nuit à l'aube), émotion = confianc |
-| Ce pilote pose un Boeing… EN TRAVERS, sans moteur ✈️ | Histoire vraie | 65 s | 2565 | 1.95× | 2.5 % | 80.7 % | 3 | aviation / accident évité, 1983, Canada (Manitoba), universel. Différe |
+| Ce pilote pose un Boeing… EN TRAVERS, sans moteur ✈️ | Histoire vraie | 65 s | 2574 | 1.96× | 2.5 % | 80.7 % | 3 | aviation / accident évité, 1983, Canada (Manitoba), universel. Différe |
 | Il a oublié de ranger son labo… et ça a sauvé des millions d | Histoire vraie | 43 s | 1882 | 1.43× | 2.2 % | 59.0 % | 3 | science / médecine, 1928, universel (Londres, hôpital St Mary's). Prem |
 | Le faux Paris qui a détourné les bombes allemandes 💣 #ww1 #s | Histoire vraie | 61 s | 1798 | 1.37× | 2.4 % | 57.7 % | 3 |  |
 | Il débranche sa pile… et le télégraphe MARCHE ☀️ | Histoire vraie | 70 s | 1458 | 1.11× | 2.5 % | 59.4 % | 3 | science/histoire de la technique, 1859, États-Unis (Boston, Portland). |
@@ -57,7 +57,7 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | Elle a dessiné le fond de l'OCÉAN… sans y aller 🌊 | Histoire vraie | 72 s | 1183 | 0.9× | 3.0 % | 45.9 % | 1 | science / géologie, années 1950, États-Unis (New York, labo Lamont) pu |
 | Ce ballon tord l'eau du robinet… sans la toucher 🎈 | Histoire vraie | 76 s | 1135 | 0.86× | 2.6 % | 40.1 % | 1 | physique (électricité statique), XVIIIe (1746), français (cour, Paris) |
 | Il a posé un dôme géant dans le vide… sans rien dessous 🏛️ | Histoire vraie | 73 s | 2063 | 1.57× | 1.6 % | 59.9 % | 0 | ingénierie / architecture, 1420-1436, Italie (Florence), universel. Di |
-| Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 | Histoire vraie | 66 s | 1315 | 1.0× | 2.1 % | 48.1 % | 0 | espace / ingénierie-science, 1920-1926 puis 1969, États-Unis (Massachu |
+| Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 | Histoire vraie | 66 s | 1314 | 1.0× | 2.1 % | 48.1 % | 0 | espace / ingénierie-science, 1920-1926 puis 1969, États-Unis (Massachu |
 | Il visse une TIGE de fer sur son toit… tout le quartier veut | Histoire vraie | 69 s | 1314 | 1.0× | 2.7 % | 71.0 % | 0 | science / droit (procès), 1783, France (Saint-Omer, Artois), français  |
 | Ils traversent l'océan sur des TRONCS… les experts rient 🌊 | Histoire vraie | 66 s | 1196 | 0.91× | 1.9 % | 43.6 % | 0 | exploration / mer, 1947, Pérou -> Pacifique -> Polynésie, universel. D |
 | Elle prend la voiture de son mari en CACHETTE 🚗 | Histoire vraie | 69 s | 1188 | 0.9× | 2.9 % | 55.4 % | 0 | transport / invention, 1888, Allemagne (Mannheim -> Pforzheim), univer |
@@ -67,10 +67,10 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Une cuillère d'huile a calmé tout un étang 🌊 : 1017 vues en 8.3 h
-- Ce médecin a sauvé des mères… avec une bassine 🪣 : 1057 vues en 14.1 h
-- Son frère se moquait de ses lanternes… jusqu'à la nuit noire 🏮 : 1157 vues en 32.3 h
-- Ce cheval comptait… en lisant leur visage 🐴 : 1019 vues en 38.1 h
+- Une cuillère d'huile a calmé tout un étang 🌊 : 965 vues en 9.1 h
+- Ce médecin a sauvé des mères… avec une bassine 🪣 : 1061 vues en 15.0 h
+- Son frère se moquait de ses lanternes… jusqu'à la nuit noire 🏮 : 1178 vues en 33.1 h
+- Ce cheval comptait… en lisant leur visage 🐴 : 1019 vues en 39.0 h
 
 **Histoire vraie** : 37 vidéos, médiane 1314 vues, 55.8 % regardé en moyenne, 123 abonnés gagnés
 
