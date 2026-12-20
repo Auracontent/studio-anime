@@ -480,7 +480,7 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
 - Écrire `inbox/<slug>/script.txt` (texte à lire seul) et `inbox/<slug>/NOTES.md` (ligne « Format : Histoire vraie » ou « Format : Vie quotidienne »,
   ligne « Série : Le monde insolite | France insolite | La science qu'on peut voir | Les grandes arnaques | aucune », ligne « Moqueur : qui, et sa réplique »,
   ligne « Plant : <le détail> (phrase n, vers <s> s) -> retour (phrase n, vers <s> s) » pour chaque plant,
-  le tableau des faits et sources pour une histoire vraie, conseils d'enregistrement : voix Fenrir de Google AI Studio (consigne de jeu de `brand/style.txt`, en anglais),
+  le tableau des faits et sources pour une histoire vraie, conseils d'enregistrement : voix Zubenelgenubi de Google AI Studio (consigne de jeu de `brand/style.txt`, en anglais),
   et un **plan visuel** : pour chaque phrase, l'action qu'on verra, l'ambiance et l'effet ; l'image d'accroche des 2 premières secondes ; le héros).
 
 ## Retouches (workflow `claude.yml`, quand on te mentionne avec @claude)
