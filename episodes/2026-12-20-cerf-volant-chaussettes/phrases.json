@@ -1,0 +1,300 @@
+{
+ "duration": 55.77,
+ "frames30": 1673,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.497792
+  ],
+  [
+   0.617958,
+   2.901875
+  ],
+  [
+   4.080458,
+   5.12475
+  ],
+  [
+   5.635583,
+   5.827833
+  ],
+  [
+   5.981583,
+   8.236708
+  ],
+  [
+   9.044667,
+   10.475792
+  ],
+  [
+   11.001208,
+   12.098667
+  ],
+  [
+   13.139,
+   14.654958
+  ],
+  [
+   15.088542,
+   16.439417
+  ],
+  [
+   17.009958,
+   18.291792
+  ],
+  [
+   18.734583,
+   19.398
+  ],
+  [
+   20.025958,
+   21.608458
+  ],
+  [
+   22.181667,
+   23.604542
+  ],
+  [
+   24.275542,
+   26.652125
+  ],
+  [
+   27.596083,
+   27.7455
+  ],
+  [
+   28.555125,
+   29.728583
+  ],
+  [
+   30.241875,
+   32.014333
+  ],
+  [
+   32.936375,
+   33.756875
+  ],
+  [
+   34.342917,
+   35.748208
+  ],
+  [
+   35.89625,
+   36.219833
+  ],
+  [
+   36.549208,
+   37.066875
+  ],
+  [
+   37.661208,
+   38.591417
+  ],
+  [
+   38.746667,
+   38.877083
+  ],
+  [
+   39.081167,
+   40.2775
+  ],
+  [
+   40.683208,
+   41.583292
+  ],
+  [
+   42.786833,
+   43.950833
+  ],
+  [
+   44.502458,
+   45.418417
+  ],
+  [
+   45.596375,
+   47.011333
+  ],
+  [
+   47.902625,
+   48.56375
+  ],
+  [
+   49.24925,
+   49.7445
+  ],
+  [
+   50.251375,
+   51.025
+  ],
+  [
+   51.888708,
+   52.334375
+  ],
+  [
+   52.752417,
+   54.004667
+  ],
+  [
+   54.772917,
+   55.77
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille attache des chaussettes \u00e0 la queue de son cerf-volant.",
+   "s": 0.0,
+   "e": 3.46
+  },
+  {
+   "text": "Ma\u00eblle a onze ans,",
+   "s": 3.46,
+   "e": 5.12
+  },
+  {
+   "text": "et tout le village f\u00eate les cerfs-volants sur la dune.",
+   "s": 5.12,
+   "e": 8.16
+  },
+  {
+   "text": "Les chaussettes viennent de son grand-p\u00e8re,",
+   "s": 9.02,
+   "e": 10.46
+  },
+  {
+   "text": "et l'une a un gros trou.",
+   "s": 10.46,
+   "e": 12.08
+  },
+  {
+   "text": "Bastien plante un panneau dans le sable :",
+   "s": 13.06,
+   "e": 14.82
+  },
+  {
+   "text": "\u00ab Zone des vrais cerfs-volants.",
+   "s": 14.82,
+   "e": 16.49
+  },
+  {
+   "text": "\u00bb Le sien est tout neuf,",
+   "s": 16.49,
+   "e": 17.8
+  },
+  {
+   "text": "brillant,",
+   "s": 18.04,
+   "e": 18.3
+  },
+  {
+   "text": "sans la moindre queue.",
+   "s": 18.74,
+   "e": 19.38
+  },
+  {
+   "text": "Ma\u00eblle noue une quatri\u00e8me chaussette.",
+   "s": 19.38,
+   "e": 21.56
+  },
+  {
+   "text": "La queue tra\u00eene jusque dans le sable.",
+   "s": 22.12,
+   "e": 23.54
+  },
+  {
+   "text": "Bastien parie sa casquette que le sien montera plus haut.",
+   "s": 24.18,
+   "e": 26.68
+  },
+  {
+   "text": "Puis une grosse rafale arrive,",
+   "s": 27.78,
+   "e": 29.62
+  },
+  {
+   "text": "et son cerf-volant se met \u00e0 tourner comme une toupie.",
+   "s": 29.62,
+   "e": 32.02
+  },
+  {
+   "text": "En fait,",
+   "s": 32.62,
+   "e": 33.22
+  },
+  {
+   "text": "sans queue,",
+   "s": 33.38,
+   "e": 33.72
+  },
+  {
+   "text": "un cerf-volant vire de bord \u00e0 chaque coup de vent,",
+   "s": 34.32,
+   "e": 36.22
+  },
+  {
+   "text": "comme une feuille.",
+   "s": 36.46,
+   "e": 37.02
+  },
+  {
+   "text": "La queue tire vers le bas,",
+   "s": 37.6,
+   "e": 38.58
+  },
+  {
+   "text": "comme les plumes d'une fl\u00e8che,",
+   "s": 38.96,
+   "e": 40.26
+  },
+  {
+   "text": "et le garde face au vent.",
+   "s": 40.26,
+   "e": 41.58
+  },
+  {
+   "text": "Le beau cerf-volant plonge,",
+   "s": 42.6,
+   "e": 43.88
+  },
+  {
+   "text": "et Bastien se fait tra\u00eener \u00e0 plat ventre sur la dune.",
+   "s": 43.88,
+   "e": 46.86
+  },
+  {
+   "text": "Celui de Ma\u00eblle ne bouge plus,",
+   "s": 47.72,
+   "e": 49.72
+  },
+  {
+   "text": "droit dans le ciel.",
+   "s": 50.2,
+   "e": 50.88
+  },
+  {
+   "text": "Bastien,",
+   "s": 51.86,
+   "e": 52.3
+  },
+  {
+   "text": "la bouche pleine de sable,",
+   "s": 52.64,
+   "e": 53.68
+  },
+  {
+   "text": "demande :",
+   "s": 53.68,
+   "e": 54.24
+  },
+  {
+   "text": "\u00ab T'aurais pas une chaussette ?",
+   "s": 54.24,
+   "e": 55.74
+  },
+  {
+   "text": "\u00bb",
+   "s": 55.74,
+   "e": 55.79
+  }
+ ]
+}
