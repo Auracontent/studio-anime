@@ -89,6 +89,21 @@ jobs:
             (elle sera fermée automatiquement quand la vidéo sera prête).
             Écris le slug choisi dans le fichier /tmp/slug.
         env: { GH_TOKEN: "${{ github.token }}" }
+      - name: Message d'erreur de Claude (si l'étape Claude a échoué)
+        if: ${{ failure() }}
+        run: |
+          F=/home/runner/work/_temp/claude-execution-output.json
+          [ -f "$F" ] || { echo "pas de journal Claude"; exit 0; }
+          python3 - "$F" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1])); d = d if isinstance(d, list) else [d]
+          for m in d:
+              if m.get("type") == "result":
+                  print("Claude a répondu :", m.get("result") or m.get("error") or "(aucun message)")
+              if m.get("type") == "assistant":
+                  for c in (m.get("message") or {}).get("content", []):
+                      if c.get("type") == "text": print("Claude :", c["text"][:400])
+          PY
       - name: Voix automatique (facultatif)
         if: ${{ steps.guard.outputs.skip != 'true' && (github.event_name == 'schedule' || github.event.inputs.voix_auto == 'true') }}
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GH_TOKEN: "${{ github.token }}" }
