@@ -1,0 +1,243 @@
+{
+ "duration": 51.24,
+ "frames30": 1537,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.351792
+  ],
+  [
+   0.494833,
+   2.283292
+  ],
+  [
+   2.777917,
+   3.629333
+  ],
+  [
+   4.39875,
+   5.111167
+  ],
+  [
+   5.390917,
+   7.905583
+  ],
+  [
+   8.0495,
+   9.333792
+  ],
+  [
+   10.408958,
+   13.702708
+  ],
+  [
+   13.971125,
+   14.965167
+  ],
+  [
+   16.074917,
+   19.365583
+  ],
+  [
+   20.3455,
+   21.138833
+  ],
+  [
+   21.586833,
+   22.670917
+  ],
+  [
+   23.234625,
+   24.940542
+  ],
+  [
+   25.591,
+   28.762333
+  ],
+  [
+   29.80075,
+   31.492417
+  ],
+  [
+   32.096333,
+   33.70275
+  ],
+  [
+   34.638958,
+   35.265417
+  ],
+  [
+   35.515083,
+   35.874292
+  ],
+  [
+   36.017542,
+   37.369792
+  ],
+  [
+   38.049083,
+   39.391167
+  ],
+  [
+   39.743875,
+   40.215
+  ],
+  [
+   41.144208,
+   43.353958
+  ],
+  [
+   44.157875,
+   45.107375
+  ],
+  [
+   45.443333,
+   46.040208
+  ],
+  [
+   46.834458,
+   48.290917
+  ],
+  [
+   49.008542,
+   50.034875
+  ],
+  [
+   50.634333,
+   51.24
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce pont ondule comme un ruban dans le vent,",
+   "s": 0.0,
+   "e": 2.24
+  },
+  {
+   "text": "et les gens roulent dessus.",
+   "s": 2.68,
+   "e": 3.56
+  },
+  {
+   "text": "Il est tout neuf,",
+   "s": 4.36,
+   "e": 5.0
+  },
+  {
+   "text": "il traverse un bras de mer am\u00e9ricain,",
+   "s": 5.38,
+   "e": 7.02
+  },
+  {
+   "text": "et les ouvriers l'appellent Gertie la galopante.",
+   "s": 7.02,
+   "e": 10.04
+  },
+  {
+   "text": "Les curieux font la queue pour sentir le tangage,",
+   "s": 10.04,
+   "e": 12.46
+  },
+  {
+   "text": "et un automobiliste rigole :",
+   "s": 12.46,
+   "e": 13.77
+  },
+  {
+   "text": "\u00ab Moins cher qu'un man\u00e8ge !",
+   "s": 13.77,
+   "e": 15.45
+  },
+  {
+   "text": "\u00bb Les ing\u00e9nieurs tendent des c\u00e2bles,",
+   "s": 15.45,
+   "e": 17.42
+  },
+  {
+   "text": "mais le tablier continue de danser.",
+   "s": 17.5,
+   "e": 19.38
+  },
+  {
+   "text": "Un matin de novembre,",
+   "s": 19.38,
+   "e": 21.1
+  },
+  {
+   "text": "un simple vent se l\u00e8ve,",
+   "s": 21.58,
+   "e": 22.58
+  },
+  {
+   "text": "et le tablier se met \u00e0 tourner sur lui-m\u00eame.",
+   "s": 22.58,
+   "e": 25.52
+  },
+  {
+   "text": "Un collier d'acier glisse sur le c\u00e2ble central,",
+   "s": 25.52,
+   "e": 27.52
+  },
+  {
+   "text": "et la danse devient folle.",
+   "s": 27.52,
+   "e": 28.74
+  },
+  {
+   "text": "En fait,",
+   "s": 29.46,
+   "e": 29.98
+  },
+  {
+   "text": "ce n'est pas la r\u00e9sonance des manuels.",
+   "s": 30.02,
+   "e": 31.94
+  },
+  {
+   "text": "Le vent ne pousse pas au rythme du pont :",
+   "s": 31.94,
+   "e": 34.56
+  },
+  {
+   "text": "en se tordant,",
+   "s": 34.56,
+   "e": 35.24
+  },
+  {
+   "text": "le pont attire lui-m\u00eame plus de vent.",
+   "s": 35.52,
+   "e": 37.34
+  },
+  {
+   "text": "Son tablier plein prend l'air comme une aile.",
+   "s": 38.02,
+   "e": 40.22
+  },
+  {
+   "text": "Le rieur abandonne sa voiture et avance \u00e0 quatre pattes.",
+   "s": 41.12,
+   "e": 43.38
+  },
+  {
+   "text": "Le tablier se brise,",
+   "s": 44.06,
+   "e": 45.02
+  },
+  {
+   "text": "et tombe dans l'eau.",
+   "s": 45.02,
+   "e": 46.86
+  },
+  {
+   "text": "Le pont aura dans\u00e9 quatre mois,",
+   "s": 46.86,
+   "e": 48.22
+  },
+  {
+   "text": "et le seul passager perdu est un petit chien.",
+   "s": 48.22,
+   "e": 51.16
+  }
+ ]
+}
