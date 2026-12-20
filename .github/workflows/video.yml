@@ -108,6 +108,21 @@ jobs:
             Ne lance PAS le rendu complet. Termine par : git add episodes/${{ steps.slug.outputs.slug }} series.json ;
             git commit -m "Add episode ${{ steps.slug.outputs.slug }}" ; git pull --rebase ; git push.
             Si quelque chose bloque (voix illisible, script absent), écris le problème dans episodes/${{ steps.slug.outputs.slug }}/PROBLEME.md, commite et arrête-toi.
+      - name: Message d'erreur de Claude (si l'étape Claude a échoué)
+        if: ${{ failure() }}
+        run: |
+          F=/home/runner/work/_temp/claude-execution-output.json
+          [ -f "$F" ] || { echo "pas de journal Claude"; exit 0; }
+          python3 - "$F" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1])); d = d if isinstance(d, list) else [d]
+          for m in d:
+              if m.get("type") == "result":
+                  print("Claude a répondu :", m.get("result") or m.get("error") or "(aucun message)")
+              if m.get("type") == "assistant":
+                  for c in (m.get("message") or {}).get("content", []):
+                      if c.get("type") == "text": print("Claude :", c["text"][:400])
+          PY
       - name: Vérifier
         run: |
           git pull -q --rebase || git pull -q
