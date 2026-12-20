@@ -15,7 +15,7 @@ python3 "$TOOLS/run_audio.py" "$EP"                                     # audio.
 if [ "${AUTOSFX:-1}" != "0" ]; then                                    # bruitages automatiques : un son pour chaque chose qui bouge
   node "$TOOLS/events.mjs" "$EP" && python3 "$TOOLS/autosfx.py" "$EP" || echo "bruitages automatiques : échec, on garde ceux de audio.py"
 fi
-( cd "$EP" && python3 "$TOOLS/mix.py" voice.wav music.wav sfx.wav )     # -> mix_raw.wav (musique -12 dB, bruitages <= -8 dB : MUSIC_DB / SFX_DB pour changer)
+( cd "$EP" && python3 "$TOOLS/mix.py" voice.wav music.wav sfx.wav )     # -> mix_raw.wav (sans musique par défaut, bruitages <= -8 dB : MUSIC_DB=-12 ou "musique": true pour la remettre)
 # un seul gain linéaire jusqu'à -14 LUFS, puis un limiteur de crête (pas de compression)
 L=$(ffmpeg -nostats -i "$EP/mix_raw.wav" -af ebur128 -f null - 2>&1 | grep -E "^\s+I:" | tail -1 | awk '{print $2}')
 G=$(python3 -c "print(round(-14-($L),2))")
@@ -23,6 +23,10 @@ ffmpeg -v error -y -i "$EP/mix_raw.wav" -af "volume=${G}dB,alimiter=limit=0.89:l
 # sous-titres mot par mot (désactiver avec NOSUBS=1)
 VF="format=yuv420p"
 if [ -z "$NOSUBS" ]; then python3 "$TOOLS/subs.py" "$EP/words.json" "$EP/subs.ass"; VF="ass=$EP/subs.ass,format=yuv420p"; fi
+# miniature : avec un carton d'accroche ("accroche" dans meta.json), la couverture = une image du début avec la question et le cercle
+if [ -f "$EP/cover.ass" ] && [ -f "$FR/f0024.jpg" ]; then
+  ffmpeg -v error -y -i "$FR/f0024.jpg" -vf "ass=$EP/cover.ass" -q:v 2 "$EP/out/cover.jpg" && echo "miniature : image 24 + carton d'accroche"
+fi
 ffmpeg -v error -y -framerate 30 -i "$FR/f%04d.jpg" -i "$EP/mix.wav" -map 0:v:0 -map 1:a:0 -vf "$VF" \
   -c:v libx264 -preset slow -crf 17 -c:a aac -b:a 192k -shortest -movflags +faststart "$F"
 ffprobe -v error -show_entries format=duration -show_entries stream=width,height -of compact "$F"

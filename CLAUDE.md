@@ -36,6 +36,17 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
 - **Montrer l'enjeu.** S'il y a un danger (naufrage, incendie, faillite, bataille), on le voit : nuit, tempête, rochers, flammes, foule.
 - **Un héros qu'on suit.** Un personnage principal reconnaissable du début à la fin (même tenue, même couleur), plus au maximum
   deux personnages secondaires. Les autres sont des figurants en arrière-plan. 6 personnages différents = on ne sait plus qui est qui.
+- **Le carton d'accroche (obligatoire, 20/12/2026)** : pendant les 2 à 3 premières secondes, **la question est écrite en énorme en haut de l'image**
+  (2 à 4 mots par ligne, ligne 1 blanche, ligne 2 jaune, gros contour noir) et **un cercle jaune pulse autour de l'objet clé**.
+  C'est ce que font toutes les vidéos de Poxoux (1,3 M, 1,2 M, 971 k vues en une semaine) : « SABOTAGE ? », « FILE VIDE… IL SOURIT ? »,
+  « PEINTE EN NOIR… POURQUOI ? », « MÊME PAS FÊLÉE ». Sans le son, on comprend l'énigme en une demi-seconde.
+  Chez nous, la miniature montrait un bout de sous-titre au hasard (« SA POCHE », « QUI TIENT », « EN FÊTE ») qui ne dit rien.
+  Dans `meta.json` : `"accroche": { "texte": "PEINTE EN NOIR…|POURQUOI ?", "cercle": [x, y, r] }` (`|` = retour à la ligne ;
+  `x`, `y` = centre de l'objet en fraction de la largeur / hauteur, `r` = rayon en fraction de la largeur, lus sur l'image 24 rendue ;
+  `"fin": <s>` facultatif, sinon la fin de la 1re phrase, entre 1,5 et 3 s). `tools/subs.py` le dessine, et `tools/finish.sh` en fait
+  la miniature (`out/cover.jpg` = image 24 + carton). Le texte **pose la question sans donner la réponse**, en mots simples : le geste absurde
+  puis « POURQUOI ? », « IL SOURIT ? », « EXPRÈS ? », ou un constat qui étonne (« MÊME PAS FÊLÉE »). Garde le haut de l'image 0 libre
+  (ciel, mur) pour le texte, et l'objet clé entre 35 % et 65 % de la hauteur pour le cercle.
 - **L'objet clé en vedette.** L'objet dont parle l'histoire (lentille, rail, taxi, corde...) a au moins un plan rapproché où il remplit le cadre,
   et il change d'état sous nos yeux (il apparaît, se casse, se transforme, s'allume).
 - **La fin reboucle.** La dernière phrase et la dernière image renvoient à la première (même lieu ou même objet), pour donner envie de revoir.
@@ -113,10 +124,11 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   (boutons piétons, 123 s : 1,0×).
   La règle reste : **on s'arrête quand l'histoire est finie**, sans remplissage. 1080x1920, 30 i/s.
   Surveille le % regardé dans `stats.md` selon la durée et ajuste la fourchette si nos chiffres disent autre chose.
-- **Son** : **musique rapide et rythmée (110 à 130 BPM)**, jamais une nappe lente sous toute la vidéo ; elle peut ralentir ou se couper
-  une seconde juste avant le Climax, puis repartir plus fort. Musique à **−12 dB** sous la voix et bruitages ≤ −8 dB (toujours via `tools/mix.py`, réglables avec `MUSIC_DB` / `SFX_DB`) :
-  la voix doit rester claire sur un haut-parleur de téléphone. Sting sur le pivot (« Sauf que… »), bruitage sur chaque action visible
-  (chute, choc, vague, tonnerre, porte), final à ~−14 LUFS.
+- **Son** : **pas de musique** (décidé le 20/12/2026, comme Poxoux et les chaînes du même style qui font 1 M de vues par Short) :
+  la voix et les bruitages seulement, la voix bien claire sur un haut-parleur de téléphone. `tools/mix.py` ne met plus la musique
+  (`audio.py` peut encore la fabriquer, elle est ignorée) ; pour la remettre sur un épisode : `"musique": true` dans `meta.json` (−12 dB sous la voix)
+  ou `MUSIC_DB=-12`. Bruitages ≤ −8 dB (`SFX_DB`) : sting sur le pivot (« Sauf que… »), bruitage sur chaque action visible
+  (chute, choc, vague, tonnerre, porte), final à ~−14 LUFS. Sans musique, les bruitages comptent plus : aucun geste fort sans son.
 - **Sous-titres** : 1-2 mots, Montserrat gras blanc contour prune, centrés à 70 % de la hauteur, chiffres et mots-clés en jaune (`tools/subs.py`).
 
 ## Personnages 3D v6 (expérimental, 20/12/2026)
@@ -167,6 +179,9 @@ franches ; chez nous, trop de murs plats qui remplissent l'image, d'immeubles en
   bannières, torches, tables (modèles + `propKit`), **jamais une façade ou un mur nu qui remplit l'image**, jamais une rue d'immeubles-cubes vides.
 - **Densité** : dans chaque plan avec personnages, au moins **8 objets lisibles** dans le champ derrière eux, à des profondeurs différentes,
   et des objets **sur** les meubles (bocaux sur le comptoir, livres sur l'étagère, bougie sur la table : `K.sur(...)` dans les styles).
+- **Décors un peu moins saturés** (20/12/2026, demandé après comparaison avec Poxoux) : le moteur baisse la saturation de toute l'image
+  d'environ 15 % (`DECOR_SAT`, 0.85 par défaut) et relève d'autant les cartes des personnages : les costumes restent francs, les murs et sols
+  crient moins. `export const DECOR_SAT = 1` dans `story.js` pour l'ancien rendu, 0.75 pour encore plus calme.
 - **Couleurs** : chaque décor a 3 à 4 couleurs franches qui se répondent (mur, lambris, sol, objets) ; une seule couleur ne couvre jamais
   plus de la moitié de l'image ; **le vert n'est jamais la couleur principale** (sol, collines, murs) : la végétation reste en touches.
 - **Lumières qu'on voit** : une lampe allumée, une fenêtre lumineuse, une torche ou une bougie dans les intérieurs (les styles le font seuls ;
@@ -355,11 +370,13 @@ Les fichiers générés (`engine/lib/`, `engine/toonbase.js`, `engine/toon.js`, 
    Désactiver : `"autoSfx": false` dans meta.json.
    Tester : `python3 tools/run_audio.py episodes/<slug> && node tools/events.mjs episodes/<slug> && python3 tools/autosfx.py episodes/<slug>
    && (cd episodes/<slug> && python3 ../../tools/mix.py voice.wav music.wav sfx.wav)`.
-9. Écrire `episodes/<slug>/meta.json` : `{ "slug", "total": <images>, "title": "<titre court>", "youtube_title", "description", "hashtags", "tiktok" }`
+9. Écrire `episodes/<slug>/meta.json` : `{ "slug", "total": <images>, "title": "<titre court>", "youtube_title", "description", "hashtags", "tiktok", "accroche" }`
+   (`accroche` : le carton-question et le cercle jaune, voir « Le carton d'accroche » dans la règle n°1 ; rends l'image 24 pour placer le cercle)
    (titre ≤ 45 caractères, un seul mot en majuscules, description courte + « Pourkoipa ? 🤔 », hashtags #pourkoipa + 5-7 pertinents + #shorts),
    **titre = le paradoxe ou l'action absurde avec son but**, dit comme un fait (« Ce boulet ne bouge pas… c'est la Terre qui tourne »,
    « Il a fait X pour Y… »), jamais la formule « … tout le monde rit » / « … tout le quartier rit » (11 titres, médiane 1 199 vues, sous
-   la médiane de la chaîne) ni la même tournure que les 3 titres précédents,
+   la médiane de la chaîne) ni la même tournure que les 3 titres précédents. Les deux formes qui font les millions de vues chez Poxoux :
+   « Il a [geste absurde]… [ce que ça fait] » (« Il taillade ses pneus neufs la veille de la course… ») et « Pourquoi ce [objet] [fait une chose bizarre] ? »,
    plus `"keywords"` : 8 à 12 mots-clés de recherche **en français**, ce que les gens tapent vraiment pour trouver ce sujet
    (le nom de la personne ou de l'objet, l'événement, la question : « pénicilline », « alexander fleming », « découverte de la pénicilline »,
    « invention par accident »), du plus précis au plus large. Jamais de mot-clé hors sujet ou en anglais pour attirer du volume.
@@ -509,6 +526,13 @@ de 2 276 vues contre 1 368 pour les histoires vraies sans moqueur. **Chaque scri
   porte sur le dernier épisode : deux vidéos de la famille ne se suivent jamais (les tendances s'intercalent), mais elles ne partagent ni
   l'objet, ni le lieu, ni le phénomène. Si `stats.md` montre, après 4 vidéos de la famille, qu'elles restent sous 1,5 × la médiane, reviens
   à la règle générale et note-le ici.
+- **La famille « il fait l'inverse » : l'autre Histoire vraie, quand les tendances n'imposent rien** (20/12/2026, d'après Poxoux : 6 Shorts
+  entre 420 k et 1,3 M de vues en une semaine, même format que nous). Le héros fait **exprès le contraire de ce qu'il faudrait**, et c'est ça qui le sauve :
+  nourrir l'armée qui vient brûler son village, taillader ses pneus neufs la veille de la course, sourire devant une file vide, peindre sa citerne en noir,
+  se garer dans l'herbe en pleine course. Le geste se montre en une image, le moqueur est fourni par l'histoire (« il est fou »), et l'explication
+  retourne tout. On reprend **la logique**, jamais leurs histoires : un sujet qu'ils ont fait ne passe pas le test « frais ». Dans `NOTES.md` :
+  « Famille « l'inverse » : oui (le geste, ce qu'il fallait faire, pourquoi l'inverse marche) ». Les sujets sont dans la section « Il fait l'inverse »
+  de `sujets.md` ; le générateur en trouve d'autres (histoire vraie, deux sources).
 - Écris dans `NOTES.md` une ligne « Chiffres : » (ex. « les 3 meilleures sont des expériences de science qu'on peut montrer avec un objet :
   je reste dans cette famille avec un autre objet »).
 - **Notre public** (partie de `stats.md`, si les secrets Analytics sont là) : âge et genre, pays, sources de trafic, et la **rétention**

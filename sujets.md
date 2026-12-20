@@ -73,3 +73,14 @@ Liste vide : Claude part des tendances (`trends.md`, section « Ce qui explose �
   * La couleur de l'emballage change le goût qu'on croit sentir (frites, chips, boissons) : seulement si une étude solide le confirme, sinon passer.
   * Science : une partie des cendres de Clyde Tombaugh, découvreur de Pluton, est partie vers Pluton à bord de la sonde New Horizons.
 -->
+
+## Il fait l'inverse (20/12/2026)
+<!-- L'autre Histoire vraie quand les tendances n'imposent rien (CLAUDE.md, famille « il fait l'inverse », logique de Poxoux) :
+     le héros fait EXPRÈS le contraire de ce qu'il faudrait, et ça le sauve. Tout ce qui est « à vérifier » l'est AVANT d'écrire, avec deux sources ;
+     si le cœur ne tient pas, cocher « -> passé (raison) » et prendre le suivant. Jamais un sujet déjà fait par Poxoux (miel à l'armée, pneus tailladés,
+     pont gratuit, pilote de F1 dans l'herbe, larme de verre, citerne noire, fusil tordu...). -->
+- [ ] Le monde insolite : pendant la Première Guerre, des navires sont peints de rayures folles (camouflage « dazzle ») au lieu d'être gris. Carton : « DES RAYURES…|POUR SE CACHER ? ». L'inverse : se faire voir au lieu de se cacher ; le truc : le sous-marin voit le bateau, mais ne sait plus dans quel sens ni à quelle vitesse il va (à vérifier : efficacité discutée, dire « on pensait que »). Moqueurs : les marins et la presse (à vérifier).
+- [ ] Le monde insolite : pour éteindre un puits de pétrole en feu, on le fait exploser. Carton : « UN FEU…|IL LE FAIT SAUTER ? ». Le truc : l'explosion prend l'oxygène et souffle la flamme, comme quand tu souffles une bougie (à vérifier : puits du Koweït en 1991 ou autre cas sourcé, et méthode exacte).
+- [ ] Le monde insolite : des pompiers allument un feu devant un incendie de forêt (contre-feu). Carton : « UN INCENDIE…|IL EN ALLUME UN ? ». Le truc : le contre-feu brûle ce que le grand feu allait manger, il n'a plus rien devant lui (à vérifier : un cas précis et sourcé, sans victimes montrées).
+- [ ] Le monde insolite : pour sauver leur ville assiégée, les Hollandais cassent leurs propres digues et noient leurs champs (Leyde, XVIe siècle). Carton : « IL INONDE…|SON PROPRE PAYS ? ». Le truc : l'eau fait fuir l'armée et porte les bateaux de secours jusqu'aux murs (à vérifier : dates, ce que les sources disent du résultat).
+- [ ] La science qu'on peut voir : un médecin donne volontairement une maladie de vache pour protéger de la variole (vaccine). Carton : « IL LE REND MALADE…|POUR LE SAUVER ? ». Le truc : le corps apprend sur une maladie faible à battre la forte (à vérifier : deux sources, ne pas montrer l'enfant de façon choquante).
