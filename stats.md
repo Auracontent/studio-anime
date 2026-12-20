@@ -14,13 +14,13 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | Les TAXIS qui ont sauvé Paris en 1914 🚕 | Histoire vraie | 69 s | 1757 | 1.34× | 2.8 % | 54.3 % | 7 |  |
 | Tout le monde riait de son mur… jusqu'à la tempête 🧱 | Vie quotidienne | 61 s | 3894 | 2.96× | 1.3 % | 74.4 % | 6 | vie quotidienne (chantier), émotion = patience / fierté face à la moqu |
 | Elle est tombée dix fois… puis plus jamais 🚲 | Vie quotidienne | 45 s | 2446 | 1.86× | 1.8 % | 64.3 % | 6 | vie quotidienne (école, cour de récréation), émotion = persévérance /  |
-| Ce facteur a bâti un PALAIS avec des cailloux 🏰 | Histoire vraie | 53 s | 1713 | 1.3× | 4.4 % | 53.0 % | 6 | métier insolite / art naïf, 1879-1912, français (Drôme). Différent des |
+| Ce facteur a bâti un PALAIS avec des cailloux 🏰 | Histoire vraie | 53 s | 1714 | 1.3× | 4.4 % | 53.0 % | 6 | métier insolite / art naïf, 1879-1912, français (Drôme). Différent des |
 | Pourquoi HUIT hommes tirent comme quatre 🪢 | Histoire vraie | 61 s | 1288 | 0.98× | 2.6 % | 49.9 % | 6 | psychologie, fin XIXe / 1913 puis années 1970, universel avec un cherc |
 | Il saute à l'ENVERS… tout le monde rit 🤸 | Histoire vraie | 61 s | 3113 | 2.37× | 1.8 % | 64.8 % | 5 | sport / physique, 1968, États-Unis (Oregon puis Mexico), universel. Di |
 | Ils ont payé pour tuer les rats… il y en a eu PLUS 🐀 | Histoire vraie | 42 s | 1306 | 0.99× | 3.2 % | 54.5 % | 5 | argent / incitations (catégorie jamais traitée), 1902, universel avec  |
 | Cet empereur a taxé les TOILETTES 🪙 | Histoire vraie | 70 s | 1114 | 0.85× | 3.1 % | 40.9 % | 5 | argent / impôt (catégorie rare chez nous), Antiquité romaine, Rome. Di |
 | Il remplit son sac de PIERRES… tout le monde rit 🎒 | Vie quotidienne | 67 s | 3999 | 3.04× | 0.7 % | 68.8 % | 4 | vie quotidienne (chemin d'école puis sentier de colline en automne), é |
-| Il se moque de ses CUILLÈRES… puis ses verres explosent 🥄 | Vie quotidienne | 73 s | 2712 | 2.06× | 2.6 % | 60.2 % | 4 | émotion = prévoyance tranquille / modestie face à l'esbroufe ; lieu =  |
+| Il se moque de ses CUILLÈRES… puis ses verres explosent 🥄 | Vie quotidienne | 73 s | 2716 | 2.07× | 2.6 % | 60.2 % | 4 | émotion = prévoyance tranquille / modestie face à l'esbroufe ; lieu =  |
 | Pourquoi la SNCF CHAUFFE ses rails en hiver ? 🔥 | Histoire vraie | 55 s | 2367 | 1.8× | 2.2 % | 69.7 % | 4 |  |
 | Ce canari s'évanouissait exprès pour sauver les mineurs 🐤 | Histoire vraie | 46 s | 2141 | 1.63× | 2.2 % | 66.4 % | 4 | métier insolite / science, fin XIXe-XXe, universel (Grande-Bretagne) ; |
 | Il ne savait pas coudre… mais il a cousu quand même 🧵 | Vie quotidienne | 56 s | 2136 | 1.63× | 2.0 % | 75.8 % | 4 | vie quotidienne (chambre la nuit puis salle des fêtes d'école), émotio |
@@ -31,7 +31,7 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | L'armée a perdu contre des OISEAUX 🦤 | Histoire vraie | 65 s | 1103 | 0.84× | 2.5 % | 43.7 % | 4 | guerre/animaux, 1932, Australie, ton drôle. Différent des 3 derniers ( |
 | Il met un pot de terre au FRIGO… tout l'immeuble rit 🌷 | Vie quotidienne | 65 s | 1083 | 0.82× | 2.0 % | 51.6 % | 4 | vie quotidienne (cour d'immeuble, balcon, cuisine ; automne -> hiver - |
 | Le patron était malade… elle a fait le pain pour tout le vil | Vie quotidienne | 64 s | 1053 | 0.8× | 2.8 % | 36.5 % | 4 | vie quotidienne (boulangerie, de la nuit à l'aube), émotion = confianc |
-| Ce pilote pose un Boeing… EN TRAVERS, sans moteur ✈️ | Histoire vraie | 65 s | 2574 | 1.96× | 2.5 % | 80.7 % | 3 | aviation / accident évité, 1983, Canada (Manitoba), universel. Différe |
+| Ce pilote pose un Boeing… EN TRAVERS, sans moteur ✈️ | Histoire vraie | 65 s | 2623 | 2.0× | 2.5 % | 80.7 % | 3 | aviation / accident évité, 1983, Canada (Manitoba), universel. Différe |
 | Il a oublié de ranger son labo… et ça a sauvé des millions d | Histoire vraie | 43 s | 1882 | 1.43× | 2.2 % | 59.0 % | 3 | science / médecine, 1928, universel (Londres, hôpital St Mary's). Prem |
 | Le faux Paris qui a détourné les bombes allemandes 💣 #ww1 #s | Histoire vraie | 61 s | 1798 | 1.37× | 2.4 % | 57.7 % | 3 |  |
 | Il débranche sa pile… et le télégraphe MARCHE ☀️ | Histoire vraie | 70 s | 1458 | 1.11× | 2.5 % | 59.4 % | 3 | science/histoire de la technique, 1859, États-Unis (Boston, Portland). |
@@ -52,27 +52,27 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | Personne n'a trouvé le poids de ce bœuf… sauf la foule 🐂 | Histoire vraie | 43 s | 547 | 0.42× | 2.7 % | 53.3 % | 2 |  |
 | Ce pont ne se construit pas… il POUSSE 🌳 | Histoire vraie | 74 s | 1585 | 1.21× | 1.6 % | 48.3 % | 1 | ingénierie / nature (catégorie « guerre » dernier HV = émeus ; ensuite |
 | Tout Paris a prêté de l'argent à un coffre vide 🔒 | Histoire vraie | 50 s | 1292 | 0.98× | 2.4 % | 70.2 % | 1 |  |
-| Il rampe sur l'étang gelé avec une ÉCHELLE 🪜 | Vie quotidienne | 66 s | 1266 | 0.96× | 2.5 % | 58.2 % | 1 | émotion = prévoyance tranquille / modestie face à la fanfaronnade ; li |
-| Elle arrose son fort de neige… tout le monde rit ⛄ | Vie quotidienne | 63 s | 1199 | 0.91× | 1.4 % | 53.7 % | 1 | vie quotidienne (jardin enneigé / rue de quartier, plein hiver), émoti |
-| Elle a dessiné le fond de l'OCÉAN… sans y aller 🌊 | Histoire vraie | 72 s | 1183 | 0.9× | 3.0 % | 45.9 % | 1 | science / géologie, années 1950, États-Unis (New York, labo Lamont) pu |
+| Il rampe sur l'étang gelé avec une ÉCHELLE 🪜 | Vie quotidienne | 66 s | 1279 | 0.97× | 2.5 % | 58.2 % | 1 | émotion = prévoyance tranquille / modestie face à la fanfaronnade ; li |
+| Elle arrose son fort de neige… tout le monde rit ⛄ | Vie quotidienne | 63 s | 1201 | 0.91× | 1.4 % | 53.7 % | 1 | vie quotidienne (jardin enneigé / rue de quartier, plein hiver), émoti |
+| Elle a dessiné le fond de l'OCÉAN… sans y aller 🌊 | Histoire vraie | 72 s | 1184 | 0.9× | 3.0 % | 45.9 % | 1 | science / géologie, années 1950, États-Unis (New York, labo Lamont) pu |
 | Ce ballon tord l'eau du robinet… sans la toucher 🎈 | Histoire vraie | 76 s | 1135 | 0.86× | 2.6 % | 40.1 % | 1 | physique (électricité statique), XVIIIe (1746), français (cour, Paris) |
-| Il a posé un dôme géant dans le vide… sans rien dessous 🏛️ | Histoire vraie | 73 s | 2063 | 1.57× | 1.6 % | 59.9 % | 0 | ingénierie / architecture, 1420-1436, Italie (Florence), universel. Di |
-| Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 | Histoire vraie | 66 s | 1314 | 1.0× | 2.1 % | 48.1 % | 0 | espace / ingénierie-science, 1920-1926 puis 1969, États-Unis (Massachu |
+| Il a posé un dôme géant dans le vide… sans rien dessous 🏛️ | Histoire vraie | 73 s | 2065 | 1.57× | 1.6 % | 59.9 % | 0 | ingénierie / architecture, 1420-1436, Italie (Florence), universel. Di |
+| Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 | Histoire vraie | 66 s | 1315 | 1.0× | 2.1 % | 48.1 % | 0 | espace / ingénierie-science, 1920-1926 puis 1969, États-Unis (Massachu |
 | Il visse une TIGE de fer sur son toit… tout le quartier veut | Histoire vraie | 69 s | 1314 | 1.0× | 2.7 % | 71.0 % | 0 | science / droit (procès), 1783, France (Saint-Omer, Artois), français  |
 | Ils traversent l'océan sur des TRONCS… les experts rient 🌊 | Histoire vraie | 66 s | 1196 | 0.91× | 1.9 % | 43.6 % | 0 | exploration / mer, 1947, Pérou -> Pacifique -> Polynésie, universel. D |
 | Elle prend la voiture de son mari en CACHETTE 🚗 | Histoire vraie | 69 s | 1188 | 0.9× | 2.9 % | 55.4 % | 0 | transport / invention, 1888, Allemagne (Mannheim -> Pforzheim), univer |
 | Ce carnet est encore DANGEREUX… après cent ans 📓 | Histoire vraie | 70 s | 1119 | 0.85× | 2.9 % | 46.6 % | 0 | science/histoire des sciences (radioactivité), 1898-1904 puis aujourd' |
 | Elle pose son carrelage de TRAVERS… tout le monde rit 🔧 | Vie quotidienne | 72 s | 1113 | 0.85× | 2.8 % | 57.3 % | 0 | fiction du quotidien, métier / fierté du travail bien fait malgré la m |
 | Il a gagné le MARATHON olympique… en voiture 🚗 | Histoire vraie | 70 s | 1092 | 0.83× | 2.4 % | 49.1 % | 0 | sport / triche, 1904, États-Unis (Saint-Louis), universel. Différent d |
+| Ce cheval comptait… en lisant leur visage 🐴 | Histoire vraie | 64 s | 1033 | 0.79× | 3.3 % | – % | – | psychologie / animal, Berlin, 1904 (dit « il y a plus de cent ans »),  |
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Une cuillère d'huile a calmé tout un étang 🌊 : 965 vues en 9.1 h
-- Ce médecin a sauvé des mères… avec une bassine 🪣 : 1061 vues en 15.0 h
-- Son frère se moquait de ses lanternes… jusqu'à la nuit noire 🏮 : 1178 vues en 33.1 h
-- Ce cheval comptait… en lisant leur visage 🐴 : 1019 vues en 39.0 h
+- Une cuillère d'huile a calmé tout un étang 🌊 : 1077 vues en 19.2 h
+- Ce médecin a sauvé des mères… avec une bassine 🪣 : 1095 vues en 25.0 h
+- Son frère se moquait de ses lanternes… jusqu'à la nuit noire 🏮 : 1198 vues en 43.2 h
 
-**Histoire vraie** : 37 vidéos, médiane 1314 vues, 55.8 % regardé en moyenne, 123 abonnés gagnés
+**Histoire vraie** : 38 vidéos, médiane 1310 vues, 54.4 % regardé en moyenne, 123 abonnés gagnés
 
 **Vie quotidienne** : 21 vidéos, médiane 1563 vues, 59.7 % regardé en moyenne, 80 abonnés gagnés
 
@@ -95,6 +95,7 @@ SHORTS 96 % · YT_SEARCH 2 % · YT_OTHER_PAGE 1 % · YT_CHANNEL 0 % · SUBSCRIBE
 
 | Vidéo | 10 % | 25 % | 50 % | 75 % | 95 % |
 |---|---:|---:|---:|---:|---:|
+| Ce médecin a sauvé des mères… avec une bassine 🪣 | – | – | – | – | – |
 | Son frère se moquait de ses lanternes… jusqu'à la  | – | – | – | – | – |
 | Ce cheval comptait… en lisant leur visage 🐴 | – | – | – | – | – |
 | Il rampe sur l'étang gelé avec une ÉCHELLE 🪜 | 100 % | 66 % | 50 % | 46 % | 40 % |
@@ -104,4 +105,3 @@ SHORTS 96 % · YT_SEARCH 2 % · YT_OTHER_PAGE 1 % · YT_CHANNEL 0 % · SUBSCRIBE
 | Il peint des YEUX sur ses vaches… et les lions ren | 94 % | 73 % | 63 % | 53 % | 46 % |
 | Il se moque de ses CUILLÈRES… puis ses verres expl | 89 % | 65 % | 56 % | 50 % | 41 % |
 | Un journal se moque de sa FUSÉE… 49 ans plus tard  | 82 % | 50 % | 41 % | 37 % | 33 % |
-| Elle pose son carrelage de TRAVERS… tout le monde  | 94 % | 60 % | 52 % | 48 % | 40 % |
