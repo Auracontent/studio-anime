@@ -28,9 +28,12 @@ for k, g in enumerate(groups):
 # ---------- hook card ----------
 YEL = r"&H2BD8FF&"
 def ring(cx, cy, r, t0, t1, anim):
-    k = 0.5523 * r
-    path = (f"m 0 {-r:.0f} b {k:.0f} {-r:.0f} {r:.0f} {-k:.0f} {r:.0f} 0 b {r:.0f} {k:.0f} {k:.0f} {r:.0f} 0 {r:.0f} "
-            f"b {-k:.0f} {r:.0f} {-r:.0f} {k:.0f} {-r:.0f} 0 b {-r:.0f} {-k:.0f} {-k:.0f} {-r:.0f} 0 {-r:.0f}")
+    # libass places a drawing by its own (0, 0), not by its centre: with points from -r to +r the ring landed r px up and to
+    # the left of the object (boule-taipei, 20/12/2026). Draw it in the 0..2r box: \\an5 then centres that box on (cx, cy) and the pop / pulse scale around the centre.
+    k = 0.5523 * r; c = r
+    P = lambda x, y: f"{c + x:.0f} {c + y:.0f}"
+    path = (f"m {P(0, -r)} b {P(k, -r)} {P(r, -k)} {P(r, 0)} b {P(r, k)} {P(k, r)} {P(0, r)} "
+            f"b {P(-k, r)} {P(-r, k)} {P(-r, 0)} b {P(-r, -k)} {P(-k, -r)} {P(0, -r)}")
     pop = r"\fscx40\fscy40\t(0,180,\fscx112\fscy112)\t(180,300,\fscx100\fscy100)" if anim else ""
     pulse = "".join(rf"\t({a},{a + 300},\fscx107\fscy107)\t({a + 300},{a + 600},\fscx100\fscy100)" for a in range(300, 3000, 600)) if anim else ""
     base = rf"{{\an5\pos({cx:.0f},{cy:.0f})\1a&HFF&\shad0{pop}{pulse}"
