@@ -27,6 +27,8 @@ if [ ! -f engine/toonbase.js ]; then
   rm -rf /tmp/_cas && git clone -q --depth 1 https://github.com/mromidev/claude-animated-shorts /tmp/_cas
   node -e "const m=require('node:module'),fs=require('fs');fs.writeFileSync('engine/toonbase.js',m.stripTypeScriptTypes(fs.readFileSync('/tmp/_cas/templates/bridge/toon.ts','utf8'),{mode:'transform'}))" 2>/dev/null
 fi
+# 2b. Personnages 3D v6 (cartoon-shorts-kit, MIT) -> engine/char3/ (activés par épisode : export const CHAR3 = true)
+[ -f engine/char3/build.js ] || node tools/char3_port.mjs 2>/dev/null || echo "char3 indisponible : les épisodes CHAR3 garderont les cartes 2D"
 # 3. toon.js = toonbase + casting (à relancer après toute modification de engine/roman.js)
 cat engine/toonbase.js engine/roman.js > engine/toon.js
 # 4. Playwright (pilote du navigateur) + dépendances Python
