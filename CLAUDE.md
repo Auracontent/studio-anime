@@ -164,6 +164,9 @@ franches ; chez nous, trop de murs plats qui remplissent l'image, d'immeubles en
   bannières, torches, tables (modèles + `propKit`), **jamais une façade ou un mur nu qui remplit l'image**, jamais une rue d'immeubles-cubes vides.
 - **Densité** : dans chaque plan avec personnages, au moins **8 objets lisibles** dans le champ derrière eux, à des profondeurs différentes,
   et des objets **sur** les meubles (bocaux sur le comptoir, livres sur l'étagère, bougie sur la table : `K.sur(...)` dans les styles).
+- **Décors un peu moins saturés** (20/12/2026, demandé après comparaison avec Poxoux) : le moteur baisse la saturation de toute l'image
+  d'environ 15 % (`DECOR_SAT`, 0.85 par défaut) et relève d'autant les cartes des personnages : les costumes restent francs, les murs et sols
+  crient moins. `export const DECOR_SAT = 1` dans `story.js` pour l'ancien rendu, 0.75 pour encore plus calme.
 - **Couleurs** : chaque décor a 3 à 4 couleurs franches qui se répondent (mur, lambris, sol, objets) ; une seule couleur ne couvre jamais
   plus de la moitié de l'image ; **le vert n'est jamais la couleur principale** (sol, collines, murs) : la végétation reste en touches.
 - **Lumières qu'on voit** : une lampe allumée, une fenêtre lumineuse, une torche ou une bougie dans les intérieurs (les styles le font seuls ;

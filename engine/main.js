@@ -28,6 +28,9 @@ const rx = (a) => a * Math.PI / 180;
 // LOOK (2026-11-30, closer to the reference): soft 4-tone toon shading, bolder ink, a bit more colour, less haze and vignette.
 // An episode keeps the old look with `export const LOOK = 'v0'`.
 const LOOK1 = STORY.LOOK !== 'v0';
+// DECOR_SAT (2026-12-20): the whole picture is a bit less saturated (decors read calmer, like the channels that reach 1 M views),
+// and the character cards are pre-boosted by the inverse so costumes stay as vivid as before. export const DECOR_SAT = 1 for the old look.
+const DECOR_SAT = STORY.DECOR_SAT ?? 0.85, CARD_SATK = 1 / DECOR_SAT;
 const grad = (() => { const d = LOOK1 ? new Uint8Array([128, 128, 128, 255, 182, 182, 182, 255, 228, 228, 228, 255, 255, 255, 255, 255]) : new Uint8Array([90, 90, 90, 255, 255, 255, 255, 255]);
   const t = new THREE.DataTexture(d, LOOK1 ? 4 : 2, 1); t.minFilter = t.magFilter = LOOK1 ? THREE.LinearFilter : THREE.NearestFilter; t.needsUpdate = true; return t; })();
 const toon = (opts) => new THREE.MeshToonMaterial({ gradientMap: grad, ...opts });
@@ -144,9 +147,13 @@ class Card {
   draw(key, fn) {
     if (key === this.key) return; this.key = key;
     const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, CW, CH); g.setTransform(CW / 600, 0, 0, CH / 1000, 0, 0);
-    const p = new T.Pen(g); fn(p); this.cast = !!p.cast; this.t.needsUpdate = true;
+    const p = new T.Pen(g); fn(p); this.cast = !!p.cast;
+    if (CARD_SATK !== 1) { satTmp.width = CW; satTmp.height = CH; const q = satTmp.getContext('2d'); q.drawImage(this.c, 0, 0);
+      g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, CW, CH); g.filter = `saturate(${CARD_SATK})`; g.drawImage(satTmp, 0, 0); g.filter = 'none'; }
+    this.t.needsUpdate = true;
   }
 }
+const satTmp = document.createElement('canvas');
 const cards = []; const getCard = (i) => cards[i] || (cards[i] = new Card());
 
 // ---------- render targets & post ----------
@@ -230,7 +237,7 @@ function applyLight(L, f) {
   sun.color.set(L.sun); sun.intensity = L.sunI;
   scene.fog.color.set(L.fog); scene.fog.near = L.fogNear * (LOOK1 ? 1.6 : 1); scene.fog.far = L.fogFar * (LOOK1 ? 1.6 : 1);
   skyU.top.value.set(L.skyTop); skyU.hor.value.set(L.skyHor); skyU.sunCol.value.set(L.sunDisc || '#000'); skyU.sunSize.value = L.sunSize || 0;
-  inkU.sat.value = L.sat * (LOOK1 ? 1.06 : 1); inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
+  inkU.sat.value = L.sat * (LOOK1 ? 1.06 : 1) * DECOR_SAT; inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
   inkU.ao.value = L.ao ?? 0.7; inkU.aoR.value = L.aoR ?? 1.35; inkU.shTint.value.set(L.shadowTint || '#5d4a7a'); inkU.shAmt.value = L.shadowAmt ?? 0.22;
   if (WORLD.onLight) WORLD.onLight(L, f);
   // characters are lit by the scene (2026-11-30): the flat cards take a soft tint from the sun and sky colours of the mood
