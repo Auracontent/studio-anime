@@ -1,4 +1,4 @@
-# PLAN : La boule de Taipei (Histoire vraie, 50,65 s, 1520 images) — Série : La science qu'on peut voir
+# PLAN : La boule de Taipei (Histoire vraie, 52,45 s, 1574 images (voix régénérée, calage refait sur phrases.json whisper)) — Série : La science qu'on peut voir
 Héros : le visiteur moqueur (veste orange rayée, chapeau de paille). Second rôle : la guide (veste bleue). Aucun autre personnage.
 Décor : salon des visiteurs en haut d'une tour (vitres panoramiques sur les nuages), la boule d'acier dorée suspendue par 4 câbles, 4 vérins jaunes.
 La tour (tout le salon) penche à l'opposé de la boule (`S.roll = κ·φ`). Plant : aucun (aucun détail vérifié qui se prête au jeu).
