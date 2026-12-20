@@ -1,0 +1,225 @@
+{
+ "duration": 49.37,
+ "frames30": 1481,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.875
+  ],
+  [
+   2.348042,
+   2.468958
+  ],
+  [
+   2.592,
+   3.226125
+  ],
+  [
+   3.714667,
+   4.37525
+  ],
+  [
+   5.163458,
+   7.380042
+  ],
+  [
+   7.894375,
+   9.886208
+  ],
+  [
+   10.882208,
+   13.902167
+  ],
+  [
+   14.847125,
+   16.530167
+  ],
+  [
+   16.752875,
+   17.512958
+  ],
+  [
+   18.469375,
+   21.240833
+  ],
+  [
+   21.9795,
+   22.923208
+  ],
+  [
+   23.28875,
+   24.860917
+  ],
+  [
+   25.59,
+   26.90725
+  ],
+  [
+   27.370958,
+   29.229458
+  ],
+  [
+   29.480292,
+   29.885
+  ],
+  [
+   30.017042,
+   30.915167
+  ],
+  [
+   31.571125,
+   32.140792
+  ],
+  [
+   32.323542,
+   32.983833
+  ],
+  [
+   33.36,
+   34.099292
+  ],
+  [
+   34.8025,
+   36.841792
+  ],
+  [
+   37.461667,
+   41.005625
+  ],
+  [
+   41.921583,
+   42.933375
+  ],
+  [
+   43.326292,
+   44.891958
+  ],
+  [
+   45.741125,
+   49.37
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce cargo est peint de rayures folles,",
+   "s": 0.0,
+   "e": 1.82
+  },
+  {
+   "text": "en pleine guerre,",
+   "s": 2.14,
+   "e": 3.12
+  },
+  {
+   "text": "devant l'ennemi.",
+   "s": 3.66,
+   "e": 5.12
+  },
+  {
+   "text": "Un peintre de la marine britannique en a eu l'id\u00e9e,",
+   "s": 5.12,
+   "e": 7.9
+  },
+  {
+   "text": "et plus de quatre mille navires vont l'imiter.",
+   "s": 7.9,
+   "e": 9.88
+  },
+  {
+   "text": "Un matelot s'esclaffe :",
+   "s": 10.76,
+   "e": 11.653
+  },
+  {
+   "text": "\u00ab On dirait un z\u00e8bre tomb\u00e9 dans un pot de peinture !",
+   "s": 11.653,
+   "e": 14.27
+  },
+  {
+   "text": "\u00bb Le capitaine fait quand m\u00eame sortir le navire,",
+   "s": 14.27,
+   "e": 16.44
+  },
+  {
+   "text": "au milieu des sous-marins.",
+   "s": 16.44,
+   "e": 18.38
+  },
+  {
+   "text": "Les peintres ajoutent des cercles et de fausses vagues sur la coque.",
+   "s": 18.38,
+   "e": 21.22
+  },
+  {
+   "text": "Et pas deux bateaux pareils :",
+   "s": 21.82,
+   "e": 23.26
+  },
+  {
+   "text": "m\u00eame ses amis ne le reconnaissent plus.",
+   "s": 23.26,
+   "e": 24.84
+  },
+  {
+   "text": "Mais le but n'\u00e9tait pas de dispara\u00eetre.",
+   "s": 25.54,
+   "e": 26.84
+  },
+  {
+   "text": "Le sous-marin voit tr\u00e8s bien le cargo,",
+   "s": 27.4,
+   "e": 28.9
+  },
+  {
+   "text": "il ne sait plus o\u00f9 est l'avant.",
+   "s": 28.9,
+   "e": 31.58
+  },
+  {
+   "text": "Il vise donc un peu trop devant,",
+   "s": 31.58,
+   "e": 32.92
+  },
+  {
+   "text": "ou trop derri\u00e8re.",
+   "s": 32.92,
+   "e": 33.92
+  },
+  {
+   "text": "Comme quand tu essaies d'attraper une mouche qui zigzague.",
+   "s": 34.72,
+   "e": 37.26
+  },
+  {
+   "text": "Des chercheurs ont m\u00eame montr\u00e9 que ces motifs font para\u00eetre un objet plus lent.",
+   "s": 37.26,
+   "e": 40.98
+  },
+  {
+   "text": "La torpille file dans l'eau,",
+   "s": 41.84,
+   "e": 42.92
+  },
+  {
+   "text": "et passe loin derri\u00e8re le navire.",
+   "s": 42.92,
+   "e": 44.88
+  },
+  {
+   "text": "Le matelot,",
+   "s": 45.66,
+   "e": 46.36
+  },
+  {
+   "text": "bouche b\u00e9e,",
+   "s": 46.36,
+   "e": 47.12
+  },
+  {
+   "text": "regarde le z\u00e8bre rentrer tranquillement au port.",
+   "s": 47.12,
+   "e": 49.26
+  }
+ ]
+}
