@@ -26,7 +26,23 @@ b = Image.new('RGBA', (2560, 1440), BG + (255,))
 d = ImageDraw.Draw(b)
 for i in range(-20, 60):  # subtle diagonal stripes
     x = i * 90; d.polygon([(x, 0), (x + 40, 0), (x + 40 - 1440 * 0.5, 1440), (x - 1440 * 0.5, 1440)], fill=(44, 108, 224, 255))
-word(b, 'POURKOIPA', 1280, 740, 280, 32, accent=(8,))
+word(b, 'POURKOIPA', 1280, 668, 235, 26, accent=(8,))
+# "ABONNEZ-VOUS" button under the name, inside the band that phones show (y 508-931)
+def sub_button(img, cx, cy, text='ABONNEZ-VOUS', size=78):
+    f = ImageFont.truetype(FONT, size); bb = f.getbbox(text); tw, th = bb[2] - bb[0], bb[3] - bb[1]
+    bell = int(size * 0.95); pw, ph = tw + bell + 150, th + 64; x0, y0 = cx - pw // 2, cy - ph // 2
+    L = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle([x0 + 8, y0 + 12, x0 + pw + 8, y0 + ph + 12], ph // 2, fill=INK + (255,))          # drop shadow
+    d.rounded_rectangle([x0, y0, x0 + pw, y0 + ph], ph // 2, fill=(230, 33, 23, 255), outline=INK, width=9)  # red pill
+    bx, by = x0 + 62, cy - bell // 2                                                                       # little bell
+    d.pieslice([bx, by, bx + bell, by + bell * 1.5], 180, 360, fill=ACC, outline=INK, width=6)
+    d.rectangle([bx, by + bell * 0.72, bx + bell, by + bell * 0.86], fill=ACC, outline=INK, width=6)
+    d.ellipse([bx + bell * 0.38, by + bell * 0.84, bx + bell * 0.62, by + bell * 1.06], fill=ACC, outline=INK, width=5)
+    tx = bx + bell + 30 - bb[0]; ty = cy - th / 2 - bb[1]
+    d.text((tx + 3, ty + 6), text, font=f, fill=INK, stroke_width=7, stroke_fill=INK)
+    d.text((tx, ty), text, font=f, fill=FILL, stroke_width=7, stroke_fill=INK)
+    img.alpha_composite(L.rotate(-2, resample=Image.BICUBIC, center=(cx, cy)))
+sub_button(b, 1280, 852, size=70)
 b.convert('RGB').save('brand/Pourkoipa-banniere-2560x1440.jpg', quality=94)
 c = b.convert('RGB').copy(); ImageDraw.Draw(c).rectangle([507, 508, 2053, 931], outline=(0, 255, 120), width=6); c.resize((1280, 720)).save('/tmp/b2_check.jpg')
 # avatar 800x800: a big "P" with a "?" tucked in
