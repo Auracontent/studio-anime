@@ -926,3 +926,12 @@ export const mascot = (p, o = {}) => {
   const ty = hc + H.b + 0.42 * 2 * H.b; g.save(); g.font = "900 120px Montserrat, 'DejaVu Sans', sans-serif"; g.textAlign = "center"; g.textBaseline = "middle";
   g.lineWidth = 14; g.strokeStyle = "#271925"; g.strokeText("?", 300, ty); g.fillStyle = "#ffc72c"; g.fillText("?", 300, ty); g.restore();
 };
+
+// ---- personnages 3D v6 (engine/char3.js) : la coiffure en volume et l'objet tenu, dessinés seuls sur une carte transparente
+// (même dessin que les cartes v5), que char3.js colle devant la tête ou dans la main du personnage 3D.
+// Repère de la carte 600 x 1000 : tête de demi-largeur 100 px centrée en (300, 500) ; objet tenu saisi en (300, 500).
+export const hairOnly = (p, key) => {
+  const O = typeof key === "string" ? OUTFITS[key] : key; if (!O || !O.mop) return;
+  mopHair(p, O, { a: 100, b: 93 }, 300, 500, rad(-120), 7.2, 2, 0);
+};
+export const propOnly = (p, kind, u = 4.6) => heldProp(p, kind, 300, 500, 1, u, rad(-120));

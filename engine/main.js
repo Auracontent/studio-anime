@@ -10,6 +10,14 @@ const { TOTAL, shotAt, camAt, dofAt, lightFor, actorsAt, worldAt, fxAt } = STORY
 const DECK = STORY.DECK ?? 0;
 const envAt = STORY.envAt || (() => null);   // optional: 3D effects per frame (see fx3d.js)
 if (STORY.setupCast) STORY.setupCast(T);
+// Personnages 3D v6 (char3.js, cartoon-shorts-kit MIT) : opt-in par épisode, `export const CHAR3 = true` dans story.js.
+// TA = T dont romanFront peut être « interrogé » : drawActors y lit la tenue et les options de chaque personnage pour le construire en 3D.
+const C3 = STORY.CHAR3 ? await import('./char3.js').catch((e) => { console.warn('CHAR3 indisponible, cartes 2D :', e.message); return null; }) : null;
+// Décors un peu moins saturés en mode 3D (demande du 20/12/2026) : DECOR_SAT (0.85 par défaut avec CHAR3) multiplie la saturation
+// de l'image ; char3.js relève d'autant les couleurs des personnages, qui restent francs. Sans CHAR3 : 1 (aucun changement).
+const DECOR_SAT = STORY.DECOR_SAT ?? (C3 ? 0.85 : 1);
+if (C3) { C3.setPen(T.Pen); C3.setSatComp(1 / DECOR_SAT); }
+const TA = C3 ? { ...T, romanFront: (p, who, o) => { if (p && p.__probe) { p.__probe.who = who; p.__probe.o = o || {}; return; } return T.romanFront(p, who, o); } } : T;
 
 const QS = new URLSearchParams(location.search);
 const W = +(QS.get('w') || 1080), H = +(QS.get('h') || 1920);  // default vertical Short; ?w=&h= for stills (banner, logo)
@@ -230,7 +238,7 @@ function applyLight(L, f) {
   sun.color.set(L.sun); sun.intensity = L.sunI;
   scene.fog.color.set(L.fog); scene.fog.near = L.fogNear * (LOOK1 ? 1.6 : 1); scene.fog.far = L.fogFar * (LOOK1 ? 1.6 : 1);
   skyU.top.value.set(L.skyTop); skyU.hor.value.set(L.skyHor); skyU.sunCol.value.set(L.sunDisc || '#000'); skyU.sunSize.value = L.sunSize || 0;
-  inkU.sat.value = L.sat * (LOOK1 ? 1.06 : 1); inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
+  inkU.sat.value = L.sat * (LOOK1 ? 1.06 : 1) * DECOR_SAT; inkU.gain.value.set(L.gain || '#ffffff').multiplyScalar(L.exposure ?? 1); inkU.gam.value = L.gamma ?? 1;   // exposure: brightens the whole picture (interiors, night) inkU.lift.value.set(L.lift || '#000000');
   inkU.ao.value = L.ao ?? 0.7; inkU.aoR.value = L.aoR ?? 1.35; inkU.shTint.value.set(L.shadowTint || '#5d4a7a'); inkU.shAmt.value = L.shadowAmt ?? 0.22;
   if (WORLD.onLight) WORLD.onLight(L, f);
   // characters are lit by the scene (2026-11-30): the flat cards take a soft tint from the sun and sky colours of the mood
@@ -253,9 +261,20 @@ function placeSun(L, focus) {
 
 const cOff = new THREE.Color('#5a5048'), cBulb = new THREE.Color('#fff2c0'), cStr = new THREE.Color('#ffe9a8');
 let lastEif = -1, lastStr = -1;
+const groups3 = [];
+const probe3 = (a) => { if (!C3 || !a.draw) return null; const pr = { __probe: {} }; try { a.draw(pr); } catch (e) { return null; } return pr.__probe.who ? pr.__probe : null; };
 function drawActors(list, cam) {
   cards.forEach((c) => { c.mesh.visible = c.blob.visible = false; });
+  for (const g of groups3.splice(0)) { scene.remove(g); C3.disposeCharacter(g); }
+  const sunDir = C3 ? sun.position.clone().sub(sun.target.position).normalize() : null;
   list.forEach((a, i) => {
+    const q = probe3(a);
+    if (q) {   // personnage 3D v6 : la carte reste cachée, son ombre de contact est dessinée par le kit
+      const O = typeof q.who === 'string' ? T.OUTFITS[q.who] : q.who, CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;
+      const g = C3.buildActor3(typeof q.who === 'string' ? q.who : 'anon', O || {}, q.o, { ...a, s: (a.s || 1) / CK }, FRAME, {
+        camPos: cam.position, sunDir, T, lightColor: '#' + cardLight.getHexString(), ambient: '#' + cardLight.clone().lerp(hemi.color, 0.35).getHexString() });
+      scene.add(g); groups3.push(g); return;
+    }
     const c = getCard(i);
     c.draw(a.key, a.draw);
     c.mesh.visible = true; c.mesh.position.set(a.x + (a.dx || 0), a.y + (a.dy || 0), a.z);
@@ -337,7 +356,9 @@ function drawMascot(f) {
   }
   ovT.needsUpdate = true;
 }
+let FRAME = 0;
 function drawFrame(f, C, target) {
+  FRAME = f;
   const S = shotAt(f), L0 = lightFor(S, f), L = typeof L0 === 'string' ? mood(L0) : L0.mood ? mood(L0.mood, L0) : L0;   // lightFor may return a mood name (moods.js)
   applyLight(L, f);
   camera.position.set(...C.pos); camera.up.set(0, 1, 0); camera.lookAt(...C.look); camera.rotateZ(rx(C.roll || 0));
@@ -346,9 +367,9 @@ function drawFrame(f, C, target) {
   placeSun(L, new THREE.Vector3(...(C.shadowAt || C.look)));
   if (!plate.parent) scene.add(plate); placePlate(f);
   const CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;   // v5 characters are drawn on their card first, then scaled up (cards that are not characters keep their size)
-  const ACT = actorsAt(f, T).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
-  const MK = STORY.MARKS === false ? [] : marksFor(ACT, (k) => (f - k >= 0 ? actorsAt(f - k, T) : []), camera, f);   // automatic cartoon marks (marks.js)
-  drawActors([...ACT, ...(fxAt ? fxAt(f, T) : []), ...MK], camera);
+  const ACT = actorsAt(f, TA).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
+  const MK = STORY.MARKS === false ? [] : marksFor(ACT, (k) => (f - k >= 0 ? actorsAt(f - k, TA) : []), camera, f);   // automatic cartoon marks (marks.js)
+  drawActors([...ACT, ...(fxAt ? fxAt(f, TA) : []), ...MK], camera);
   const FXO = FX3D.update(envAt(f), f, camera);
   sky.position.copy(camera.position);
   for (const c of clouds) c.quaternion.copy(camera.quaternion);
@@ -392,12 +413,13 @@ const rayc = new THREE.Raycaster(), auV = new THREE.Vector3(), auN = new THREE.V
 const AXES = [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]].map((a) => new THREE.Vector3(...a));
 const shownInScene = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
 window.auditFrame = (f) => {
+  FRAME = f;
   const C = loopCam(f);
   camera.position.set(...C.pos); camera.up.set(0, 1, 0); camera.lookAt(...C.look); camera.rotateZ(rx(C.roll || 0));
   camera.fov = C.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
   WORLD.state(worldAt(f), f);
   const CK = T.CAST.v5 && T.CAST.scale ? T.CAST.scale : 1;
-  const ACT = actorsAt(f, T).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
+  const ACT = actorsAt(f, TA).map((a, i) => { const c = getCard(i); c.draw(a.key, a.draw); return c.cast && CK !== 1 ? { ...a, s: (a.s || 1) * CK } : a; });
   drawActors(ACT, camera);
   FX3D.update(envAt(f), f, camera);
   scene.updateMatrixWorld(true);

@@ -119,6 +119,21 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
   (chute, choc, vague, tonnerre, porte), final à ~−14 LUFS.
 - **Sous-titres** : 1-2 mots, Montserrat gras blanc contour prune, centrés à 70 % de la hauteur, chiffres et mots-clés en jaune (`tools/subs.py`).
 
+## Personnages 3D v6 (expérimental, 20/12/2026)
+- `export const CHAR3 = true` dans `story.js` : les personnages de `romanFront` deviennent de **vrais personnages 3D** (système de
+  cartoon-shorts-kit, MIT, porté par `tools/char3_port.mjs` dans `engine/char3/`, non versionné ; adaptateur `engine/char3.js`) :
+  corps en haricot autour d'un squelette, genoux et coudes pliés, pieds plantés, vêtements peints autour du corps (revers, boutons,
+  ceinture, rayures qui s'enroulent), ombrage qui suit le soleil, vraie ombre portée. Même tenue `OUTFITS`, mêmes `expr`, `L` / `R`,
+  `look`, `step` : rien à changer dans l'épisode. Sans `CHAR3`, rien ne change (images identiques au pixel près).
+- Aussi traduits : objets tenus (`holdL` / `holdR`, même dessin que les cartes, collé dans la main), coiffures en volume (`mop` :
+  même dessin que les cartes, collé devant la tête ; les autres cheveux = calotte du kit), cravate (avec `lapels`, `tie: false` pour
+  l'enlever, `tie: '<couleur>'`), boucle dorée (`belt`), `sit` (caisse ou `seat: 'stool'`), cape (`cape`), casque (`helmet`), foules
+  (`crowd` passe en 3D), **bouche qui parle** : `talk: true` (ou `talk: [f0, f1]`) sur les images de la réplique, d'après `phrases.json`.
+  Chapeaux : haut-de-forme, melon, couronne, casque, tricorne, paille, casquette (les autres coiffes deviennent une casquette).
+- **Décors un peu moins saturés en 3D** : `DECOR_SAT` (0.85 par défaut avec `CHAR3`) baisse la saturation de l'image et relève d'autant
+  les couleurs des personnages ; `export const DECOR_SAT = 1` pour garder les couleurs d'avant.
+  Démo et planche avant / après : `episodes/_demo-char3` (`node tools/render.mjs episodes/_demo-char3 /tmp/c3 "40,120,300,380"`).
+
 ## Décors remplis : vrais objets 3D (ce qui rapproche le plus de la référence)
 Comparaison du 30/11/2026 entre nos planches et la référence : la plus grosse différence n'est pas les personnages, ce sont les **décors**.
 Chez la référence, chaque plan est une pièce **pleine d'objets** (comptoir, étagères, cadres, lampes, carrelage, chaises), aux couleurs
