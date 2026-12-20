@@ -12,10 +12,10 @@ const envAt = STORY.envAt || (() => null);   // optional: 3D effects per frame (
 if (STORY.setupCast) STORY.setupCast(T);
 // Personnages 3D v6 (char3.js, cartoon-shorts-kit MIT) : opt-in par épisode, `export const CHAR3 = true` dans story.js.
 // TA = T dont romanFront peut être « interrogé » : drawActors y lit la tenue et les options de chaque personnage pour le construire en 3D.
-const C3 = STORY.CHAR3 ? await import('./char3.js').catch((e) => { console.warn('CHAR3 indisponible, cartes 2D :', e.message); return null; }) : null;
-// Décors un peu moins saturés en mode 3D (demande du 20/12/2026) : DECOR_SAT (0.85 par défaut avec CHAR3) multiplie la saturation
-// de l'image ; char3.js relève d'autant les couleurs des personnages, qui restent francs. Sans CHAR3 : 1 (aucun changement).
-const DECOR_SAT = STORY.DECOR_SAT ?? (C3 ? 0.85 : 1);
+const C3 = STORY.CHAR3 !== false ? await import('./char3.js').catch((e) => { console.warn('CHAR3 indisponible, cartes 2D :', e.message); return null; }) : null;
+// DECOR_SAT (2026-12-20): the whole picture is a bit less saturated (decors read calmer, like the channels that reach 1 M views);
+// character cards (and 3D characters with CHAR3) are pre-boosted by the inverse so costumes stay as vivid as before. export const DECOR_SAT = 1 for the old look.
+const DECOR_SAT = STORY.DECOR_SAT ?? 0.85, CARD_SATK = 1 / DECOR_SAT;
 if (C3) { C3.setPen(T.Pen); C3.setSatComp(1 / DECOR_SAT); }
 const TA = C3 ? { ...T, romanFront: (p, who, o) => { if (p && p.__probe) { p.__probe.who = who; p.__probe.o = o || {}; return; } return T.romanFront(p, who, o); } } : T;
 
@@ -36,9 +36,6 @@ const rx = (a) => a * Math.PI / 180;
 // LOOK (2026-11-30, closer to the reference): soft 4-tone toon shading, bolder ink, a bit more colour, less haze and vignette.
 // An episode keeps the old look with `export const LOOK = 'v0'`.
 const LOOK1 = STORY.LOOK !== 'v0';
-// DECOR_SAT (2026-12-20): the whole picture is a bit less saturated (decors read calmer, like the channels that reach 1 M views),
-// and the character cards are pre-boosted by the inverse so costumes stay as vivid as before. export const DECOR_SAT = 1 for the old look.
-const DECOR_SAT = STORY.DECOR_SAT ?? 0.85, CARD_SATK = 1 / DECOR_SAT;
 const grad = (() => { const d = LOOK1 ? new Uint8Array([128, 128, 128, 255, 182, 182, 182, 255, 228, 228, 228, 255, 255, 255, 255, 255]) : new Uint8Array([90, 90, 90, 255, 255, 255, 255, 255]);
   const t = new THREE.DataTexture(d, LOOK1 ? 4 : 2, 1); t.minFilter = t.magFilter = LOOK1 ? THREE.LinearFilter : THREE.NearestFilter; t.needsUpdate = true; return t; })();
 const toon = (opts) => new THREE.MeshToonMaterial({ gradientMap: grad, ...opts });
