@@ -41,7 +41,7 @@ def ring(cx, cy, r, t0, t1, anim):
             f"Dialogue: 3,{ts(t0)},{ts(t1)},H,,0,0,0,,{base}\\bord12\\3c{YEL}\\p1}}{path}"]
 def card(H, t0, t1, anim):
     lines = [l.strip().upper() for l in H["texte"].split("|") if l.strip()][:2]
-    out, y = [], 210
+    out, y = [], 300   # below y=240: the channel grid and YouTube thumbnails crop a 9:16 frame to 3:4 (y 240-1680), which cut line 1 at 210
     for i, l in enumerate(lines):
         last = i == len(lines) - 1 and len(lines) > 1
         fs = min(270 if last else 200, 1000 / ((0.56 if last else 0.60) * max(len(l), 1)))                 # Montserrat ExtraBold caps: ~0.6 em per letter -> the line fills the width
