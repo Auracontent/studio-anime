@@ -67,6 +67,34 @@ def episodes():
             if m.get(k): eps[norm(m[k])] = {"slug": d, "format": fmt}
     return eps
 
+def covers(vids, days=4):
+    import datetime, tempfile
+    try:
+        from huggingface_hub import HfApi, hf_hub_download
+    except ImportError: print("thumbnails: huggingface_hub missing, skipped"); return
+    tok = os.environ.get("HF_TOKEN"); repo = os.environ.get("HF_DATASET") or "soradata/studio-anime"
+    if not tok: print("thumbnails: HF_TOKEN missing, skipped"); return
+    hf = HfApi(token=tok); now = datetime.datetime.now(datetime.timezone.utc)
+    for v in vids:
+        if not v.get("slug"): continue
+        age = now - datetime.datetime.fromisoformat(v["pub"].replace("Z", "+00:00"))
+        if age > datetime.timedelta(days=days): continue
+        try: meta = json.load(open(hf_hub_download(repo, f"{v['slug']}/meta.json", repo_type="dataset", token=tok, force_download=True), encoding="utf-8"))
+        except Exception as e: print(f"thumbnail {v['slug']}: no meta on Hugging Face ({e.__class__.__name__})"); continue
+        if meta.get("thumb_set") or not meta.get("cover"): continue
+        st = (call("GET", "videos", {"part": "processingDetails", "id": v["id"]}).get("items") or [{}])[0].get("processingDetails", {}).get("processingStatus")
+        if st and st != "succeeded": print(f"thumbnail {v['slug']}: video still {st}, next run"); continue
+        try: img = open(hf_hub_download(repo, f"{v['slug']}/{meta['cover']}", repo_type="dataset", token=tok), "rb").read()
+        except Exception as e: print(f"thumbnail {v['slug']}: no cover ({e.__class__.__name__})"); continue
+        try: call("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set", {"videoId": v["id"], "uploadType": "media"}, data=img, ctype="image/jpeg", cost=50)
+        except urllib.error.HTTPError as e:
+            print(f"thumbnail {v['slug']}: refused ({e.code} {e.read().decode()[:200]})"); continue
+        print(f"thumbnail {v['slug']}: cover.jpg set on {v['id']}")
+        if DRY: continue
+        meta["thumb_set"] = True
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f: json.dump(meta, f, ensure_ascii=False, indent=1)
+        hf.upload_file(path_or_fileobj=f.name, path_in_repo=f"{v['slug']}/meta.json", repo_id=repo, repo_type="dataset", commit_message=f"{v['slug']}: YouTube thumbnail set")
+
 def main():
     global AT
     AT = token()
@@ -89,6 +117,12 @@ def main():
         v.update(e); v["series"] = next((k for k, l in S.items() if v["slug"] in l), None)
     vids.sort(key=lambda v: v["pub"])   # oldest first
     print(f"{len(vids)} public videos, {sum(1 for v in vids if v['slug'])} matched to an episode")
+
+    # ---------- custom thumbnail: our cover.jpg (hook question + ring) on recent Shorts ----------
+    # Zernio sends cover.jpg with the upload, but YouTube only applies a Short's custom thumbnail once the video has finished
+    # processing (thumbnails.set doc), so it was dropped and YouTube showed a frame of its choice. Set it here, after processing,
+    # once per video (marker "thumb_set" in the episode's meta.json on Hugging Face). Needs a verified channel and HF_TOKEN.
+    covers(vids)
 
     # ---------- playlists ----------
     mine = {p["snippet"]["title"]: p for p in pages("playlists", {"part": "snippet,status", "mine": "true"})}
