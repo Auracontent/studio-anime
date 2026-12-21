@@ -1,0 +1,380 @@
+{
+ "duration": 62.03,
+ "frames30": 1861,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.346667
+  ],
+  [
+   2.590667,
+   3.424958
+  ],
+  [
+   4.079167,
+   5.0895
+  ],
+  [
+   5.414708,
+   7.865875
+  ],
+  [
+   8.57975,
+   11.316375
+  ],
+  [
+   12.21625,
+   13.913167
+  ],
+  [
+   14.059167,
+   14.849292
+  ],
+  [
+   15.223792,
+   16.292125
+  ],
+  [
+   16.945667,
+   18.345667
+  ],
+  [
+   18.7825,
+   20.080708
+  ],
+  [
+   21.16675,
+   22.089708
+  ],
+  [
+   22.676167,
+   25.439708
+  ],
+  [
+   26.317375,
+   27.171458
+  ],
+  [
+   27.769667,
+   28.548125
+  ],
+  [
+   29.196,
+   29.5465
+  ],
+  [
+   29.79075,
+   30.331333
+  ],
+  [
+   30.870708,
+   31.4585
+  ],
+  [
+   32.006583,
+   32.390083
+  ],
+  [
+   32.775167,
+   33.361792
+  ],
+  [
+   33.659583,
+   34.009125
+  ],
+  [
+   34.805208,
+   35.316917
+  ],
+  [
+   35.547792,
+   36.075625
+  ],
+  [
+   36.978792,
+   37.621458
+  ],
+  [
+   38.087708,
+   38.688333
+  ],
+  [
+   39.100333,
+   39.971583
+  ],
+  [
+   41.065625,
+   42.101292
+  ],
+  [
+   42.285708,
+   42.732042
+  ],
+  [
+   43.496292,
+   43.881625
+  ],
+  [
+   44.197542,
+   45.841167
+  ],
+  [
+   46.48675,
+   48.242
+  ],
+  [
+   48.770792,
+   49.6665
+  ],
+  [
+   50.530667,
+   51.446708
+  ],
+  [
+   51.910292,
+   52.495292
+  ],
+  [
+   52.696583,
+   53.264792
+  ],
+  [
+   54.380625,
+   55.332542
+  ],
+  [
+   55.727375,
+   57.660292
+  ],
+  [
+   58.489083,
+   59.332792
+  ],
+  [
+   59.611583,
+   60.445083
+  ],
+  [
+   61.196125,
+   62.03
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on p\u00e9dale sur un v\u00e9lo qui n'avance pas,",
+   "s": 0.0,
+   "e": 2.28
+  },
+  {
+   "text": "dans une salle vide.",
+   "s": 2.52,
+   "e": 3.34
+  },
+  {
+   "text": "Karim a onze ans,",
+   "s": 3.34,
+   "e": 5.02
+  },
+  {
+   "text": "et ce soir,",
+   "s": 5.02,
+   "e": 5.92
+  },
+  {
+   "text": "son \u00e9cole joue le spectacle de No\u00ebl.",
+   "s": 6.04,
+   "e": 7.8
+  },
+  {
+   "text": "Il a coll\u00e9 un petit cylindre noir contre la roue du vieux v\u00e9lo.",
+   "s": 8.5,
+   "e": 11.3
+  },
+  {
+   "text": "Hugo arrive avec des projecteurs neufs,",
+   "s": 12.18,
+   "e": 14.0
+  },
+  {
+   "text": "et lui trouve un surnom :",
+   "s": 14.0,
+   "e": 15.28
+  },
+  {
+   "text": "\u00ab Monsieur P\u00e9dales !",
+   "s": 15.28,
+   "e": 16.64
+  },
+  {
+   "text": "\u00bb Il accroche m\u00eame un panneau sur le v\u00e9lo :",
+   "s": 16.64,
+   "e": 18.56
+  },
+  {
+   "text": "\u00ab Ici,",
+   "s": 18.56,
+   "e": 19.02
+  },
+  {
+   "text": "on recharge les mollets.",
+   "s": 19.2,
+   "e": 20.08
+  },
+  {
+   "text": "\u00bb Dehors,",
+   "s": 20.08,
+   "e": 21.44
+  },
+  {
+   "text": "le vent se l\u00e8ve.",
+   "s": 21.52,
+   "e": 22.62
+  },
+  {
+   "text": "Hugo parie son bonnet que ce v\u00e9lo ne servira \u00e0 rien.",
+   "s": 22.62,
+   "e": 25.38
+  },
+  {
+   "text": "Le spectacle commence.",
+   "s": 26.16,
+   "e": 27.02
+  },
+  {
+   "text": "Hugo monte sur sc\u00e8ne.",
+   "s": 27.66,
+   "e": 28.52
+  },
+  {
+   "text": "Soudain,",
+   "s": 29.12,
+   "e": 29.56
+  },
+  {
+   "text": "un \u00e9clair,",
+   "s": 29.8,
+   "e": 30.26
+  },
+  {
+   "text": "et tout s'\u00e9teint :",
+   "s": 30.7,
+   "e": 31.94
+  },
+  {
+   "text": "salle,",
+   "s": 31.94,
+   "e": 32.34
+  },
+  {
+   "text": "projecteurs,",
+   "s": 32.34,
+   "e": 33.68
+  },
+  {
+   "text": "micro.",
+   "s": 33.68,
+   "e": 33.9
+  },
+  {
+   "text": "Dans le noir,",
+   "s": 34.66,
+   "e": 35.16
+  },
+  {
+   "text": "les petits pleurent.",
+   "s": 35.54,
+   "e": 36.88
+  },
+  {
+   "text": "Hugo souffle :",
+   "s": 36.88,
+   "e": 37.9
+  },
+  {
+   "text": "\u00ab G\u00e9nial,",
+   "s": 37.9,
+   "e": 38.6
+  },
+  {
+   "text": "on chante pour les ombres.",
+   "s": 39.02,
+   "e": 39.94
+  },
+  {
+   "text": "\u00bb Karim saute sur la selle,",
+   "s": 39.94,
+   "e": 42.1
+  },
+  {
+   "text": "l'air inquiet.",
+   "s": 42.1,
+   "e": 42.7
+  },
+  {
+   "text": "Le truc,",
+   "s": 43.48,
+   "e": 43.82
+  },
+  {
+   "text": "c'est que ce cylindre est une dynamo.",
+   "s": 43.82,
+   "e": 45.84
+  },
+  {
+   "text": "Dedans,",
+   "s": 46.4,
+   "e": 46.84
+  },
+  {
+   "text": "un aimant tourne pr\u00e8s d'un fil :",
+   "s": 46.9,
+   "e": 48.68
+  },
+  {
+   "text": "\u00e7a fait de l'\u00e9lectricit\u00e9.",
+   "s": 48.68,
+   "e": 50.3
+  },
+  {
+   "text": "Comme la lampe d'un vieux v\u00e9lo,",
+   "s": 50.3,
+   "e": 51.4
+  },
+  {
+   "text": "plus tu p\u00e9dales,",
+   "s": 51.84,
+   "e": 52.44
+  },
+  {
+   "text": "plus elle brille.",
+   "s": 52.66,
+   "e": 53.18
+  },
+  {
+   "text": "La guirlande s'allume,",
+   "s": 54.2,
+   "e": 55.24
+  },
+  {
+   "text": "et les enfants chantent sans rater une note.",
+   "s": 55.24,
+   "e": 57.62
+  },
+  {
+   "text": "\u00c0 la derni\u00e8re chanson,",
+   "s": 58.2,
+   "e": 59.28
+  },
+  {
+   "text": "c'est Hugo qui p\u00e9dale,",
+   "s": 59.28,
+   "e": 60.44
+  },
+  {
+   "text": "son bonnet sur les yeux.",
+   "s": 60.98,
+   "e": 61.96
+  }
+ ]
+}
