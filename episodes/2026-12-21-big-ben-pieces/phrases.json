@@ -1,0 +1,221 @@
+{
+ "duration": 45.22,
+ "frames30": 1357,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.062875
+  ],
+  [
+   1.285542,
+   3.360917
+  ],
+  [
+   3.83925,
+   3.919667
+  ],
+  [
+   4.124542,
+   5.581375
+  ],
+  [
+   5.935917,
+   6.032333
+  ],
+  [
+   6.162708,
+   7.140708
+  ],
+  [
+   7.790042,
+   8.455167
+  ],
+  [
+   8.881792,
+   10.31225
+  ],
+  [
+   11.104375,
+   12.5515
+  ],
+  [
+   13.13025,
+   13.848958
+  ],
+  [
+   14.08575,
+   15.477458
+  ],
+  [
+   16.066542,
+   16.206625
+  ],
+  [
+   16.482958,
+   17.76625
+  ],
+  [
+   18.458292,
+   20.723667
+  ],
+  [
+   21.852417,
+   23.350625
+  ],
+  [
+   23.808,
+   25.74
+  ],
+  [
+   26.136167,
+   26.983667
+  ],
+  [
+   27.26875,
+   28.837875
+  ],
+  [
+   29.237417,
+   31.363
+  ],
+  [
+   31.567,
+   32.09225
+  ],
+  [
+   32.938417,
+   33.68425
+  ],
+  [
+   33.881042,
+   36.299917
+  ],
+  [
+   37.00575,
+   37.622167
+  ],
+  [
+   37.82875,
+   40.028292
+  ],
+  [
+   40.440708,
+   40.546
+  ],
+  [
+   40.817458,
+   41.99725
+  ],
+  [
+   42.744,
+   43.408875
+  ],
+  [
+   43.537333,
+   45.22
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce balancier g\u00e9ant se r\u00e8gle avec une pile de vieilles pi\u00e8ces de monnaie.",
+   "s": 0.0,
+   "e": 3.4
+  },
+  {
+   "text": "Il p\u00e8se plus de trois cents kilos,",
+   "s": 3.96,
+   "e": 5.5
+  },
+  {
+   "text": "au c\u0153ur de la tour de Londres.",
+   "s": 5.84,
+   "e": 7.14
+  },
+  {
+   "text": "Quand l'heure d\u00e9rive,",
+   "s": 7.74,
+   "e": 8.36
+  },
+  {
+   "text": "l'horloger grimpe y poser un penny.",
+   "s": 8.36,
+   "e": 11.1
+  },
+  {
+   "text": "Un visiteur l\u00e8ve les yeux au ciel :",
+   "s": 11.1,
+   "e": 12.77
+  },
+  {
+   "text": "\u00ab Big Ben,",
+   "s": 12.77,
+   "e": 13.74
+  },
+  {
+   "text": "r\u00e9gl\u00e9 avec de la petite monnaie ?",
+   "s": 14.02,
+   "e": 16.3
+  },
+  {
+   "text": "\u00bb L'horloger en pose une deuxi\u00e8me.",
+   "s": 16.3,
+   "e": 17.56
+  },
+  {
+   "text": "Le visiteur parie son chrono qu'il ne se passera rien.",
+   "s": 18.32,
+   "e": 20.68
+  },
+  {
+   "text": "Le balancier ne compte pas son poids,",
+   "s": 21.64,
+   "e": 23.36
+  },
+  {
+   "text": "mais l'endroit o\u00f9 ce poids se trouve.",
+   "s": 23.76,
+   "e": 25.72
+  },
+  {
+   "text": "Une pi\u00e8ce en haut remonte un peu le centre de la masse.",
+   "s": 26.26,
+   "e": 28.72
+  },
+  {
+   "text": "C'est comme raccourcir la corde d'une balan\u00e7oire :",
+   "s": 28.72,
+   "e": 31.54
+  },
+  {
+   "text": "elle va plus vite.",
+   "s": 31.54,
+   "e": 32.06
+  },
+  {
+   "text": "Une seule pi\u00e8ce change l'heure de deux cinqui\u00e8mes de seconde par jour.",
+   "s": 32.88,
+   "e": 36.18
+  },
+  {
+   "text": "Un mois plus tard,",
+   "s": 36.92,
+   "e": 37.56
+  },
+  {
+   "text": "deux pi\u00e8ces ont avanc\u00e9 l'horloge de vingt-quatre secondes.",
+   "s": 37.88,
+   "e": 40.38
+  },
+  {
+   "text": "Le visiteur n'a plus rien \u00e0 dire.",
+   "s": 40.58,
+   "e": 41.9
+  },
+  {
+   "text": "Toute une ville r\u00e8gle sa montre sur une pile de monnaie.",
+   "s": 42.64,
+   "e": 45.2
+  }
+ ]
+}
