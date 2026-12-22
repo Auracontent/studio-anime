@@ -1,0 +1,294 @@
+{
+ "duration": 55.22,
+ "frames30": 1657,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.974833
+  ],
+  [
+   2.143292,
+   3.723083
+  ],
+  [
+   4.729208,
+   5.676792
+  ],
+  [
+   5.885667,
+   7.684542
+  ],
+  [
+   8.389667,
+   11.231917
+  ],
+  [
+   12.097333,
+   12.784167
+  ],
+  [
+   13.903792,
+   15.339625
+  ],
+  [
+   15.608292,
+   16.774292
+  ],
+  [
+   17.679542,
+   19.708792
+  ],
+  [
+   20.919792,
+   21.405458
+  ],
+  [
+   21.613042,
+   22.347583
+  ],
+  [
+   22.694333,
+   24.974167
+  ],
+  [
+   25.91425,
+   27.625083
+  ],
+  [
+   28.461625,
+   29.094167
+  ],
+  [
+   29.2945,
+   30.894917
+  ],
+  [
+   31.766208,
+   32.554708
+  ],
+  [
+   32.96475,
+   33.492792
+  ],
+  [
+   33.783125,
+   34.854375
+  ],
+  [
+   35.877833,
+   36.927458
+  ],
+  [
+   37.050833,
+   37.880958
+  ],
+  [
+   38.07225,
+   39.09275
+  ],
+  [
+   39.915458,
+   41.899125
+  ],
+  [
+   42.863917,
+   43.668667
+  ],
+  [
+   43.792375,
+   45.356167
+  ],
+  [
+   45.661792,
+   47.048375
+  ],
+  [
+   48.042,
+   49.251208
+  ],
+  [
+   49.501583,
+   50.04375
+  ],
+  [
+   50.1715,
+   51.000875
+  ],
+  [
+   52.066167,
+   53.309792
+  ],
+  [
+   53.596083,
+   55.22
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille verse du sel sur le trottoir,",
+   "s": 0.0,
+   "e": 1.92
+  },
+  {
+   "text": "en plein soleil,",
+   "s": 1.92,
+   "e": 2.86
+  },
+  {
+   "text": "devant la boulangerie.",
+   "s": 2.86,
+   "e": 4.0
+  },
+  {
+   "text": "Lina a douze ans,",
+   "s": 4.66,
+   "e": 5.66
+  },
+  {
+   "text": "et la veille de No\u00ebl,",
+   "s": 5.66,
+   "e": 6.56
+  },
+  {
+   "text": "ses parents ferment tard.",
+   "s": 6.56,
+   "e": 7.5
+  },
+  {
+   "text": "Rayan,",
+   "s": 7.5,
+   "e": 9.08
+  },
+  {
+   "text": "le livreur d'en face,",
+   "s": 9.08,
+   "e": 9.9
+  },
+  {
+   "text": "passe avec ses bo\u00eetes de g\u00e2teaux :",
+   "s": 10.18,
+   "e": 11.7
+  },
+  {
+   "text": "\u00ab Tu assaisonnes la rue ?",
+   "s": 11.7,
+   "e": 13.94
+  },
+  {
+   "text": "\u00bb Lina vide un deuxi\u00e8me sac,",
+   "s": 13.94,
+   "e": 15.26
+  },
+  {
+   "text": "jusqu'au bord du trottoir.",
+   "s": 15.26,
+   "e": 16.72
+  },
+  {
+   "text": "Rayan mime le saupoudrage devant les clients.",
+   "s": 16.72,
+   "e": 19.66
+  },
+  {
+   "text": "Dans la nuit,",
+   "s": 20.88,
+   "e": 21.32
+  },
+  {
+   "text": "le gel tombe,",
+   "s": 21.68,
+   "e": 22.34
+  },
+  {
+   "text": "et Rayan parie ses gants que la rue restera s\u00e8che.",
+   "s": 22.34,
+   "e": 24.92
+  },
+  {
+   "text": "Au matin,",
+   "s": 25.78,
+   "e": 26.24
+  },
+  {
+   "text": "elle brille comme un miroir.",
+   "s": 26.58,
+   "e": 27.6
+  },
+  {
+   "text": "Il traverse,",
+   "s": 28.12,
+   "e": 28.94
+  },
+  {
+   "text": "ses bo\u00eetes empil\u00e9es jusqu'au menton.",
+   "s": 28.94,
+   "e": 30.9
+  },
+  {
+   "text": "Ses pieds partent,",
+   "s": 31.74,
+   "e": 32.6
+  },
+  {
+   "text": "il glisse,",
+   "s": 32.6,
+   "e": 33.44
+  },
+  {
+   "text": "et son sourire s'efface.",
+   "s": 33.44,
+   "e": 35.7
+  },
+  {
+   "text": "Le sel se m\u00eale \u00e0 l'eau et l'emp\u00eache de geler,",
+   "s": 35.7,
+   "e": 37.9
+  },
+  {
+   "text": "comme le sucre dans ton th\u00e9.",
+   "s": 38.04,
+   "e": 39.98
+  },
+  {
+   "text": "Il faut bien plus de froid pour que \u00e7a durcisse.",
+   "s": 39.98,
+   "e": 41.76
+  },
+  {
+   "text": "Devant la boulangerie,",
+   "s": 42.72,
+   "e": 43.64
+  },
+  {
+   "text": "le trottoir reste noir et sec,",
+   "s": 43.86,
+   "e": 45.2
+  },
+  {
+   "text": "et les clients entrent sans glisser.",
+   "s": 45.64,
+   "e": 47.02
+  },
+  {
+   "text": "Les bo\u00eetes de Rayan s'envolent,",
+   "s": 47.96,
+   "e": 49.46
+  },
+  {
+   "text": "et il finit assis dans la cr\u00e8me.",
+   "s": 49.46,
+   "e": 50.94
+  },
+  {
+   "text": "Lina lui tend le sac de sel,",
+   "s": 51.9,
+   "e": 53.24
+  },
+  {
+   "text": "puis sale le trottoir devant sa porte \u00e0 lui.",
+   "s": 53.58,
+   "e": 55.2
+  }
+ ]
+}

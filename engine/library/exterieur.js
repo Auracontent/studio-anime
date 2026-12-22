@@ -15,6 +15,7 @@
 //          'western' (rue en terre : façades en bois à fronton, porches, saloon, tonneaux, abreuvoir, cactus, mesas au loin),
 //          'port' (quai en pierre, maisons de port colorées, bateaux, caisses, cordages, bittes d'amarrage, eau),
 //          'noel' (marché de Noël enneigé : façades aux toits blancs, sapins, grand sapin illuminé, guirlandes ; sol 'neige'),
+//          'rue' (rue de ville : trottoirs, commerces des deux côtés, route au milieu),
 //          'chateau' (cour de château : remparts de pierre, bannières, torches, puits, charrette, râteliers d'armes).
 // Place : centrée sur `at`, façades du fond en z = -9 (tournées vers +z), deux rangées de côté en x = ±13 ; la caméra regarde vers -z.
 // Options : seed, enseignes [textes en français, un par façade du fond], couleurs [couleurs des façades], sol ('paves' | 'terre' | 'pierre' | 'herbe').
@@ -183,6 +184,24 @@ const STYLES = {
       bulbs(-9, 9, 5.4, -5.0, 30); bulbs(-9, 0, 4.4, -8.0, 16); bulbs(0, 9, 4.4, -8.0, 16);
       K.bords(['donjon/barrel_small', 'cuisine/crate_potatoes', 'donjon/box_small', 'donjon/crates_stacked']);
       return { sapin: [0, 0, -6.6], marche: [3.0, 0, -4.8] };
+    },
+  },
+  rue: {   // rue de ville avec trottoirs : façades de commerces au fond (z = -9) et en face (z = +1,2, tournées vers -z), lampadaires, bancs, pots, tonneaux (Pourkoipa original)
+    sol: 'paves', mur: 'enduit', liseré: '#fff4e0', toitCol: '#b8584a', vitrines: true, auvents: true, jardinieres: true,
+    couleurs: ['#f2c14e', '#f4a6a0', '#8fd3c7', '#a8c8f0', '#f6d8a8', '#e8846a'], volets: ['#2f6f8f', '#3f9a6a', '#2c8c86', '#c8463a'],
+    portes: ['#2f4f7f', '#7a3a2a', '#2c6a5a'], auventsCol: [['#e8483a', '#fff4e0'], ['#2f6f8f', '#fff4e0']], enseigneFond: '#fff4e0',
+    build(K, MK, o) {
+      const E = o.enseignes || ['CAFÉ', 'BOULANGERIE', 'FLEURISTE', 'PHARMACIE'], C = o.couleurs || [];
+      [[-9.8, 5.0], [-3.4, 6.2], [2.9, 5.0], [8.2, 5.4]].forEach(([x, w], i) => K.facade(x, -9, 0, { w, etages: 2 + (i % 2), enseigne: E[i % E.length], col: C[i], porteX: o.portes?.[i] }));
+      [[-8.0, 5.0, 'LIBRAIRIE'], [-1.5, 6.0, o.enseigneFace || 'LIVRAISONS'], [5.0, 5.0, 'ÉPICERIE']].forEach(([x, w, e], i) => K.facade(x, 1.2, 180, { w, etages: 2, enseigne: e, col: o.couleursFace?.[i], porteX: i === 1 ? (o.porteFace ?? -1.6) : undefined }));
+      K.fond('toits');
+      for (const x of [-11.5, -0.6, 7.2]) K.lampadaire(x, -6.6);
+      K.put('donjon/barrel_small', -6.9, -8.0, { y: 0.14, s: 0.8 }); K.put('donjon/barrel_small', 0.4, -8.0, { y: 0.14, s: 0.7 }); K.put('donjon/crates_stacked', 6.4, -7.8, { y: 0.14, s: 0.6 });
+      K.put('meubles/chair_stool', -8.2, -7.6, { y: 0.14 }); K.put('meubles/cactus_medium_A', -12.2, -7.8, { y: 0.14, s: 1.2 }); K.put('meubles/cactus_small_A', 10.4, -7.8, { y: 0.14, s: 1.2 });
+      K.put('donjon/barrel_large', -12.0, 0.2, { y: 0.14, s: 0.55 }); K.put('donjon/box_small', 8.8, 0.2, { y: 0.14, s: 0.8 }); K.put('meubles/chair_stool', -4.6, 0.0, { y: 0.14 });
+      K.lampadaire(-5.4, -0.6); K.lampadaire(3.0, -0.6);
+      K.fanions(-10, 6, 5.4, -4.2, ['#e8483a', '#ffd23a', '#2f6f8f', '#3f9a6a', '#ffffff']);
+      return { trottoir: [-3.4, 0.14, -7.2], route: [0, 0, -3.7], face: [-1.5, 0.14, 0.2] };
     },
   },
   western: {
