@@ -1,0 +1,240 @@
+{
+ "duration": 51.58,
+ "frames30": 1547,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.16375
+  ],
+  [
+   1.297917,
+   3.690458
+  ],
+  [
+   4.515167,
+   7.540083
+  ],
+  [
+   8.177917,
+   9.85225
+  ],
+  [
+   10.83775,
+   12.369375
+  ],
+  [
+   12.933083,
+   14.777042
+  ],
+  [
+   15.644208,
+   19.079917
+  ],
+  [
+   19.507458,
+   20.760292
+  ],
+  [
+   21.3465,
+   22.632542
+  ],
+  [
+   23.33975,
+   23.504042
+  ],
+  [
+   23.637,
+   24.142625
+  ],
+  [
+   24.608,
+   24.996833
+  ],
+  [
+   25.765167,
+   28.124458
+  ],
+  [
+   28.779583,
+   30.09175
+  ],
+  [
+   30.757125,
+   33.805333
+  ],
+  [
+   34.475417,
+   35.096625
+  ],
+  [
+   35.324083,
+   35.444333
+  ],
+  [
+   36.092417,
+   39.125542
+  ],
+  [
+   39.801125,
+   40.5815
+  ],
+  [
+   40.94725,
+   42.165833
+  ],
+  [
+   42.76625,
+   44.376417
+  ],
+  [
+   45.069333,
+   46.705917
+  ],
+  [
+   47.543542,
+   48.811875
+  ],
+  [
+   49.494375,
+   51.58
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Pour sauver sa ville affam\u00e9e,",
+   "s": 0.0,
+   "e": 1.16
+  },
+  {
+   "text": "ce prince d\u00e9truit lui-m\u00eame ses propres digues.",
+   "s": 1.38,
+   "e": 3.74
+  },
+  {
+   "text": "Leyde,",
+   "s": 3.74,
+   "e": 4.233
+  },
+  {
+   "text": "aux Pays-Bas,",
+   "s": 4.233,
+   "e": 5.22
+  },
+  {
+   "text": "est encercl\u00e9e par une arm\u00e9e espagnole depuis des mois.",
+   "s": 5.22,
+   "e": 7.48
+  },
+  {
+   "text": "Les habitants meurent de faim par milliers.",
+   "s": 8.34,
+   "e": 9.88
+  },
+  {
+   "text": "Le prince fait percer les digues.",
+   "s": 10.9,
+   "e": 12.34
+  },
+  {
+   "text": "La mer va noyer les champs tout autour.",
+   "s": 12.92,
+   "e": 14.6
+  },
+  {
+   "text": "Les soldats espagnols n'en reviennent pas.",
+   "s": 15.56,
+   "e": 16.98
+  },
+  {
+   "text": "Ils bouchent les trous avec du bois et du foin.",
+   "s": 17.32,
+   "e": 19.06
+  },
+  {
+   "text": "Un officier s'esclaffe :",
+   "s": 19.7,
+   "e": 20.864
+  },
+  {
+   "text": "\u00ab Il inonde son propre pays !",
+   "s": 20.864,
+   "e": 22.92
+  },
+  {
+   "text": "\u00bb Puis l'eau monte trop peu.",
+   "s": 22.92,
+   "e": 24.98
+  },
+  {
+   "text": "Les bateaux s'\u00e9chouent dans la boue,",
+   "s": 25.74,
+   "e": 26.92
+  },
+  {
+   "text": "\u00e0 quelques kilom\u00e8tres des murs.",
+   "s": 26.92,
+   "e": 28.1
+  },
+  {
+   "text": "Les soldats rient encore plus fort.",
+   "s": 28.5,
+   "e": 30.04
+  },
+  {
+   "text": "Tu vois,",
+   "s": 30.94,
+   "e": 31.2
+  },
+  {
+   "text": "un bateau plat flotte dans quelques dizaines de centim\u00e8tres d'eau.",
+   "s": 31.26,
+   "e": 34.42
+  },
+  {
+   "text": "Une arm\u00e9e \u00e0 pied,",
+   "s": 34.42,
+   "e": 35.04
+  },
+  {
+   "text": "non.",
+   "s": 35.28,
+   "e": 35.42
+  },
+  {
+   "text": "C'est comme un jouet qui glisse dans ta baignoire,",
+   "s": 35.42,
+   "e": 37.84
+  },
+  {
+   "text": "pendant que tu y enfonces tes pieds.",
+   "s": 37.84,
+   "e": 39.2
+  },
+  {
+   "text": "Alors le vent tourne et pousse la mer vers l'int\u00e9rieur.",
+   "s": 39.78,
+   "e": 42.94
+  },
+  {
+   "text": "Les forts espagnols deviennent des \u00eeles.",
+   "s": 42.94,
+   "e": 44.36
+  },
+  {
+   "text": "Les bateaux arrivent aux murs avec du pain.",
+   "s": 45.14,
+   "e": 46.66
+  },
+  {
+   "text": "Les soldats fuient dans la nuit.",
+   "s": 47.52,
+   "e": 48.76
+  },
+  {
+   "text": "On raconte qu'ils ont m\u00eame laiss\u00e9 leur marmite sur le feu.",
+   "s": 49.62,
+   "e": 51.56
+  }
+ ]
+}
