@@ -483,6 +483,22 @@ const heldProp = (p, kind, hx, hy, side, u, light) => {
       if (kind === "woolSale") for (const [dx, dy, r] of [[-8, -22, 7], [8, -12, 8], [-2, -4, 5], [14, -26, 5]]) p.ell(hx + dx * u, hy + dy * u, r * u, r * 0.8 * u, "#6a4a22", 0);
       else { p.stroke([[hx - 12 * u, hy - 24 * u], [hx - 2 * u, hy - 30 * u]], 2 * u, "#ffffff"); p.stroke([[hx + 12 * u, hy - 38 * u], [hx + 16 * u, hy - 46 * u]], 2.4 * u, "#fff6a0"); p.stroke([[hx - 8 * u, hy - 40 * u], [hx - 12 * u, hy - 48 * u]], 2.4 * u, "#fff6a0"); }
       break; }
+    case "bottle": case "bottleCold": { // bouteille d'eau en plastique (Pourkoipa original) : tiède = eau ambrée, froide = eau bleue + buée
+      const cold = kind === "bottleCold";
+      p.poly([[hx - 5 * u, hy - 44 * u], [hx + 5 * u, hy - 44 * u], [hx + 6 * u, hy - 34 * u], [hx + 11 * u, hy - 28 * u], [hx + 11 * u, hy + 6 * u], [hx - 11 * u, hy + 6 * u], [hx - 11 * u, hy - 28 * u], [hx - 6 * u, hy - 34 * u]], "#d6eef8", 2.4 * u);
+      p.poly([[hx - 10 * u, hy - 20 * u], [hx + 10 * u, hy - 20 * u], [hx + 10 * u, hy + 4 * u], [hx - 10 * u, hy + 4 * u]], cold ? "#5ab4e8" : "#e8a040", 0);
+      p.poly(rrect(hx - 6 * u, hy - 52 * u, hx + 6 * u, hy - 44 * u, 2 * u), "#2f7fd8", 2.2 * u);
+      if (cold) for (const [dx, dy] of [[-6, -14], [3, -24], [6, -8], [-3, -2], [5, -32]]) p.dot(hx + dx * u, hy + dy * u, 2.2 * u, "#ffffff");
+      else p.stroke([[hx - 7 * u, hy - 26 * u], [hx - 7 * u, hy - 6 * u]], 2 * u, "#ffffff88"); break; }
+    case "sock": case "sockWet": { // chaussette (Pourkoipa original) : tube blanc, bande rouge au bord, talon et pointe ; mouillée = gris-bleu et gouttes
+      const wet = kind === "sockWet", col = wet ? "#9fb4c8" : "#f6f2e8";
+      p.poly([[hx - 10 * u, hy - 40 * u], [hx + 10 * u, hy - 40 * u], [hx + 10 * u, hy - 2 * u], [hx + 30 * u, hy + 2 * u], [hx + 32 * u, hy + 14 * u], [hx - 10 * u, hy + 14 * u]], col, 2.6 * u);
+      p.poly(rrect(hx - 10 * u, hy - 40 * u, hx + 10 * u, hy - 30 * u, 2 * u), "#d8321f", 2.2 * u);
+      p.ell(hx + 22 * u, hy + 8 * u, 6 * u, 4 * u, wet ? "#7a92aa" : "#d8d2c4", 0);
+      if (wet) for (const [dx, dy] of [[30, 20], [-2, 22], [14, 24]]) p.dot(hx + dx * u, hy + dy * u, 2.6 * u, "#4ab4e0"); break; }
+    case "chips": { // paquet de chips (Pourkoipa original) : sachet jaune, éclair rouge, bords crantés
+      p.poly([[hx - 18 * u, hy - 38 * u], [hx - 10 * u, hy - 42 * u], [hx - 2 * u, hy - 38 * u], [hx + 6 * u, hy - 42 * u], [hx + 14 * u, hy - 38 * u], [hx + 18 * u, hy - 38 * u], [hx + 20 * u, hy + 6 * u], [hx - 20 * u, hy + 6 * u]], "#f2c230", 2.6 * u);
+      p.poly([[hx - 4 * u, hy - 30 * u], [hx + 8 * u, hy - 30 * u], [hx + 1 * u, hy - 18 * u], [hx + 9 * u, hy - 18 * u], [hx - 6 * u, hy - 2 * u], [hx - 2 * u, hy - 14 * u], [hx - 9 * u, hy - 14 * u]], "#d8321f", 0); break; }
     case "coin": p.ell(hx, hy - 6 * u, 9 * u, 9 * u, "#e9be4a", 2.2 * u); p.ell(hx, hy - 6 * u, 5 * u, 5 * u, null, 1.2 * u); break;
     case "ballBig": case "ballSmall": case "ballBigB": case "ballSmallB": { // boules d'expérience : grosse rouge / petite bleue (même poids), tenues dans la paume
       const big = kind.startsWith("ballBig"), r = (big ? 15.5 : 9) * u / 1.7 * 1.7, col = big ? "#e23d32" : "#2f7fd8", cy = hy - r * 0.85;

@@ -1,0 +1,328 @@
+{
+ "duration": 52.36,
+ "frames30": 1571,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.952833
+  ],
+  [
+   3.224333,
+   4.047083
+  ],
+  [
+   4.618458,
+   5.219542
+  ],
+  [
+   5.723708,
+   7.780875
+  ],
+  [
+   8.046208,
+   8.779
+  ],
+  [
+   9.450667,
+   10.170792
+  ],
+  [
+   10.292917,
+   11.096917
+  ],
+  [
+   11.433125,
+   12.614292
+  ],
+  [
+   13.314292,
+   15.092125
+  ],
+  [
+   15.640542,
+   16.8125
+  ],
+  [
+   17.034,
+   17.809208
+  ],
+  [
+   18.503583,
+   19.927208
+  ],
+  [
+   20.516667,
+   22.601417
+  ],
+  [
+   22.779417,
+   23.243542
+  ],
+  [
+   23.639542,
+   24.46575
+  ],
+  [
+   24.629208,
+   25.44375
+  ],
+  [
+   26.08975,
+   26.499208
+  ],
+  [
+   26.835708,
+   27.417292
+  ],
+  [
+   27.774875,
+   29.052667
+  ],
+  [
+   29.76075,
+   30.505958
+  ],
+  [
+   31.039958,
+   31.930458
+  ],
+  [
+   32.564583,
+   33.749542
+  ],
+  [
+   34.117042,
+   35.491375
+  ],
+  [
+   36.151042,
+   37.136208
+  ],
+  [
+   37.628625,
+   38.333667
+  ],
+  [
+   38.806417,
+   39.597875
+  ],
+  [
+   40.309042,
+   40.84875
+  ],
+  [
+   41.3715,
+   42.665958
+  ],
+  [
+   43.074583,
+   43.813167
+  ],
+  [
+   44.375042,
+   45.277167
+  ],
+  [
+   45.811167,
+   46.134417
+  ],
+  [
+   46.620208,
+   47.17025
+  ],
+  [
+   47.506792,
+   48.172375
+  ],
+  [
+   48.804958,
+   49.439042
+  ],
+  [
+   49.905917,
+   51.005917
+  ],
+  [
+   51.382208,
+   52.36
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille accroche une chaussette mouill\u00e9e \u00e0 la fen\u00eatre du bus,",
+   "s": 0.0,
+   "e": 2.86
+  },
+  {
+   "text": "avec sa bouteille dedans.",
+   "s": 3.14,
+   "e": 4.02
+  },
+  {
+   "text": "In\u00e8s a onze ans,",
+   "s": 4.62,
+   "e": 5.26
+  },
+  {
+   "text": "et le bus de la sortie scolaire vient de tomber en panne,",
+   "s": 5.66,
+   "e": 8.04
+  },
+  {
+   "text": "en plein soleil.",
+   "s": 8.04,
+   "e": 8.82
+  },
+  {
+   "text": "Le chauffeur annonce une heure d'attente,",
+   "s": 9.42,
+   "e": 11.3
+  },
+  {
+   "text": "et toutes les bouteilles sont ti\u00e8des.",
+   "s": 11.3,
+   "e": 13.03
+  },
+  {
+   "text": "Yanis brandit une chaussette au bout du doigt :",
+   "s": 13.03,
+   "e": 15.64
+  },
+  {
+   "text": "\u00ab Alors,",
+   "s": 15.64,
+   "e": 15.86
+  },
+  {
+   "text": "Mademoiselle Lessive,",
+   "s": 15.86,
+   "e": 16.66
+  },
+  {
+   "text": "tu fais s\u00e9cher le linge ?",
+   "s": 17.02,
+   "e": 18.06
+  },
+  {
+   "text": "\u00bb In\u00e8s mouille une deuxi\u00e8me chaussette.",
+   "s": 18.06,
+   "e": 19.86
+  },
+  {
+   "text": "Yanis glisse la sienne dans son sac noir,",
+   "s": 19.86,
+   "e": 22.52
+  },
+  {
+   "text": "au soleil,",
+   "s": 22.52,
+   "e": 23.3
+  },
+  {
+   "text": "et parie ses chips qu'elle sera plus fra\u00eeche.",
+   "s": 23.58,
+   "e": 25.42
+  },
+  {
+   "text": "Dehors,",
+   "s": 26.02,
+   "e": 26.46
+  },
+  {
+   "text": "le vent tombe,",
+   "s": 26.78,
+   "e": 27.4
+  },
+  {
+   "text": "et les petits s'\u00e9ventent avec leurs cahiers.",
+   "s": 27.7,
+   "e": 29.6
+  },
+  {
+   "text": "Pour la premi\u00e8re fois,",
+   "s": 29.6,
+   "e": 30.46
+  },
+  {
+   "text": "In\u00e8s a l'air inqui\u00e8te.",
+   "s": 31.08,
+   "e": 31.94
+  },
+  {
+   "text": "L'eau de la chaussette s'\u00e9vapore,",
+   "s": 31.94,
+   "e": 34.06
+  },
+  {
+   "text": "et elle emporte la chaleur de la bouteille.",
+   "s": 34.06,
+   "e": 35.48
+  },
+  {
+   "text": "Comme \u00e0 la sortie de la piscine :",
+   "s": 36.0,
+   "e": 37.56
+  },
+  {
+   "text": "sur ta peau mouill\u00e9e,",
+   "s": 37.56,
+   "e": 38.32
+  },
+  {
+   "text": "le vent donne froid.",
+   "s": 38.82,
+   "e": 39.54
+  },
+  {
+   "text": "Le vent revient,",
+   "s": 40.26,
+   "e": 40.84
+  },
+  {
+   "text": "et In\u00e8s rentre sa bouteille :",
+   "s": 41.28,
+   "e": 43.0
+  },
+  {
+   "text": "elle est couverte de bu\u00e9e.",
+   "s": 43.0,
+   "e": 43.82
+  },
+  {
+   "text": "Yanis ouvre la sienne,",
+   "s": 43.82,
+   "e": 45.2
+  },
+  {
+   "text": "boit,",
+   "s": 45.2,
+   "e": 46.02
+  },
+  {
+   "text": "et grimace :",
+   "s": 46.02,
+   "e": 47.39
+  },
+  {
+   "text": "c'est de la soupe.",
+   "s": 47.39,
+   "e": 48.16
+  },
+  {
+   "text": "Une heure plus tard,",
+   "s": 48.76,
+   "e": 49.36
+  },
+  {
+   "text": "Yanis est pench\u00e9 \u00e0 la fen\u00eatre,",
+   "s": 49.36,
+   "e": 51.0
+  },
+  {
+   "text": "une chaussette mouill\u00e9e \u00e0 la main.",
+   "s": 51.34,
+   "e": 52.34
+  }
+ ]
+}
