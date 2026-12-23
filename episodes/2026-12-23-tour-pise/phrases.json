@@ -1,0 +1,286 @@
+{
+ "duration": 54.5,
+ "frames30": 1635,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.660958
+  ],
+  [
+   0.805125,
+   1.566458
+  ],
+  [
+   1.79675,
+   2.726875
+  ],
+  [
+   4.013708,
+   5.119208
+  ],
+  [
+   5.293375,
+   7.053667
+  ],
+  [
+   7.724958,
+   8.726458
+  ],
+  [
+   9.461208,
+   12.590458
+  ],
+  [
+   13.196958,
+   13.689333
+  ],
+  [
+   14.0545,
+   14.608167
+  ],
+  [
+   15.699458,
+   17.428208
+  ],
+  [
+   17.602333,
+   18.694833
+  ],
+  [
+   18.823167,
+   19.2645
+  ],
+  [
+   19.411333,
+   20.035417
+  ],
+  [
+   21.125708,
+   21.93875
+  ],
+  [
+   22.644042,
+   24.083583
+  ],
+  [
+   25.357458,
+   25.935792
+  ],
+  [
+   26.863,
+   28.296542
+  ],
+  [
+   28.481167,
+   28.607625
+  ],
+  [
+   28.746833,
+   29.403417
+  ],
+  [
+   30.7715,
+   31.028125
+  ],
+  [
+   31.276292,
+   32.766792
+  ],
+  [
+   33.138625,
+   34.3265
+  ],
+  [
+   35.218,
+   36.29825
+  ],
+  [
+   36.59375,
+   37.645708
+  ],
+  [
+   38.233667,
+   41.02025
+  ],
+  [
+   41.441875,
+   42.139292
+  ],
+  [
+   43.143292,
+   44.158417
+  ],
+  [
+   44.413958,
+   46.712417
+  ],
+  [
+   47.301208,
+   48.073792
+  ],
+  [
+   49.028708,
+   50.191167
+  ],
+  [
+   50.465583,
+   51.466958
+  ],
+  [
+   52.428042,
+   53.086625
+  ],
+  [
+   53.774167,
+   54.5
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Pour sauver cette tour qui penche,",
+   "s": 0.0,
+   "e": 1.54
+  },
+  {
+   "text": "ils creusent dessous.",
+   "s": 1.84,
+   "e": 2.72
+  },
+  {
+   "text": "\u00c0 Pise,",
+   "s": 3.7,
+   "e": 4.62
+  },
+  {
+   "text": "en Italie,",
+   "s": 4.62,
+   "e": 5.06
+  },
+  {
+   "text": "la tour s'incline un peu plus chaque ann\u00e9e.",
+   "s": 5.4,
+   "e": 7.06
+  },
+  {
+   "text": "On la ferme aux visiteurs.",
+   "s": 7.58,
+   "e": 8.74
+  },
+  {
+   "text": "Les ing\u00e9nieurs empilent des centaines de tonnes de plomb du c\u00f4t\u00e9 haut.",
+   "s": 9.44,
+   "e": 12.6
+  },
+  {
+   "text": "\u00c7a aide,",
+   "s": 13.14,
+   "e": 13.62
+  },
+  {
+   "text": "mais pas assez.",
+   "s": 14.06,
+   "e": 14.6
+  },
+  {
+   "text": "Alors ils plantent des tuyaux dans le sol et en sortent la terre,",
+   "s": 15.58,
+   "e": 18.56
+  },
+  {
+   "text": "poign\u00e9e apr\u00e8s poign\u00e9e.",
+   "s": 18.56,
+   "e": 20.06
+  },
+  {
+   "text": "Un passant rigole :",
+   "s": 20.92,
+   "e": 22.21
+  },
+  {
+   "text": "\u00ab Vous creusez sous une tour qui penche ?",
+   "s": 22.21,
+   "e": 24.34
+  },
+  {
+   "text": "\u00bb Ils creusent encore.",
+   "s": 24.34,
+   "e": 25.9
+  },
+  {
+   "text": "Le passant parie son d\u00e9jeuner que tout va s'\u00e9crouler.",
+   "s": 26.8,
+   "e": 30.46
+  },
+  {
+   "text": "Tu vois,",
+   "s": 30.46,
+   "e": 30.98
+  },
+  {
+   "text": "la tour est pos\u00e9e sur un sol mou,",
+   "s": 31.34,
+   "e": 32.76
+  },
+  {
+   "text": "qui s'enfonce plus d'un c\u00f4t\u00e9.",
+   "s": 32.76,
+   "e": 34.3
+  },
+  {
+   "text": "Sans la terre du c\u00f4t\u00e9 haut,",
+   "s": 35.08,
+   "e": 36.28
+  },
+  {
+   "text": "il s'affaisse doucement.",
+   "s": 36.64,
+   "e": 37.66
+  },
+  {
+   "text": "C'est comme retirer la cale du c\u00f4t\u00e9 haut d'une table bancale :",
+   "s": 37.66,
+   "e": 41.42
+  },
+  {
+   "text": "tout se met \u00e0 niveau.",
+   "s": 41.42,
+   "e": 42.12
+  },
+  {
+   "text": "Au bout de quelques ann\u00e9es,",
+   "s": 42.96,
+   "e": 44.08
+  },
+  {
+   "text": "le sommet a recul\u00e9 d'une quarantaine de centim\u00e8tres.",
+   "s": 44.48,
+   "e": 46.7
+  },
+  {
+   "text": "Le plomb a disparu.",
+   "s": 47.32,
+   "e": 48.14
+  },
+  {
+   "text": "Le passant paie son d\u00e9jeuner,",
+   "s": 48.88,
+   "e": 50.16
+  },
+  {
+   "text": "puis fait la queue pour monter.",
+   "s": 50.48,
+   "e": 51.42
+  },
+  {
+   "text": "Elle penche toujours.",
+   "s": 52.34,
+   "e": 53.02
+  },
+  {
+   "text": "Mais elle ne bouge plus.",
+   "s": 53.72,
+   "e": 54.44
+  }
+ ]
+}
