@@ -1,6 +1,6 @@
-# Nos chiffres (@Pourkoipa) — 2026-12-23
+# Nos chiffres (@Pourkoipa) — 2026-12-24
 
-191 abonnés, 70 vidéos, médiane 1305 vues (vidéos de plus de 48 h).
+192 abonnés, 70 vidéos, médiane 1305 vues (vidéos de plus de 48 h).
 
 Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous un autre angle ; le bas = ce qu'il faut éviter) :
 
@@ -50,7 +50,7 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | Cet aimant tombe au ralenti… et rien ne le touche 🧲 | Histoire vraie | 59 s | 1281 | 0.98× | 3.4 % | 43.5 % | 2 | physique (électromagnétisme), 1855, français (Foucault, Paris), famill |
 | Ce facteur n'a pas SONNÉ… tout l'immeuble s'est moqué 📬 | Vie quotidienne | 82 s | 1131 | 0.87× | 2.6 % | 52.5 % | 2 | émotion = gentillesse invisible / patience ; lieu = cage d'escalier d' |
 | Cette MONTRE a sauvé des milliers de marins ⌚ | Histoire vraie | 71 s | 1131 | 0.87× | 2.4 % | 51.1 % | 2 | navigation / horlogerie (transport-mer), XVIIIe, Angleterre. Différent |
-| Elle met des CHAUSSETTES à son cerf-volant 🪁 | Vie quotidienne | 56 s | 1098 | 0.84× | 1.3 % | 44.2 % | 2 | émotion = fierté du fait-main / tendresse pour le grand-père face au m |
+| Elle met des CHAUSSETTES à son cerf-volant 🪁 | Vie quotidienne | 56 s | 1097 | 0.84× | 1.3 % | 44.2 % | 2 | émotion = fierté du fait-main / tendresse pour le grand-père face au m |
 | Une cuillère d'huile a calmé tout un étang 🌊 | Histoire vraie | 74 s | 1089 | 0.83× | 2.9 % | 42.4 % | 2 | science / physique des fluides + mer, XVIIIe siècle (puis XXe), univer |
 | Elle emballe sa casserole dans des COUVERTURES… tout le refu | Vie quotidienne | 72 s | 1074 | 0.82× | 2.3 % | 46.4 % | 2 | vie quotidienne, refuge de montagne au soir, froid, émotion = calme /  |
 | Ils se moquaient de sa TARTE à l'envers… 🥧 | Vie quotidienne | 71 s | 1053 | 0.81× | 1.8 % | 56.1 % | 2 | vie quotidienne (halle de marché couverte, hiver), émotion = confiance |
@@ -60,10 +60,10 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 | Il rampe sur l'étang gelé avec une ÉCHELLE 🪜 | Vie quotidienne | 66 s | 1287 | 0.99× | 2.5 % | 57.3 % | 1 | émotion = prévoyance tranquille / modestie face à la fanfaronnade ; li |
 | Elle arrose son fort de neige… tout le monde rit ⛄ | Vie quotidienne | 63 s | 1203 | 0.92× | 1.4 % | 53.7 % | 1 | vie quotidienne (jardin enneigé / rue de quartier, plein hiver), émoti |
 | Elle a dessiné le fond de l'OCÉAN… sans y aller 🌊 | Histoire vraie | 72 s | 1185 | 0.91× | 3.0 % | 45.9 % | 1 | science / géologie, années 1950, États-Unis (New York, labo Lamont) pu |
-| Il pédale sur un vélo qui n'avance pas… 🚲 | Vie quotidienne | 63 s | 1166 | 0.89× | 1.6 % | 50.7 % | 1 | émotion = être prêt pour les autres / utilité discrète ; lieu = salle  |
+| Il pédale sur un vélo qui n'avance pas… 🚲 | Vie quotidienne | 63 s | 1171 | 0.9× | 1.6 % | 50.7 % | 1 | émotion = être prêt pour les autres / utilité discrète ; lieu = salle  |
 | Ce ballon tord l'eau du robinet… sans la toucher 🎈 | Histoire vraie | 76 s | 1138 | 0.87× | 2.5 % | 40.1 % | 1 | physique (électricité statique), XVIIIe (1746), français (cour, Paris) |
 | Une boule de 660 tonnes bouge pour que la tour reste immobil | Histoire vraie | 53 s | 1046 | 0.8× | 2.7 % | 54.0 % | 1 | ingénierie, 2004-2015, Taïwan. Même catégorie que le pont de Tacoma (d |
-| Il peint son navire en zèbre pour survivre 🚢 | Histoire vraie | 50 s | 1028 | 0.79× | 3.1 % | 63.7 % | 1 | guerre / camouflage (1917-1918), Royaume-Uni et mer, différent des 3 d |
+| Il peint son navire en zèbre pour survivre 🚢 | Histoire vraie | 50 s | 1039 | 0.8× | 3.1 % | 63.7 % | 1 | guerre / camouflage (1917-1918), Royaume-Uni et mer, différent des 3 d |
 | Il a posé un dôme géant dans le vide… sans rien dessous 🏛️ | Histoire vraie | 73 s | 2068 | 1.58× | 1.6 % | 77.3 % | 0 | ingénierie / architecture, 1420-1436, Italie (Florence), universel. Di |
 | Un journal se moque de sa FUSÉE… 49 ans plus tard 🚀 | Histoire vraie | 66 s | 1315 | 1.01× | 2.1 % | 48.4 % | 0 | espace / ingénierie-science, 1920-1926 puis 1969, États-Unis (Massachu |
 | Il visse une TIGE de fer sur son toit… tout le quartier veut | Histoire vraie | 69 s | 1315 | 1.01× | 2.7 % | 71.0 % | 0 | science / droit (procès), 1783, France (Saint-Omer, Artois), français  |
@@ -75,10 +75,10 @@ Classement par abonnés gagnés puis vues (le haut = ce qu'il faut refaire, sous
 
 Trop récentes pour juger (moins de 48 h) :
 
-- Elle met une chaussette mouillée à la fenêtre du bus… 🧦 : 1093 vues en 4.2 h
-- Il noie ses champs pour sauver sa ville… 🌊 : 961 vues en 10.0 h
-- Elle sale le trottoir en plein soleil… 🧂 : 1176 vues en 28.1 h
-- Ce balancier géant se règle avec des pièces… 🕰️ : 1039 vues en 34.0 h
+- Elle met une chaussette mouillée à la fenêtre du bus… 🧦 : 1095 vues en 7.2 h
+- Il noie ses champs pour sauver sa ville… 🌊 : 976 vues en 13.0 h
+- Elle sale le trottoir en plein soleil… 🧂 : 1176 vues en 31.2 h
+- Ce balancier géant se règle avec des pièces… 🕰️ : 1048 vues en 37.0 h
 
 **Histoire vraie** : 42 vidéos, médiane 1305 vues, 55.6 % regardé en moyenne, 135 abonnés gagnés
 
@@ -88,12 +88,12 @@ Trop récentes pour juger (moins de 48 h) :
 
 **Âge et genre des spectateurs (28 derniers jours)**
 
-13-17 ans 17 % · 18-24 ans 11 % · 25-34 ans 25 % · 35-44 ans 26 % · 45-54 ans 15 % · 55-64 ans 4 % · 65 ans et + 3 %
-hommes 60 % · femmes 41 %
+13-17 ans 16 % · 18-24 ans 11 % · 25-34 ans 25 % · 35-44 ans 26 % · 45-54 ans 15 % · 55-64 ans 4 % · 65 ans et + 3 %
+hommes 59 % · femmes 41 %
 
 **Pays (28 derniers jours)**
 
-FR 71 % · BE 8 % · CA 5 % · CI 5 % · SN 4 % · CH 2 % · BF 2 % · DZ 2 %
+FR 70 % · BE 8 % · CA 5 % · CI 5 % · SN 4 % · BF 2 % · CH 2 % · DZ 2 %
 
 **Comment ils nous trouvent (28 derniers jours)**
 
