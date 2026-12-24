@@ -1,0 +1,262 @@
+{
+ "duration": 45.61,
+ "frames30": 1368,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.394708
+  ],
+  [
+   1.805417,
+   3.049167
+  ],
+  [
+   3.416833,
+   4.543917
+  ],
+  [
+   5.083917,
+   7.754208
+  ],
+  [
+   8.271292,
+   9.776333
+  ],
+  [
+   10.043875,
+   11.410625
+  ],
+  [
+   12.035125,
+   14.655125
+  ],
+  [
+   14.8505,
+   15.713958
+  ],
+  [
+   16.279708,
+   16.892
+  ],
+  [
+   17.277083,
+   17.803417
+  ],
+  [
+   18.003083,
+   19.515125
+  ],
+  [
+   19.992167,
+   21.202833
+  ],
+  [
+   21.782375,
+   23.1455
+  ],
+  [
+   23.743708,
+   25.018167
+  ],
+  [
+   25.150583,
+   27.295792
+  ],
+  [
+   27.658375,
+   28.079958
+  ],
+  [
+   28.818,
+   31.343417
+  ],
+  [
+   31.861542,
+   34.20575
+  ],
+  [
+   34.357792,
+   34.481125
+  ],
+  [
+   34.627917,
+   35.696167
+  ],
+  [
+   36.355,
+   36.769583
+  ],
+  [
+   37.088708,
+   37.691542
+  ],
+  [
+   38.169458,
+   38.442625
+  ],
+  [
+   39.086333,
+   40.533
+  ],
+  [
+   40.675,
+   42.20825
+  ],
+  [
+   42.614417,
+   43.696375
+  ],
+  [
+   43.887292,
+   45.61
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Un puits br\u00fble comme une torche,",
+   "s": 0.0,
+   "e": 1.38
+  },
+  {
+   "text": "et cet homme y apporte une bombe.",
+   "s": 1.68,
+   "e": 3.02
+  },
+  {
+   "text": "Nous sommes dans le Sahara.",
+   "s": 3.58,
+   "e": 4.44
+  },
+  {
+   "text": "La flamme fait cent trente m\u00e8tres de haut et rugit depuis des mois.",
+   "s": 4.98,
+   "e": 7.7
+  },
+  {
+   "text": "Un bulldozer au long bras avance,",
+   "s": 8.24,
+   "e": 9.62
+  },
+  {
+   "text": "un \u00e9norme f\u00fbt d'explosifs au bout.",
+   "s": 10.02,
+   "e": 11.4
+  },
+  {
+   "text": "Un ouvrier du camp lui crie :",
+   "s": 11.96,
+   "e": 13.33
+  },
+  {
+   "text": "\u00ab Une bombe sur un incendie,",
+   "s": 13.33,
+   "e": 14.56
+  },
+  {
+   "text": "quelle id\u00e9e g\u00e9niale !",
+   "s": 14.9,
+   "e": 15.77
+  },
+  {
+   "text": "\u00bb L'engin continue,",
+   "s": 15.77,
+   "e": 16.84
+  },
+  {
+   "text": "sous des jets d'eau,",
+   "s": 17.22,
+   "e": 18.26
+  },
+  {
+   "text": "prot\u00e9g\u00e9 par un bouclier de m\u00e9tal.",
+   "s": 18.26,
+   "e": 19.46
+  },
+  {
+   "text": "Les \u00e9quipes courent se mettre \u00e0 l'abri.",
+   "s": 19.98,
+   "e": 21.76
+  },
+  {
+   "text": "Le moqueur parie que le feu gagnera.",
+   "s": 21.76,
+   "e": 23.14
+  },
+  {
+   "text": "Le f\u00fbt touche presque la flamme.",
+   "s": 23.74,
+   "e": 25.06
+  },
+  {
+   "text": "Le bouclier fume,",
+   "s": 25.32,
+   "e": 26.08
+  },
+  {
+   "text": "et le conducteur recule enfin,",
+   "s": 26.08,
+   "e": 27.26
+  },
+  {
+   "text": "l'air inquiet.",
+   "s": 27.26,
+   "e": 28.04
+  },
+  {
+   "text": "Le truc,",
+   "s": 28.6,
+   "e": 29.2
+  },
+  {
+   "text": "c'est qu'un feu a besoin d'air pour vivre.",
+   "s": 29.2,
+   "e": 31.26
+  },
+  {
+   "text": "L'explosion chasse d'un coup tout l'oxyg\u00e8ne autour du puits,",
+   "s": 31.26,
+   "e": 34.54
+  },
+  {
+   "text": "comme quand tu souffles sur une bougie.",
+   "s": 34.54,
+   "e": 35.72
+  },
+  {
+   "text": "Sans air,",
+   "s": 36.3,
+   "e": 36.74
+  },
+  {
+   "text": "la flamme s'\u00e9teint.",
+   "s": 37.08,
+   "e": 38.24
+  },
+  {
+   "text": "Boum.",
+   "s": 38.24,
+   "e": 39.04
+  },
+  {
+   "text": "Le d\u00e9sert devient silencieux,",
+   "s": 39.04,
+   "e": 40.18
+  },
+  {
+   "text": "et le moqueur reste la bouche ouverte.",
+   "s": 40.7,
+   "e": 42.16
+  },
+  {
+   "text": "Pr\u00e8s de six mois de feu,",
+   "s": 42.52,
+   "e": 43.66
+  },
+  {
+   "text": "\u00e9teints en un instant par une explosion.",
+   "s": 43.66,
+   "e": 45.38
+  }
+ ]
+}
