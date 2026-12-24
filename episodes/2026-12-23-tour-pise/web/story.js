@@ -7,7 +7,7 @@ import { mood, blendMood } from '../moods.js';
 import { TILT_A, TILT_B, SEC, TAB } from './world.js';
 export const FPS = 30, TOTAL = 1635, DECK = 0;
 export const LOOP = true;
-export const CHAR3 = false;
+export const CHAR3 = true;
 export const SHOTS = [
   ['hook', 0], ['large', 82], ['penche', 162], ['ferme', 227], ['plomb', 283], ['aide', 394], ['tuyaux', 467], ['poignee', 557], ['passant', 628], ['replique', 666],
   ['encore', 730], ['pari', 804], ['ecrouler', 860], ['inquiet', 884], ['tuvois', 914], ['solmou', 940], ['sansterre', 1052], ['affaisse', 1099], ['table', 1130], ['niveau', 1243],
@@ -65,7 +65,7 @@ const CAMS = [
   { f: 283, ...PLOMB, move: 10, creep: 0.0012 },
   { f: 394, ...frameOn(HEROP, { headW: 0.4, yaw: -24, low: 6 }), move: 8 },
   { f: 467, ...frameTwo([-5.2, 0, 4.0], [-4.0, 0, 5.2], { headW: 0.24, yaw: -4, low: 6 }), move: 10 },
-  { f: 557, pos: [-2.6, 2.6, 7.6], look: [-4.8, 1.5, 3.0], fov: 48, dist: 6, move: 10, creep: 0.0012 },
+  { f: 557, pos: [-2.4, 1.7, 10.4], look: [-4.8, 1.5, 3.0], fov: 48, dist: 6, move: 10, creep: 0.0012 },
   { f: 628, ...frameOn(PASS, { headW: 0.42, yaw: -14, low: 8, s: 0.95 }), move: 8 },
   { f: 666, ...frameOn(PASS, { headW: 0.62, yaw: -10, low: 4, frameY: 0.42, s: 0.95 }), move: 6, punch: [672] },
   { f: 730, ...frameTwo(HERO, PASS, { headW: 0.23, yaw: -10, low: 6 }), move: 10 },

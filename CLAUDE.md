@@ -132,6 +132,11 @@ si on coupe le son, on comprend quand même de quoi on parle, ce qui pose probl�
 - **Sous-titres** : 1-2 mots, Montserrat gras blanc contour prune, centrés à 70 % de la hauteur, chiffres et mots-clés en jaune (`tools/subs.py`).
 
 ## Personnages 3D v6 (par défaut depuis le 20/12/2026)
+- **RÈGLE : personnages 3D dans tous les épisodes.** N'écris jamais `CHAR3 = false` de ta propre initiative, et ne le recopie pas d'un ancien épisode
+  (`2026-12-23-chaussette-bus` est en 2D : ne pas le prendre pour modèle). Un personnage 3D de dos, un visage caché par un casque ou un chapeau : corrige
+  l'orientation (`yaw`, `facing`), la place de la caméra ou le cadrage, puis refais les images fixes ; ne repasse pas en 2D.
+- **Autre thème visuel : (vide)**. Seule exception à la règle : si le propriétaire de la chaîne écrit ici ou demande un autre thème
+  (cartes 2D ou nouveau style), suis-le. Tant que c'est vide, c'est la 3D.
 - **Par défaut** (`export const CHAR3 = false` dans `story.js` pour l'ancien rendu en cartes 2D, qui reste disponible) : les personnages de `romanFront` deviennent de **vrais personnages 3D** (système de
   cartoon-shorts-kit, MIT, porté par `tools/char3_port.mjs` dans `engine/char3/`, non versionné ; adaptateur `engine/char3.js`) :
   corps en haricot autour d'un squelette, genoux et coudes pliés, pieds plantés, vêtements peints autour du corps (revers, boutons,

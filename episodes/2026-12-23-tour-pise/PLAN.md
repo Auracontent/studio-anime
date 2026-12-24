@@ -1,5 +1,5 @@
 # Plan de tournage : La tour de Pise (Histoire vraie, 54,5 s, 1635 images)
-Héros : l'ingénieur (gilet orange, casque jaune). Moqueur : le passant turquoise (chapeau de paille). Figurants : 2 ouvriers, 2 visiteurs. Rendu en cartes 2D (`CHAR3 = false`).
+Héros : l'ingénieur (gilet orange, casque jaune). Moqueur : le passant turquoise (chapeau de paille). Figurants : 2 ouvriers, 2 visiteurs. Personnages 3D (`CHAR3 = true`).
 Plant : blocs de plomb au pied du côté haut (images 283-378, plan « plomb ») -> retour image 1420, même cadre (`PLOMB`), pied nu. Famille du boulet : oui.
 
 | images | phrase | on VOIT | caméra | ambiance | effet | bruitage |
