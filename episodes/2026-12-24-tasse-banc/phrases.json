@@ -1,0 +1,284 @@
+{
+ "duration": 54.96,
+ "frames30": 1649,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.685375
+  ],
+  [
+   3.090792,
+   3.633833
+  ],
+  [
+   4.578583,
+   6.167333
+  ],
+  [
+   6.615333,
+   7.615542
+  ],
+  [
+   7.782333,
+   8.565792
+  ],
+  [
+   9.397833,
+   10.849708
+  ],
+  [
+   11.059042,
+   11.82075
+  ],
+  [
+   12.609083,
+   15.313042
+  ],
+  [
+   15.737208,
+   16.83925
+  ],
+  [
+   17.82275,
+   19.303083
+  ],
+  [
+   19.637417,
+   20.962208
+  ],
+  [
+   21.905333,
+   23.230292
+  ],
+  [
+   23.544125,
+   25.546708
+  ],
+  [
+   26.615167,
+   27.289625
+  ],
+  [
+   27.753792,
+   28.945083
+  ],
+  [
+   29.336292,
+   31.290375
+  ],
+  [
+   32.210792,
+   32.700625
+  ],
+  [
+   32.947708,
+   34.96
+  ],
+  [
+   35.542083,
+   36.078542
+  ],
+  [
+   36.203667,
+   37.123625
+  ],
+  [
+   38.036167,
+   39.097375
+  ],
+  [
+   39.999083,
+   41.350625
+  ],
+  [
+   42.533333,
+   43.661792
+  ],
+  [
+   44.139833,
+   45.04575
+  ],
+  [
+   45.654375,
+   46.5735
+  ],
+  [
+   47.604667,
+   48.444292
+  ],
+  [
+   49.228,
+   50.718542
+  ],
+  [
+   50.8445,
+   51.709625
+  ],
+  [
+   52.572708,
+   53.252708
+  ],
+  [
+   53.972708,
+   54.96
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette vieille dame pose une tasse fumante sur un banc vide,",
+   "s": 0.0,
+   "e": 2.62
+  },
+  {
+   "text": "sous la neige.",
+   "s": 2.92,
+   "e": 3.62
+  },
+  {
+   "text": "Odette tient le kiosque de la gare,",
+   "s": 4.56,
+   "e": 6.14
+  },
+  {
+   "text": "et \u00e0 six heures,",
+   "s": 6.5,
+   "e": 7.2
+  },
+  {
+   "text": "il n'y a pas un voyageur.",
+   "s": 7.34,
+   "e": 8.56
+  },
+  {
+   "text": "Elle glisse aussi des gants \u00e9pais \u00e0 c\u00f4t\u00e9 de la tasse.",
+   "s": 9.32,
+   "e": 11.84
+  },
+  {
+   "text": "G\u00e9rard,",
+   "s": 12.5,
+   "e": 12.92
+  },
+  {
+   "text": "le vendeur de la machine \u00e0 caf\u00e9 d'en face,",
+   "s": 13.08,
+   "e": 14.64
+  },
+  {
+   "text": "se penche :",
+   "s": 14.76,
+   "e": 15.13
+  },
+  {
+   "text": "\u00ab Vous servez des fant\u00f4mes,",
+   "s": 15.08,
+   "e": 16.5
+  },
+  {
+   "text": "maintenant ?",
+   "s": 16.56,
+   "e": 17.06
+  },
+  {
+   "text": "\u00bb Odette remplit une deuxi\u00e8me tasse,",
+   "s": 17.06,
+   "e": 19.56
+  },
+  {
+   "text": "puis d\u00e9plie un plaid sur le banc.",
+   "s": 19.56,
+   "e": 20.96
+  },
+  {
+   "text": "G\u00e9rard parie son manteau neuf que le caf\u00e9 sera glac\u00e9 avant que quelqu'un y touche.",
+   "s": 21.78,
+   "e": 25.52
+  },
+  {
+   "text": "La neige monte,",
+   "s": 26.54,
+   "e": 27.16
+  },
+  {
+   "text": "et sa machine s'\u00e9teint d'un coup.",
+   "s": 27.78,
+   "e": 28.92
+  },
+  {
+   "text": "Le voil\u00e0 coinc\u00e9 dans le hall,",
+   "s": 28.92,
+   "e": 30.5
+  },
+  {
+   "text": "sans rien de chaud.",
+   "s": 30.5,
+   "e": 31.28
+  },
+  {
+   "text": "Dehors,",
+   "s": 32.16,
+   "e": 32.52
+  },
+  {
+   "text": "un cheminot arrive seul vers l'aiguillage gel\u00e9,",
+   "s": 32.92,
+   "e": 35.0
+  },
+  {
+   "text": "et Odette n'a plus l'air tranquille du tout.",
+   "s": 35.56,
+   "e": 37.14
+  },
+  {
+   "text": "Des doigts glac\u00e9s ne serrent plus rien,",
+   "s": 37.14,
+   "e": 39.08
+  },
+  {
+   "text": "comme quand tu n'arrives plus \u00e0 fermer ta veste.",
+   "s": 39.64,
+   "e": 41.28
+  },
+  {
+   "text": "Le cheminot serre la tasse,",
+   "s": 42.32,
+   "e": 43.74
+  },
+  {
+   "text": "enfile les gants chauds,",
+   "s": 44.14,
+   "e": 45.6
+  },
+  {
+   "text": "et tire enfin le levier.",
+   "s": 45.7,
+   "e": 46.58
+  },
+  {
+   "text": "Le premier train repart.",
+   "s": 47.52,
+   "e": 48.4
+  },
+  {
+   "text": "Odette tend la derni\u00e8re tasse \u00e0 G\u00e9rard,",
+   "s": 49.18,
+   "e": 50.64
+  },
+  {
+   "text": "qui tremble dans le hall.",
+   "s": 50.84,
+   "e": 51.66
+  },
+  {
+   "text": "Il la prend \u00e0 deux mains,",
+   "s": 52.52,
+   "e": 53.24
+  },
+  {
+   "text": "et il ne dit plus rien du tout.",
+   "s": 53.24,
+   "e": 54.94
+  }
+ ]
+}
