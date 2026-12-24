@@ -138,13 +138,16 @@ function handFor(name, s, f) {
 /** acteur (options de romanFront) -> pose du kit, dans le repère local (pieds à l'origine), tourné vers `turn` */
 export function poseOf(o, turn, f) {
   const step = o.step || 0, walking = !!step, run = !!o.run, w = 1;
-  const bob = (o.bob || 0) * 0.3, hipsY = (o.sit ? 0.78 : 1.21) - bob - (walking ? 0.04 : 0);
+  const wd = o.sit ? 0 : (o.wide || 0);   // wide : jambes écartées (0..1), le bassin descend un peu
+  const bob = (o.bob || 0) * 0.3, hipsY = (o.sit ? 0.78 : 1.21) - bob - (walking ? 0.04 : 0) - 0.1 * wd;
   const c = local([0, hipsY, 0], turn, 0.06 * w, 0, 0);
   let footR, footL;
   if (walking) {   // pas : les pieds avancent et reculent en alternance, le pied d'appui reste au sol
     const ph = Math.PI * 2 * step, A = run ? 0.42 : 0.24, lift = run ? 0.22 : 0.1;
     const fR = Math.sin(ph) * A, fL = -fR, uR = Math.max(0, Math.cos(ph)) * lift, uL = Math.max(0, -Math.cos(ph)) * lift;
-    footR = { p: local([0, 0.034 + uR, 0], turn, 0.2, 0, fR), heading: turn }; footL = { p: local([0, 0.034 + uL, 0], turn, -0.2, 0, fL), heading: turn };
+    footR = { p: local([0, 0.034 + uR, 0], turn, 0.2 + 0.4 * wd, 0, fR), heading: turn }; footL = { p: local([0, 0.034 + uL, 0], turn, -0.2 - 0.4 * wd, 0, fL), heading: turn };
+  } else if (wd) {  // jambes écartées, pieds ouverts, pour garder l'équilibre
+    footR = { p: local([0, 0.034, 0], turn, 0.3 + 0.55 * wd, 0, 0), heading: turn - 0.4 }; footL = { p: local([0, 0.034, 0], turn, -0.3 - 0.55 * wd, 0, 0), heading: turn + 0.4 };
   } else {         // repos : poids sur une jambe, l'autre pied ouvert et un peu en avant (comme le kit)
     footR = { p: local([0, 0.034, 0], turn, 0.3 * w, 0, 0), heading: turn - 0.5 * w };
     footL = { p: local([0, 0.034 + 0.18 * Math.sin(0.45), 0], turn, -0.34 * w, 0, 0.2), heading: turn + 0.5 * w, toe: 0.45 };

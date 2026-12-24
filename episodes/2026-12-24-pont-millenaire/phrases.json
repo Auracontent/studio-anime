@@ -1,0 +1,270 @@
+{
+ "duration": 45.67,
+ "frames30": 1370,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.556958
+  ],
+  [
+   0.87575,
+   2.841625
+  ],
+  [
+   3.593833,
+   4.456458
+  ],
+  [
+   4.835958,
+   5.214
+  ],
+  [
+   5.519375,
+   6.24225
+  ],
+  [
+   6.95775,
+   8.369
+  ],
+  [
+   9.142167,
+   9.505375
+  ],
+  [
+   10.075417,
+   12.120292
+  ],
+  [
+   12.951,
+   13.688667
+  ],
+  [
+   14.018708,
+   15.130208
+  ],
+  [
+   15.834167,
+   16.356083
+  ],
+  [
+   16.611083,
+   17.460458
+  ],
+  [
+   18.129292,
+   19.096333
+  ],
+  [
+   19.444958,
+   20.337333
+  ],
+  [
+   21.112792,
+   21.913083
+  ],
+  [
+   22.219083,
+   23.323542
+  ],
+  [
+   24.117417,
+   24.6565
+  ],
+  [
+   25.031292,
+   25.642917
+  ],
+  [
+   26.328,
+   27.512708
+  ],
+  [
+   28.468042,
+   29.208792
+  ],
+  [
+   29.602583,
+   30.851083
+  ],
+  [
+   31.562375,
+   33.172583
+  ],
+  [
+   33.821917,
+   36.050958
+  ],
+  [
+   36.713417,
+   37.403875
+  ],
+  [
+   38.023542,
+   39.379083
+  ],
+  [
+   40.112875,
+   41.923417
+  ],
+  [
+   42.676417,
+   43.595833
+  ],
+  [
+   44.138417,
+   44.8505
+  ],
+  [
+   45.189583,
+   45.67
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Sur ce pont,",
+   "s": 0.0,
+   "e": 0.54
+  },
+  {
+   "text": "des milliers de gens \u00e9cartent les jambes en m\u00eame temps.",
+   "s": 0.92,
+   "e": 2.84
+  },
+  {
+   "text": "C'est le jour de l'ouverture,",
+   "s": 2.84,
+   "e": 4.78
+  },
+  {
+   "text": "\u00e0 Londres,",
+   "s": 4.78,
+   "e": 5.22
+  },
+  {
+   "text": "au-dessus de la Tamise.",
+   "s": 5.22,
+   "e": 6.22
+  },
+  {
+   "text": "Tout le monde veut le traverser le premier.",
+   "s": 6.82,
+   "e": 8.36
+  },
+  {
+   "text": "Soudain,",
+   "s": 9.12,
+   "e": 9.48
+  },
+  {
+   "text": "le pont se met \u00e0 bouger de gauche \u00e0 droite.",
+   "s": 10.06,
+   "e": 11.96
+  },
+  {
+   "text": "Les journaux se moquent :",
+   "s": 12.94,
+   "e": 13.8
+  },
+  {
+   "text": "\u00ab le pont qui flageole \u00bb.",
+   "s": 13.8,
+   "e": 15.76
+  },
+  {
+   "text": "Les gens rient,",
+   "s": 15.76,
+   "e": 16.3
+  },
+  {
+   "text": "puis s'agrippent \u00e0 la rampe.",
+   "s": 16.58,
+   "e": 17.48
+  },
+  {
+   "text": "Plus la foule avance,",
+   "s": 18.1,
+   "e": 18.96
+  },
+  {
+   "text": "plus le pont tangue.",
+   "s": 19.38,
+   "e": 20.46
+  },
+  {
+   "text": "Le m\u00e9tal est solide,",
+   "s": 21.06,
+   "e": 21.86
+  },
+  {
+   "text": "les ing\u00e9nieurs ne comprennent pas.",
+   "s": 22.24,
+   "e": 23.3
+  },
+  {
+   "text": "Deux jours plus tard,",
+   "s": 24.08,
+   "e": 24.62
+  },
+  {
+   "text": "ils ferment tout.",
+   "s": 25.02,
+   "e": 25.6
+  },
+  {
+   "text": "En fait,",
+   "s": 26.28,
+   "e": 26.58
+  },
+  {
+   "text": "c'est une histoire de pieds.",
+   "s": 26.58,
+   "e": 28.14
+  },
+  {
+   "text": "Quand le sol bouge,",
+   "s": 28.14,
+   "e": 29.2
+  },
+  {
+   "text": "tu \u00e9cartes les jambes pour ne pas tomber,",
+   "s": 29.48,
+   "e": 30.82
+  },
+  {
+   "text": "comme debout dans un bus qui freine.",
+   "s": 31.4,
+   "e": 33.16
+  },
+  {
+   "text": "Sauf que des milliers de gens le font au m\u00eame moment.",
+   "s": 33.66,
+   "e": 36.02
+  },
+  {
+   "text": "Ils poussent le pont,",
+   "s": 36.64,
+   "e": 37.36
+  },
+  {
+   "text": "et le pont les pousse encore plus fort.",
+   "s": 38.04,
+   "e": 39.32
+  },
+  {
+   "text": "Des amortisseurs sous le tablier ont tout calm\u00e9.",
+   "s": 40.14,
+   "e": 41.92
+  },
+  {
+   "text": "Le pont n'\u00e9tait pas cass\u00e9 :",
+   "s": 42.6,
+   "e": 43.97
+  },
+  {
+   "text": "c'\u00e9tait la foule qui dansait.",
+   "s": 43.97,
+   "e": 45.64
+  }
+ ]
+}
