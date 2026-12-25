@@ -69,6 +69,7 @@ export function styleOf(O, who = '') {
   if (O.lapels && O.tie !== false) layers.push({ t: 'panel', s0: 0.5, s1: 1.18, a: 0.075, color: vivid(O.tie || '#c0392b') });   // cravate (comme la carte v5)
   if (O.belt) { layers.push({ t: 'band', s0: 0.26, s1: 0.36, color: O.belt === true ? '#3a2a22' : O.belt });
     layers.push({ t: 'buttons', ang: 0, s0: 0.31, s1: 0.31, n: 1, r: 0.06, color: GOLD }); }   // boucle dorée
+  if (O.scarf) layers.push({ t: 'band', s0: 1.18, s1: 1.38, color: O.scarf === true ? '#d83a2a' : O.scarf });   // écharpe (autour du cou)
   if (O.sash) layers.push({ t: 'band', s0: 0.36, s1: 0.5, color: O.sash === true ? '#d83a2a' : O.sash });
   const st = { stripeA: tunic, stripeB: '#f5ece8', bandana: tunic, dots: '#fff', skin, skinShade: [0.84, 0.8, 0.94], clothes: layers,
     width: O.stout ? 1.2 : O.thin ? 0.88 : 1, size: O.legs ? 0.92 + 0.08 * O.legs : 1, hat: null };
