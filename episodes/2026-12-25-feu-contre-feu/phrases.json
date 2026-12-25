@@ -1,0 +1,265 @@
+{
+ "duration": 52.45,
+ "frames30": 1574,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.005083
+  ],
+  [
+   1.349667,
+   3.24375
+  ],
+  [
+   4.262667,
+   5.291292
+  ],
+  [
+   5.760375,
+   7.852083
+  ],
+  [
+   8.044458,
+   10.315542
+  ],
+  [
+   11.317417,
+   11.938667
+  ],
+  [
+   12.697583,
+   13.39375
+  ],
+  [
+   13.664208,
+   14.765167
+  ],
+  [
+   15.741542,
+   16.839292
+  ],
+  [
+   17.018167,
+   17.76475
+  ],
+  [
+   18.716958,
+   19.558458
+  ],
+  [
+   20.576833,
+   21.138625
+  ],
+  [
+   21.285208,
+   23.114583
+  ],
+  [
+   24.001875,
+   25.581542
+  ],
+  [
+   26.411,
+   27.074125
+  ],
+  [
+   27.905958,
+   28.660542
+  ],
+  [
+   29.112,
+   30.046125
+  ],
+  [
+   30.947375,
+   32.821875
+  ],
+  [
+   33.63625,
+   35.787458
+  ],
+  [
+   36.661833,
+   37.498208
+  ],
+  [
+   37.935958,
+   38.838292
+  ],
+  [
+   39.66475,
+   40.255
+  ],
+  [
+   40.913208,
+   42.155833
+  ],
+  [
+   42.95875,
+   43.664792
+  ],
+  [
+   43.991292,
+   44.315708
+  ],
+  [
+   44.731625,
+   45.772333
+  ],
+  [
+   46.774333,
+   47.99425
+  ],
+  [
+   48.87025,
+   50.380333
+  ],
+  [
+   50.885125,
+   52.45
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Devant un mur de flammes,",
+   "s": 0.0,
+   "e": 1.34
+  },
+  {
+   "text": "cet homme allume un deuxi\u00e8me feu \u00e0 ses pieds.",
+   "s": 1.34,
+   "e": 4.1
+  },
+  {
+   "text": "Dans une colline du Montana,",
+   "s": 4.12,
+   "e": 5.14
+  },
+  {
+   "text": "une quinzaine de pompiers parachutistes courent,",
+   "s": 5.82,
+   "e": 7.76
+  },
+  {
+   "text": "poursuivis par un incendie qui avance plus vite qu'eux.",
+   "s": 7.76,
+   "e": 11.18
+  },
+  {
+   "text": "Leur chef s'arr\u00eate,",
+   "s": 11.18,
+   "e": 12.58
+  },
+  {
+   "text": "craque une allumette et met le feu \u00e0 l'herbe devant lui.",
+   "s": 12.58,
+   "e": 14.76
+  },
+  {
+   "text": "Un pompier lui crie qu'il est fou et continue de courir.",
+   "s": 15.7,
+   "e": 17.72
+  },
+  {
+   "text": "Les autres suivent celui-l\u00e0.",
+   "s": 18.64,
+   "e": 20.52
+  },
+  {
+   "text": "Le chef,",
+   "s": 20.52,
+   "e": 20.86
+  },
+  {
+   "text": "lui,",
+   "s": 20.96,
+   "e": 21.08
+  },
+  {
+   "text": "s'allonge dans les cendres encore chaudes.",
+   "s": 21.08,
+   "e": 23.16
+  },
+  {
+   "text": "On raconte qu'il leur criait de le rejoindre.",
+   "s": 23.9,
+   "e": 25.52
+  },
+  {
+   "text": "Personne ne s'arr\u00eate.",
+   "s": 26.28,
+   "e": 27.62
+  },
+  {
+   "text": "Le grand feu approche,",
+   "s": 27.62,
+   "e": 28.64
+  },
+  {
+   "text": "le bruit devient \u00e9norme.",
+   "s": 29.1,
+   "e": 30.06
+  },
+  {
+   "text": "Tu vois,",
+   "s": 30.92,
+   "e": 31.16
+  },
+  {
+   "text": "un feu a besoin d'herbe pour avancer.",
+   "s": 31.54,
+   "e": 32.76
+  },
+  {
+   "text": "Le petit feu du chef a d\u00e9j\u00e0 tout br\u00fbl\u00e9 autour de lui.",
+   "s": 33.54,
+   "e": 35.78
+  },
+  {
+   "text": "Quand le grand feu arrive,",
+   "s": 36.6,
+   "e": 37.42
+  },
+  {
+   "text": "il ne trouve plus rien \u00e0 manger.",
+   "s": 38.0,
+   "e": 38.76
+  },
+  {
+   "text": "Il passe autour,",
+   "s": 39.62,
+   "e": 40.1
+  },
+  {
+   "text": "comme une rivi\u00e8re autour d'un rocher.",
+   "s": 40.66,
+   "e": 42.12
+  },
+  {
+   "text": "Le chef se rel\u00e8ve,",
+   "s": 42.92,
+   "e": 43.64
+  },
+  {
+   "text": "vivant,",
+   "s": 43.9,
+   "e": 44.3
+  },
+  {
+   "text": "au milieu d'un cercle noir.",
+   "s": 44.74,
+   "e": 45.64
+  },
+  {
+   "text": "Les pompiers \u00e9tudient encore son id\u00e9e.",
+   "s": 46.74,
+   "e": 47.94
+  },
+  {
+   "text": "Et le feu qu'on avait pris pour de la folie \u00e9tait le seul endroit s\u00fbr de la colline.",
+   "s": 48.7,
+   "e": 52.32
+  }
+ ]
+}
