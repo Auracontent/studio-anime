@@ -1,7 +1,7 @@
 # 2026-12-26-tube-defile
 Format : Vie quotidienne
 Série : aucune (Vie quotidienne)
-Durée : ~54 s, ~150 mots
+Durée : ~50 s, ~165 mots
 Chiffres : stats.md : les Vie quotidienne bâties sur un moqueur tiennent mieux le public que les HV ; les dernières VQ sont toutes hivernales et « prévoyance » (sel, chaussette, tasse, clochette) : ici été, autre émotion (tendresse d'un petit-fils, la grand-mère qui ne voit rien). Ouverture : tube qui bouge, miroir qui brille, lumière chaude de plein soleil, car les ouvertures statiques gardent ~55 %.
 Public : 25-44 ans, FR 70 % + BE/CA/Afrique francophone : défilé / fête de village, référence universelle ; danger visible dès la 4e phrase pour garder après 25 %.
 Diversité : VQ, fête de village en plein été (extérieur, rue pavée, soleil ; différent de trottoir, bus, kiosque, marché de Noël), émotion = tendresse / ingéniosité d'un petit-fils, humilité du moqueur ; fanfare et foule.
