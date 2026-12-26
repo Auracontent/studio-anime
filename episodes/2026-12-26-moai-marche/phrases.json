@@ -1,0 +1,272 @@
+{
+ "duration": 49.5,
+ "frames30": 1485,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.705292
+  ],
+  [
+   0.852125,
+   1.696792
+  ],
+  [
+   1.950042,
+   2.656708
+  ],
+  [
+   3.257333,
+   4.044333
+  ],
+  [
+   4.9335,
+   5.70125
+  ],
+  [
+   6.124167,
+   8.839208
+  ],
+  [
+   9.158542,
+   10.488792
+  ],
+  [
+   11.065792,
+   11.209
+  ],
+  [
+   11.335625,
+   12.458792
+  ],
+  [
+   12.601,
+   13.550667
+  ],
+  [
+   13.748958,
+   14.261125
+  ],
+  [
+   15.133583,
+   16.102167
+  ],
+  [
+   16.575458,
+   17.609833
+  ],
+  [
+   18.098333,
+   19.383125
+  ],
+  [
+   20.272625,
+   21.000958
+  ],
+  [
+   21.51425,
+   24.111542
+  ],
+  [
+   25.09375,
+   25.917375
+  ],
+  [
+   26.253125,
+   27.297833
+  ],
+  [
+   27.987208,
+   29.15925
+  ],
+  [
+   29.284458,
+   30.572417
+  ],
+  [
+   30.8585,
+   31.441458
+  ],
+  [
+   31.70475,
+   33.237292
+  ],
+  [
+   34.055833,
+   35.102458
+  ],
+  [
+   35.31375,
+   35.796917
+  ],
+  [
+   36.106875,
+   37.588208
+  ],
+  [
+   38.619125,
+   39.371708
+  ],
+  [
+   39.548583,
+   40.971375
+  ],
+  [
+   41.390708,
+   41.862708
+  ],
+  [
+   42.667458,
+   44.238333
+  ],
+  [
+   44.382542,
+   45.280542
+  ],
+  [
+   45.55225,
+   47.518333
+  ],
+  [
+   48.069208,
+   49.5
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette statue de quatre tonnes avance debout,",
+   "s": 0.0,
+   "e": 2.62
+  },
+  {
+   "text": "un pas apr\u00e8s l'autre.",
+   "s": 3.14,
+   "e": 4.9
+  },
+  {
+   "text": "Sur l'\u00eele de P\u00e2ques,",
+   "s": 4.9,
+   "e": 5.7
+  },
+  {
+   "text": "on raconte que les anc\u00eatres faisaient marcher leurs g\u00e9ants de pierre,",
+   "s": 6.14,
+   "e": 9.06
+  },
+  {
+   "text": "de la carri\u00e8re jusqu'\u00e0 la c\u00f4te.",
+   "s": 9.14,
+   "e": 10.48
+  },
+  {
+   "text": "Des chercheurs tentent l'essai avec dix-huit personnes et trois cordes.",
+   "s": 11.26,
+   "e": 14.3
+  },
+  {
+   "text": "Un arch\u00e9ologue secoue la t\u00eate :",
+   "s": 15.08,
+   "e": 16.31
+  },
+  {
+   "text": "\u00ab Une statue qui marche ?",
+   "s": 16.31,
+   "e": 17.98
+  },
+  {
+   "text": "Ton conte a trop dormi au soleil.",
+   "s": 17.98,
+   "e": 19.34
+  },
+  {
+   "text": "\u00bb Les cordes se tendent.",
+   "s": 19.34,
+   "e": 21.0
+  },
+  {
+   "text": "Il parie son chapeau que la r\u00e9plique s'\u00e9croulera au premier pas.",
+   "s": 21.0,
+   "e": 24.06
+  },
+  {
+   "text": "La base est arrondie,",
+   "s": 25.0,
+   "e": 25.9
+  },
+  {
+   "text": "et le corps penche vers l'avant.",
+   "s": 26.28,
+   "e": 27.61
+  },
+  {
+   "text": "C'est comme d\u00e9placer un frigo :",
+   "s": 27.61,
+   "e": 29.46
+  },
+  {
+   "text": "tu le bascules sur un coin,",
+   "s": 29.46,
+   "e": 30.46
+  },
+  {
+   "text": "puis sur l'autre,",
+   "s": 30.88,
+   "e": 31.74
+  },
+  {
+   "text": "et il avance sans jamais quitter le sol.",
+   "s": 31.74,
+   "e": 33.2
+  },
+  {
+   "text": "Deux \u00e9quipes tirent \u00e0 gauche,",
+   "s": 33.96,
+   "e": 34.98
+  },
+  {
+   "text": "puis \u00e0 droite.",
+   "s": 35.34,
+   "e": 35.64
+  },
+  {
+   "text": "La troisi\u00e8me la retient par-derri\u00e8re.",
+   "s": 36.3,
+   "e": 38.48
+  },
+  {
+   "text": "En quarante minutes,",
+   "s": 38.48,
+   "e": 39.26
+  },
+  {
+   "text": "la statue parcourt cent m\u00e8tres,",
+   "s": 39.64,
+   "e": 41.22
+  },
+  {
+   "text": "toujours debout.",
+   "s": 41.34,
+   "e": 41.86
+  },
+  {
+   "text": "Le sceptique rattrape son chapeau,",
+   "s": 42.6,
+   "e": 44.22
+  },
+  {
+   "text": "la bouche ouverte.",
+   "s": 44.48,
+   "e": 45.28
+  },
+  {
+   "text": "Leurs anc\u00eatres n'avaient pas invent\u00e9 un conte :",
+   "s": 45.8,
+   "e": 48.02
+  },
+  {
+   "text": "ils avaient laiss\u00e9 un mode d'emploi.",
+   "s": 48.02,
+   "e": 49.42
+  }
+ ]
+}
