@@ -1,0 +1,297 @@
+{
+ "duration": 55.42,
+ "frames30": 1663,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.722042
+  ],
+  [
+   3.472083,
+   4.2355
+  ],
+  [
+   4.993792,
+   6.119083
+  ],
+  [
+   6.246708,
+   8.398708
+  ],
+  [
+   9.211417,
+   9.803167
+  ],
+  [
+   10.117625,
+   10.919167
+  ],
+  [
+   11.650958,
+   11.974208
+  ],
+  [
+   12.343,
+   14.627042
+  ],
+  [
+   14.952833,
+   15.039708
+  ],
+  [
+   15.244417,
+   16.345958
+  ],
+  [
+   16.81525,
+   18.476792
+  ],
+  [
+   19.234125,
+   21.29275
+  ],
+  [
+   22.10225,
+   22.948333
+  ],
+  [
+   23.242792,
+   23.584333
+  ],
+  [
+   24.116417,
+   26.314042
+  ],
+  [
+   26.977125,
+   27.865667
+  ],
+  [
+   28.096917,
+   29.08775
+  ],
+  [
+   29.475208,
+   30.412667
+  ],
+  [
+   31.105417,
+   32.583833
+  ],
+  [
+   33.22625,
+   33.926333
+  ],
+  [
+   34.370708,
+   35.604583
+  ],
+  [
+   36.255083,
+   38.833542
+  ],
+  [
+   39.524208,
+   41.453542
+  ],
+  [
+   42.012333,
+   43.50025
+  ],
+  [
+   44.2285,
+   44.592875
+  ],
+  [
+   44.79775,
+   45.816
+  ],
+  [
+   46.526,
+   47.861375
+  ],
+  [
+   48.417417,
+   49.638625
+  ],
+  [
+   49.810958,
+   50.286833
+  ],
+  [
+   51.1505,
+   51.832792
+  ],
+  [
+   52.014333,
+   53.437458
+  ],
+  [
+   54.0285,
+   55.42
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce gar\u00e7on l\u00e8ve un long tube en carton au-dessus de la foule.",
+   "s": 0.0,
+   "e": 2.68
+  },
+  {
+   "text": "Malo a dix ans,",
+   "s": 3.5,
+   "e": 4.24
+  },
+  {
+   "text": "c'est le jour du d\u00e9fil\u00e9,",
+   "s": 4.24,
+   "e": 5.92
+  },
+  {
+   "text": "et sa grand-m\u00e8re est coinc\u00e9e au fond,",
+   "s": 6.2,
+   "e": 7.68
+  },
+  {
+   "text": "sur son pliant.",
+   "s": 7.68,
+   "e": 8.4
+  },
+  {
+   "text": "Devant elle,",
+   "s": 9.16,
+   "e": 9.76
+  },
+  {
+   "text": "un mur de dos.",
+   "s": 10.08,
+   "e": 10.9
+  },
+  {
+   "text": "Enzo,",
+   "s": 11.5,
+   "e": 11.94
+  },
+  {
+   "text": "juch\u00e9 sur un muret avec des jumelles neuves,",
+   "s": 11.94,
+   "e": 14.1
+  },
+  {
+   "text": "lui lance :",
+   "s": 14.2,
+   "e": 15.18
+  },
+  {
+   "text": "\u00ab Joli faux t\u00e9lescope !",
+   "s": 15.18,
+   "e": 16.46
+  },
+  {
+   "text": "\u00bb Malo colle un miroir au bas du tube.",
+   "s": 16.46,
+   "e": 18.4
+  },
+  {
+   "text": "Enzo joue l'astronome avec une baguette de pain.",
+   "s": 19.2,
+   "e": 21.3
+  },
+  {
+   "text": "Il en fixe un second tout en haut.",
+   "s": 22.04,
+   "e": 23.6
+  },
+  {
+   "text": "Enzo parie sa glace que \u00e7a ne marchera jamais.",
+   "s": 24.02,
+   "e": 26.24
+  },
+  {
+   "text": "La fanfare arrive,",
+   "s": 26.94,
+   "e": 27.7
+  },
+  {
+   "text": "la foule se serre,",
+   "s": 28.08,
+   "e": 29.0
+  },
+  {
+   "text": "et son pliant tremble.",
+   "s": 29.0,
+   "e": 30.42
+  },
+  {
+   "text": "Le tube ne montre que du ciel bleu.",
+   "s": 31.02,
+   "e": 32.6
+  },
+  {
+   "text": "Pour la premi\u00e8re fois,",
+   "s": 33.18,
+   "e": 33.86
+  },
+  {
+   "text": "Malo n'a plus l'air tranquille.",
+   "s": 34.42,
+   "e": 35.62
+  },
+  {
+   "text": "Un miroir renvoie la lumi\u00e8re comme un mur renvoie une balle,",
+   "s": 36.2,
+   "e": 38.94
+  },
+  {
+   "text": "et deux miroirs la font passer par-dessus les t\u00eates,",
+   "s": 39.58,
+   "e": 41.44
+  },
+  {
+   "text": "comme le r\u00e9tro de la voiture de tes parents.",
+   "s": 41.76,
+   "e": 43.46
+  },
+  {
+   "text": "Malo penche le miroir d'un cran.",
+   "s": 44.32,
+   "e": 45.8
+  },
+  {
+   "text": "Sa grand-m\u00e8re colle l'\u0153il au tube,",
+   "s": 46.54,
+   "e": 47.82
+  },
+  {
+   "text": "et d\u00e9couvre les trompettes,",
+   "s": 47.82,
+   "e": 49.54
+  },
+  {
+   "text": "les drapeaux.",
+   "s": 49.88,
+   "e": 50.3
+  },
+  {
+   "text": "Enzo,",
+   "s": 51.1,
+   "e": 51.42
+  },
+  {
+   "text": "lui,",
+   "s": 51.46,
+   "e": 51.64
+  },
+  {
+   "text": "ne voit que des dos dans ses jumelles,",
+   "s": 52.04,
+   "e": 53.38
+  },
+  {
+   "text": "et il finit par demander le tube.",
+   "s": 53.84,
+   "e": 55.28
+  }
+ ]
+}
