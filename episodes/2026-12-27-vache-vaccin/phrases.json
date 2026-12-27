@@ -1,0 +1,314 @@
+{
+ "duration": 60.27,
+ "frames30": 1808,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.106125
+  ],
+  [
+   1.287125,
+   1.853542
+  ],
+  [
+   2.12425,
+   3.176167
+  ],
+  [
+   3.325083,
+   4.217
+  ],
+  [
+   5.0715,
+   6.054833
+  ],
+  [
+   6.469583,
+   7.650208
+  ],
+  [
+   7.837292,
+   8.787417
+  ],
+  [
+   9.108542,
+   9.201667
+  ],
+  [
+   9.433333,
+   10.411583
+  ],
+  [
+   11.174375,
+   13.873583
+  ],
+  [
+   14.129042,
+   15.856167
+  ],
+  [
+   16.771,
+   18.742417
+  ],
+  [
+   18.912167,
+   19.068625
+  ],
+  [
+   19.219583,
+   20.919
+  ],
+  [
+   21.982792,
+   23.199333
+  ],
+  [
+   23.768375,
+   24.665375
+  ],
+  [
+   25.529833,
+   26.998583
+  ],
+  [
+   27.711333,
+   29.105542
+  ],
+  [
+   29.583833,
+   30.736125
+  ],
+  [
+   30.937458,
+   31.653417
+  ],
+  [
+   32.589292,
+   33.725208
+  ],
+  [
+   34.016542,
+   34.101208
+  ],
+  [
+   34.231875,
+   35.227792
+  ],
+  [
+   35.616375,
+   36.782875
+  ],
+  [
+   36.969292,
+   37.522625
+  ],
+  [
+   38.392333,
+   39.526333
+  ],
+  [
+   40.513292,
+   42.91775
+  ],
+  [
+   43.141125,
+   43.849542
+  ],
+  [
+   44.327375,
+   45.337417
+  ],
+  [
+   45.677792,
+   46.645125
+  ],
+  [
+   46.966208,
+   47.100333
+  ],
+  [
+   47.260042,
+   48.395542
+  ],
+  [
+   48.619375,
+   49.591667
+  ],
+  [
+   50.570917,
+   51.149417
+  ],
+  [
+   51.92225,
+   52.22825
+  ],
+  [
+   52.867292,
+   53.797458
+  ],
+  [
+   54.4985,
+   56.103583
+  ],
+  [
+   56.930542,
+   57.704125
+  ],
+  [
+   58.057,
+   59.296125
+  ],
+  [
+   59.787292,
+   60.27
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce m\u00e9decin anglais donne expr\u00e8s une maladie de vache \u00e0 un petit gar\u00e7on.",
+   "s": 0.0,
+   "e": 4.2
+  },
+  {
+   "text": "Il y a plus de deux cents ans,",
+   "s": 4.94,
+   "e": 6.02
+  },
+  {
+   "text": "la variole tue jusqu'\u00e0 un malade sur trois,",
+   "s": 6.48,
+   "e": 8.76
+  },
+  {
+   "text": "et personne ne sait l'arr\u00eater.",
+   "s": 8.76,
+   "e": 11.18
+  },
+  {
+   "text": "Lui a entendu une laiti\u00e8re dire qu'elle n'aura jamais la variole :",
+   "s": 11.18,
+   "e": 14.32
+  },
+  {
+   "text": "elle a eu la maladie des vaches.",
+   "s": 14.32,
+   "e": 15.78
+  },
+  {
+   "text": "Alors il prend le liquide des cloques sur sa main,",
+   "s": 16.7,
+   "e": 18.72
+  },
+  {
+   "text": "et le glisse sous la peau de l'enfant.",
+   "s": 18.72,
+   "e": 21.88
+  },
+  {
+   "text": "Ses coll\u00e8gues lui collent un surnom :",
+   "s": 21.88,
+   "e": 23.5
+  },
+  {
+   "text": "\u00ab le docteur Veau \u00bb.",
+   "s": 23.5,
+   "e": 25.12
+  },
+  {
+   "text": "Ils refusent m\u00eame de publier son rapport.",
+   "s": 25.12,
+   "e": 26.86
+  },
+  {
+   "text": "Le gar\u00e7on a un peu de fi\u00e8vre.",
+   "s": 27.64,
+   "e": 29.02
+  },
+  {
+   "text": "Les coll\u00e8gues hochent la t\u00eate,",
+   "s": 29.02,
+   "e": 30.66
+  },
+  {
+   "text": "s\u00fbrs d'avoir raison.",
+   "s": 30.66,
+   "e": 31.66
+  },
+  {
+   "text": "Puis le m\u00e9decin fait pire.",
+   "s": 32.2,
+   "e": 33.68
+  },
+  {
+   "text": "Quelques semaines plus tard,",
+   "s": 34.2,
+   "e": 35.16
+  },
+  {
+   "text": "il lui injecte la vraie variole.",
+   "s": 35.58,
+   "e": 37.52
+  },
+  {
+   "text": "Plus personne n'ose regarder.",
+   "s": 38.22,
+   "e": 39.42
+  },
+  {
+   "text": "Tu vois,",
+   "s": 40.4,
+   "e": 40.7
+  },
+  {
+   "text": "la maladie de la vache ressemble \u00e0 la variole,",
+   "s": 41.1,
+   "e": 42.94
+  },
+  {
+   "text": "en bien plus faible.",
+   "s": 43.06,
+   "e": 43.78
+  },
+  {
+   "text": "Le corps la combat et apprend son visage.",
+   "s": 44.38,
+   "e": 46.64
+  },
+  {
+   "text": "Comme un petit test avant le gros examen.",
+   "s": 46.96,
+   "e": 49.64
+  },
+  {
+   "text": "R\u00e9sultat :",
+   "s": 50.66,
+   "e": 51.82
+  },
+  {
+   "text": "rien.",
+   "s": 51.82,
+   "e": 52.14
+  },
+  {
+   "text": "Pas une seule cloque.",
+   "s": 52.8,
+   "e": 53.8
+  },
+  {
+   "text": "Le docteur Veau n'entend plus un rire.",
+   "s": 54.42,
+   "e": 56.08
+  },
+  {
+   "text": "Et le mot \u00ab vaccin \u00bb vient du latin \u00ab vacca \u00bb :",
+   "s": 56.08,
+   "e": 59.7
+  },
+  {
+   "text": "la vache.",
+   "s": 59.7,
+   "e": 60.2
+  }
+ ]
+}
