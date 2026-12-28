@@ -1,0 +1,298 @@
+{
+ "duration": 42.78,
+ "frames30": 1283,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.876916
+  ],
+  [
+   2.074172,
+   2.894649
+  ],
+  [
+   3.486145,
+   4.437914
+  ],
+  [
+   4.687438,
+   5.208934
+  ],
+  [
+   5.378526,
+   7.727846
+  ],
+  [
+   8.408367,
+   8.819388
+  ],
+  [
+   9.16771,
+   10.097098
+  ],
+  [
+   10.218617,
+   10.778073
+  ],
+  [
+   11.519274,
+   13.362744
+  ],
+  [
+   13.704376,
+   14.437868
+  ],
+  [
+   14.817823,
+   16.10127
+  ],
+  [
+   16.773039,
+   19.865782
+  ],
+  [
+   20.403628,
+   20.948458
+  ],
+  [
+   21.399932,
+   22.311224
+  ],
+  [
+   22.689524,
+   23.389456
+  ],
+  [
+   23.919138,
+   24.30034
+  ],
+  [
+   24.589388,
+   24.972132
+  ],
+  [
+   25.545692,
+   26.450816
+  ],
+  [
+   27.126213,
+   27.508345
+  ],
+  [
+   27.68551,
+   29.353855
+  ],
+  [
+   29.831882,
+   30.366259
+  ],
+  [
+   30.705918,
+   30.962426
+  ],
+  [
+   31.256599,
+   32.039297
+  ],
+  [
+   32.421474,
+   32.734036
+  ],
+  [
+   32.950544,
+   33.253628
+  ],
+  [
+   34.221111,
+   34.610113
+  ],
+  [
+   35.042517,
+   35.849478
+  ],
+  [
+   36.068322,
+   37.410113
+  ],
+  [
+   38.007256,
+   39.426395
+  ],
+  [
+   39.935102,
+   41.118685
+  ],
+  [
+   41.374399,
+   42.78
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ces hommes versent de l'eau devant une statue g\u00e9ante,",
+   "s": 0.0,
+   "e": 1.82
+  },
+  {
+   "text": "en plein d\u00e9sert.",
+   "s": 2.0,
+   "e": 2.82
+  },
+  {
+   "text": "Il y a pr\u00e8s de quatre mille ans,",
+   "s": 3.44,
+   "e": 4.4
+  },
+  {
+   "text": "en \u00c9gypte,",
+   "s": 4.7,
+   "e": 5.2
+  },
+  {
+   "text": "cent soixante-douze hommes tirent un colosse de pierre sur un tra\u00eeneau.",
+   "s": 5.2,
+   "e": 7.78
+  },
+  {
+   "text": "Devant eux,",
+   "s": 8.4,
+   "e": 8.8
+  },
+  {
+   "text": "un homme arrose le sable,",
+   "s": 9.18,
+   "e": 10.04
+  },
+  {
+   "text": "seau apr\u00e8s seau.",
+   "s": 10.04,
+   "e": 11.44
+  },
+  {
+   "text": "Pendant des si\u00e8cles,",
+   "s": 11.44,
+   "e": 12.16
+  },
+  {
+   "text": "les savants haussent les \u00e9paules :",
+   "s": 12.34,
+   "e": 13.48
+  },
+  {
+   "text": "\u00ab Un rituel.",
+   "s": 13.48,
+   "e": 14.18
+  },
+  {
+   "text": "De l'eau pour les dieux,",
+   "s": 14.72,
+   "e": 15.5
+  },
+  {
+   "text": "rien de plus.",
+   "s": 15.58,
+   "e": 15.96
+  },
+  {
+   "text": "\u00bb Des physiciens refont la sc\u00e8ne avec un mini tra\u00eeneau dans un bac de sable.",
+   "s": 15.96,
+   "e": 19.8
+  },
+  {
+   "text": "Sable sec :",
+   "s": 20.32,
+   "e": 21.34
+  },
+  {
+   "text": "un tas se forme devant,",
+   "s": 21.34,
+   "e": 22.22
+  },
+  {
+   "text": "le tra\u00eeneau peine.",
+   "s": 22.66,
+   "e": 23.28
+  },
+  {
+   "text": "Trop d'eau :",
+   "s": 23.9,
+   "e": 24.6
+  },
+  {
+   "text": "\u00e7a colle.",
+   "s": 24.6,
+   "e": 24.9
+  },
+  {
+   "text": "Mais juste ce qu'il faut...",
+   "s": 25.48,
+   "e": 26.42
+  },
+  {
+   "text": "Le truc,",
+   "s": 27.06,
+   "e": 27.4
+  },
+  {
+   "text": "c'est que l'eau fait de petits ponts entre les grains.",
+   "s": 27.4,
+   "e": 29.3
+  },
+  {
+   "text": "Comme \u00e0 la plage :",
+   "s": 29.3,
+   "e": 30.66
+  },
+  {
+   "text": "sec,",
+   "s": 30.66,
+   "e": 30.84
+  },
+  {
+   "text": "ton ch\u00e2teau s'\u00e9croule ;",
+   "s": 31.22,
+   "e": 32.4
+  },
+  {
+   "text": "mouill\u00e9,",
+   "s": 32.4,
+   "e": 32.74
+  },
+  {
+   "text": "il tient.",
+   "s": 32.96,
+   "e": 33.26
+  },
+  {
+   "text": "R\u00e9sultat :",
+   "s": 34.14,
+   "e": 35.04
+  },
+  {
+   "text": "le tra\u00eeneau glisse,",
+   "s": 35.04,
+   "e": 35.8
+  },
+  {
+   "text": "avec presque deux fois moins de bras.",
+   "s": 35.8,
+   "e": 37.38
+  },
+  {
+   "text": "Les savants qui riaient restent bouche b\u00e9e.",
+   "s": 38.02,
+   "e": 39.527
+  },
+  {
+   "text": "L'homme au seau n'\u00e9tait pas un pr\u00eatre :",
+   "s": 39.527,
+   "e": 41.46
+  },
+  {
+   "text": "il valait des dizaines de bras.",
+   "s": 41.46,
+   "e": 42.72
+  }
+ ]
+}
