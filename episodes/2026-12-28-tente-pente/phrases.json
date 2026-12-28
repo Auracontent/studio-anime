@@ -1,0 +1,255 @@
+{
+ "duration": 52.49,
+ "frames30": 1575,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.3145
+  ],
+  [
+   2.647208,
+   3.72825
+  ],
+  [
+   4.361833,
+   5.309458
+  ],
+  [
+   5.645833,
+   8.577458
+  ],
+  [
+   9.240625,
+   12.070625
+  ],
+  [
+   12.856625,
+   13.667583
+  ],
+  [
+   13.920125,
+   15.930542
+  ],
+  [
+   16.492667,
+   17.729208
+  ],
+  [
+   18.661167,
+   19.748042
+  ],
+  [
+   19.903083,
+   21.4565
+  ],
+  [
+   22.128833,
+   22.967125
+  ],
+  [
+   23.768792,
+   26.926042
+  ],
+  [
+   27.387333,
+   28.826
+  ],
+  [
+   29.653708,
+   30.572667
+  ],
+  [
+   30.886333,
+   31.620458
+  ],
+  [
+   32.24975,
+   33.918833
+  ],
+  [
+   34.81775,
+   36.642792
+  ],
+  [
+   36.991375,
+   38.65275
+  ],
+  [
+   39.421375,
+   41.315583
+  ],
+  [
+   42.167708,
+   44.887417
+  ],
+  [
+   45.841583,
+   47.559042
+  ],
+  [
+   48.197333,
+   50.502458
+  ],
+  [
+   50.640167,
+   50.770042
+  ],
+  [
+   50.916958,
+   52.49
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille plante sa tente en pleine pente,",
+   "s": 0.0,
+   "e": 2.26
+  },
+  {
+   "text": "loin du joli creux plat.",
+   "s": 2.52,
+   "e": 3.68
+  },
+  {
+   "text": "In\u00e8s a douze ans,",
+   "s": 4.44,
+   "e": 5.3
+  },
+  {
+   "text": "c'est la nuit au camping,",
+   "s": 5.3,
+   "e": 6.28
+  },
+  {
+   "text": "et trente enfants dorment sous la m\u00eame colline.",
+   "s": 6.76,
+   "e": 8.54
+  },
+  {
+   "text": "Elle creuse avec une cuill\u00e8re un petit sillon autour de sa toile.",
+   "s": 9.18,
+   "e": 12.06
+  },
+  {
+   "text": "Son cousin Hugo,",
+   "s": 12.84,
+   "e": 13.56
+  },
+  {
+   "text": "install\u00e9 dans l'herbe douce tout en bas,",
+   "s": 13.92,
+   "e": 15.52
+  },
+  {
+   "text": "lui lance :",
+   "s": 15.62,
+   "e": 16.46
+  },
+  {
+   "text": "\u00ab Tu dors en glissade,",
+   "s": 16.46,
+   "e": 17.28
+  },
+  {
+   "text": "cousine ?",
+   "s": 17.38,
+   "e": 17.9
+  },
+  {
+   "text": "\u00bb Il accroche une pancarte \u00ab Piste de luge \u00bb devant sa toile.",
+   "s": 17.9,
+   "e": 21.42
+  },
+  {
+   "text": "Le ciel noircit.",
+   "s": 22.06,
+   "e": 23.72
+  },
+  {
+   "text": "Hugo parie son dessert que la tente d'In\u00e8s finira dans la rivi\u00e8re.",
+   "s": 23.72,
+   "e": 26.86
+  },
+  {
+   "text": "Il apporte m\u00eame une chaise pour regarder.",
+   "s": 27.42,
+   "e": 28.72
+  },
+  {
+   "text": "Le tonnerre claque,",
+   "s": 29.5,
+   "e": 30.56
+  },
+  {
+   "text": "la pluie tombe,",
+   "s": 30.94,
+   "e": 31.64
+  },
+  {
+   "text": "et pour la premi\u00e8re fois,",
+   "s": 32.24,
+   "e": 33.0
+  },
+  {
+   "text": "In\u00e8s a l'air inqui\u00e8te.",
+   "s": 33.12,
+   "e": 33.9
+  },
+  {
+   "text": "En fait,",
+   "s": 34.96,
+   "e": 35.24
+  },
+  {
+   "text": "l'eau descend toujours la pente,",
+   "s": 35.24,
+   "e": 36.58
+  },
+  {
+   "text": "comme la soupe qui coule d'une assiette pench\u00e9e.",
+   "s": 36.9,
+   "e": 38.64
+  },
+  {
+   "text": "Le creux plat,",
+   "s": 39.48,
+   "e": 40.04
+  },
+  {
+   "text": "c'est la bassine o\u00f9 tout finit.",
+   "s": 40.04,
+   "e": 41.32
+  },
+  {
+   "text": "Son petit sillon d\u00e9tourne le ruisseau autour de la toile.",
+   "s": 42.16,
+   "e": 44.86
+  },
+  {
+   "text": "Au matin,",
+   "s": 45.8,
+   "e": 46.2
+  },
+  {
+   "text": "la tente d'In\u00e8s est s\u00e8che.",
+   "s": 46.2,
+   "e": 47.52
+  },
+  {
+   "text": "Hugo flotte sur son matelas,",
+   "s": 48.16,
+   "e": 49.52
+  },
+  {
+   "text": "au milieu de sa mare,",
+   "s": 49.52,
+   "e": 50.86
+  },
+  {
+   "text": "et demande s'il reste une place sur la pente.",
+   "s": 50.86,
+   "e": 52.4
+  }
+ ]
+}
