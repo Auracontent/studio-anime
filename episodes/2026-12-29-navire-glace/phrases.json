@@ -1,0 +1,297 @@
+{
+ "duration": 52.93,
+ "frames30": 1588,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.469375
+  ],
+  [
+   1.652875,
+   2.662583
+  ],
+  [
+   3.160333,
+   4.005333
+  ],
+  [
+   4.718042,
+   5.485833
+  ],
+  [
+   6.087458,
+   8.218625
+  ],
+  [
+   8.719333,
+   9.1235
+  ],
+  [
+   9.270542,
+   9.409042
+  ],
+  [
+   9.663417,
+   10.871792
+  ],
+  [
+   11.011958,
+   11.674208
+  ],
+  [
+   12.358583,
+   13.488958
+  ],
+  [
+   14.08,
+   15.895375
+  ],
+  [
+   16.490708,
+   16.758
+  ],
+  [
+   17.150042,
+   18.125833
+  ],
+  [
+   18.412417,
+   18.759708
+  ],
+  [
+   19.203958,
+   19.771417
+  ],
+  [
+   20.24775,
+   21.55425
+  ],
+  [
+   22.207625,
+   23.115167
+  ],
+  [
+   23.651917,
+   24.106458
+  ],
+  [
+   24.300958,
+   24.629042
+  ],
+  [
+   25.31725,
+   26.389583
+  ],
+  [
+   26.980958,
+   27.311417
+  ],
+  [
+   27.519625,
+   29.571375
+  ],
+  [
+   30.178958,
+   31.503917
+  ],
+  [
+   31.865458,
+   32.859375
+  ],
+  [
+   33.487542,
+   34.616542
+  ],
+  [
+   35.302458,
+   36.098083
+  ],
+  [
+   36.552167,
+   38.406792
+  ],
+  [
+   39.144375,
+   40.005792
+  ],
+  [
+   40.581667,
+   41.661083
+  ],
+  [
+   42.21725,
+   42.968458
+  ],
+  [
+   43.501792,
+   43.880917
+  ],
+  [
+   44.422833,
+   45.25225
+  ],
+  [
+   45.953625,
+   46.446875
+  ],
+  [
+   46.78,
+   48.040333
+  ],
+  [
+   48.728667,
+   49.944917
+  ],
+  [
+   50.585042,
+   51.509917
+  ],
+  [
+   52.017458,
+   52.93
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce capitaine lance son bateau droit sur la banquise\u2026 pour s'y laisser pi\u00e9ger.",
+   "s": 0.0,
+   "e": 3.94
+  },
+  {
+   "text": "Il y a cent trente ans,",
+   "s": 4.58,
+   "e": 5.48
+  },
+  {
+   "text": "un explorateur norv\u00e9gien veut atteindre le p\u00f4le Nord.",
+   "s": 6.0,
+   "e": 8.1
+  },
+  {
+   "text": "Son plan :",
+   "s": 8.74,
+   "e": 9.58
+  },
+  {
+   "text": "laisser la glace le porter pendant trois ans.",
+   "s": 9.58,
+   "e": 11.68
+  },
+  {
+   "text": "Les experts lui tournent le dos :",
+   "s": 12.38,
+   "e": 13.76
+  },
+  {
+   "text": "\u00ab Ta coque sera broy\u00e9e comme une coquille de noix.",
+   "s": 13.76,
+   "e": 15.9
+  },
+  {
+   "text": "\u00bb Alors il fait construire un navire tout rond,",
+   "s": 15.9,
+   "e": 18.7
+  },
+  {
+   "text": "sans quille,",
+   "s": 19.14,
+   "e": 19.7
+  },
+  {
+   "text": "avec une h\u00e9lice qu'on peut remonter.",
+   "s": 20.06,
+   "e": 21.46
+  },
+  {
+   "text": "La glace se referme.",
+   "s": 22.14,
+   "e": 23.1
+  },
+  {
+   "text": "Les planches hurlent,",
+   "s": 23.64,
+   "e": 24.84
+  },
+  {
+   "text": "et l'\u00e9quipage retient son souffle.",
+   "s": 24.84,
+   "e": 26.4
+  },
+  {
+   "text": "Le truc,",
+   "s": 26.92,
+   "e": 27.22
+  },
+  {
+   "text": "c'est qu'un autre navire avait coul\u00e9 pr\u00e8s de la Sib\u00e9rie.",
+   "s": 27.22,
+   "e": 29.54
+  },
+  {
+   "text": "Ses d\u00e9bris ont fini au Groenland,",
+   "s": 29.54,
+   "e": 31.42
+  },
+  {
+   "text": "\u00e0 des milliers de kilom\u00e8tres.",
+   "s": 31.76,
+   "e": 32.82
+  },
+  {
+   "text": "La glace voyage toute seule.",
+   "s": 33.46,
+   "e": 34.54
+  },
+  {
+   "text": "Et sa coque ronde fait comme un p\u00e9pin de past\u00e8que serr\u00e9 entre tes doigts :",
+   "s": 35.26,
+   "e": 39.02
+  },
+  {
+   "text": "la pression ne l'\u00e9crase pas,",
+   "s": 39.02,
+   "e": 40.0
+  },
+  {
+   "text": "elle le fait jaillir vers le haut.",
+   "s": 40.56,
+   "e": 41.64
+  },
+  {
+   "text": "Le navire sort de l'eau,",
+   "s": 42.22,
+   "e": 43.453
+  },
+  {
+   "text": "intact,",
+   "s": 43.453,
+   "e": 44.067
+  },
+  {
+   "text": "perch\u00e9 sur la banquise,",
+   "s": 44.067,
+   "e": 45.22
+  },
+  {
+   "text": "et d\u00e9rive pendant mille quarante-cinq jours.",
+   "s": 45.22,
+   "e": 47.96
+  },
+  {
+   "text": "Les experts n'avaient pas pr\u00e9vu \u00e7a.",
+   "s": 48.76,
+   "e": 49.92
+  },
+  {
+   "text": "Et ce bateau existe encore :",
+   "s": 50.58,
+   "e": 52.04
+  },
+  {
+   "text": "tu peux le visiter \u00e0 Oslo.",
+   "s": 52.04,
+   "e": 52.9
+  }
+ ]
+}
