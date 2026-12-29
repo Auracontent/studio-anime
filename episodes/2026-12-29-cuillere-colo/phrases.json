@@ -1,0 +1,302 @@
+{
+ "duration": 52.68,
+ "frames30": 1580,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.336042
+  ],
+  [
+   2.894792,
+   3.9175
+  ],
+  [
+   4.341125,
+   5.62675
+  ],
+  [
+   6.090708,
+   6.942667
+  ],
+  [
+   7.083833,
+   7.715125
+  ],
+  [
+   8.537125,
+   9.449125
+  ],
+  [
+   9.576458,
+   10.397167
+  ],
+  [
+   11.430958,
+   11.836292
+  ],
+  [
+   12.023833,
+   13.775375
+  ],
+  [
+   14.552042,
+   15.32675
+  ],
+  [
+   15.541,
+   16.121875
+  ],
+  [
+   16.853792,
+   17.654042
+  ],
+  [
+   18.193667,
+   19.29475
+  ],
+  [
+   20.039417,
+   21.969167
+  ],
+  [
+   22.763417,
+   24.111625
+  ],
+  [
+   24.874375,
+   26.473833
+  ],
+  [
+   27.243833,
+   28.695125
+  ],
+  [
+   29.0285,
+   29.792167
+  ],
+  [
+   30.140292,
+   30.72775
+  ],
+  [
+   31.523875,
+   32.877875
+  ],
+  [
+   33.464417,
+   34.613
+  ],
+  [
+   35.596042,
+   36.534333
+  ],
+  [
+   37.033958,
+   37.453417
+  ],
+  [
+   38.351958,
+   39.638875
+  ],
+  [
+   40.455083,
+   41.452167
+  ],
+  [
+   41.740667,
+   42.198333
+  ],
+  [
+   42.974792,
+   43.507833
+  ],
+  [
+   43.915125,
+   44.747708
+  ],
+  [
+   45.398917,
+   46.821
+  ],
+  [
+   47.577167,
+   48.533583
+  ],
+  [
+   49.25625,
+   50.004042
+  ],
+  [
+   50.457458,
+   52.68
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille pose une cuill\u00e8re en bois en travers de sa casserole.",
+   "s": 0.0,
+   "e": 2.34
+  },
+  {
+   "text": "Lina a douze ans,",
+   "s": 2.86,
+   "e": 3.88
+  },
+  {
+   "text": "c'est son tour de cuisine \u00e0 la colo,",
+   "s": 3.88,
+   "e": 5.6
+  },
+  {
+   "text": "et trente affam\u00e9s attendent les p\u00e2tes.",
+   "s": 5.6,
+   "e": 8.5
+  },
+  {
+   "text": "Elle accroche le couvercle tout en haut du mur.",
+   "s": 8.5,
+   "e": 10.28
+  },
+  {
+   "text": "Maxime,",
+   "s": 11.44,
+   "e": 11.84
+  },
+  {
+   "text": "le grand moniteur,",
+   "s": 12.04,
+   "e": 12.7
+  },
+  {
+   "text": "surveille sa casserole \u00e0 c\u00f4t\u00e9 :",
+   "s": 12.7,
+   "e": 14.13
+  },
+  {
+   "text": "\u00ab Alors,",
+   "s": 14.13,
+   "e": 14.74
+  },
+  {
+   "text": "Chef Cuill\u00e8re,",
+   "s": 14.84,
+   "e": 15.28
+  },
+  {
+   "text": "on joue du tambour ?",
+   "s": 15.5,
+   "e": 16.74
+  },
+  {
+   "text": "\u00bb L'eau de Lina bout,",
+   "s": 16.74,
+   "e": 18.12
+  },
+  {
+   "text": "une mousse blanche grimpe.",
+   "s": 18.12,
+   "e": 19.32
+  },
+  {
+   "text": "Maxime accroche une louche \u00e0 son chapeau et la salue.",
+   "s": 19.96,
+   "e": 21.96
+  },
+  {
+   "text": "La mousse arrive \u00e0 deux doigts du bord.",
+   "s": 22.7,
+   "e": 24.02
+  },
+  {
+   "text": "Il sort son t\u00e9l\u00e9phone pour filmer le d\u00e9sastre.",
+   "s": 24.82,
+   "e": 26.42
+  },
+  {
+   "text": "Les enfants tapent leurs assiettes sur la table,",
+   "s": 26.88,
+   "e": 28.66
+  },
+  {
+   "text": "et Lina,",
+   "s": 28.66,
+   "e": 29.34
+  },
+  {
+   "text": "enfin,",
+   "s": 29.4,
+   "e": 29.7
+  },
+  {
+   "text": "retient son souffle.",
+   "s": 30.14,
+   "e": 30.8
+  },
+  {
+   "text": "L'eau des p\u00e2tes fait de la mousse :",
+   "s": 30.8,
+   "e": 33.28
+  },
+  {
+   "text": "des bulles qui montent.",
+   "s": 33.28,
+   "e": 34.62
+  },
+  {
+   "text": "Au contact du bois sec,",
+   "s": 35.52,
+   "e": 36.48
+  },
+  {
+   "text": "elles \u00e9clatent.",
+   "s": 37.0,
+   "e": 37.58
+  },
+  {
+   "text": "Comme un ballon qu'on pique avec un crayon.",
+   "s": 38.26,
+   "e": 39.66
+  },
+  {
+   "text": "La mousse de Lina retombe,",
+   "s": 40.38,
+   "e": 41.46
+  },
+  {
+   "text": "pas une goutte.",
+   "s": 41.46,
+   "e": 42.26
+  },
+  {
+   "text": "Chez Maxime,",
+   "s": 42.98,
+   "e": 43.5
+  },
+  {
+   "text": "le couvercle saute,",
+   "s": 43.88,
+   "e": 44.64
+  },
+  {
+   "text": "et la mousse inonde la cuisini\u00e8re.",
+   "s": 45.3,
+   "e": 46.8
+  },
+  {
+   "text": "Lina sert les p\u00e2tes.",
+   "s": 47.44,
+   "e": 49.22
+  },
+  {
+   "text": "Au deuxi\u00e8me service,",
+   "s": 49.22,
+   "e": 49.88
+  },
+  {
+   "text": "Maxime pose une cuill\u00e8re en bois en travers de sa casserole.",
+   "s": 50.4,
+   "e": 52.66
+  }
+ ]
+}
