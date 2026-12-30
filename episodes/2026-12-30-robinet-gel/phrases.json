@@ -1,0 +1,286 @@
+{
+ "duration": 55.1,
+ "frames30": 1653,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.921583
+  ],
+  [
+   2.295667,
+   3.017
+  ],
+  [
+   3.712375,
+   4.496042
+  ],
+  [
+   4.938167,
+   5.407542
+  ],
+  [
+   5.546375,
+   6.370667
+  ],
+  [
+   6.724167,
+   8.112792
+  ],
+  [
+   8.903958,
+   10.353083
+  ],
+  [
+   11.046375,
+   12.548167
+  ],
+  [
+   13.0155,
+   13.40525
+  ],
+  [
+   13.531958,
+   14.468292
+  ],
+  [
+   15.772042,
+   16.99725
+  ],
+  [
+   17.351375,
+   18.040417
+  ],
+  [
+   18.179333,
+   18.698083
+  ],
+  [
+   19.682708,
+   20.705208
+  ],
+  [
+   21.32,
+   23.440542
+  ],
+  [
+   24.127958,
+   26.704083
+  ],
+  [
+   27.330125,
+   27.594875
+  ],
+  [
+   27.764208,
+   28.196
+  ],
+  [
+   28.684083,
+   29.510292
+  ],
+  [
+   30.080083,
+   31.382792
+  ],
+  [
+   32.206875,
+   33.234708
+  ],
+  [
+   33.614167,
+   34.579708
+  ],
+  [
+   34.870292,
+   36.59825
+  ],
+  [
+   37.400625,
+   39.557042
+  ],
+  [
+   40.300083,
+   42.841292
+  ],
+  [
+   43.972208,
+   44.368167
+  ],
+  [
+   44.877417,
+   46.391458
+  ],
+  [
+   47.064083,
+   48.567042
+  ],
+  [
+   49.418208,
+   49.588292
+  ],
+  [
+   49.70875,
+   50.0525
+  ],
+  [
+   50.318417,
+   51.118375
+  ],
+  [
+   51.850417,
+   53.974208
+  ],
+  [
+   54.464708,
+   55.1
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille laisse couler le robinet toute la nuit,",
+   "s": 0.0,
+   "e": 1.9
+  },
+  {
+   "text": "en plein hiver.",
+   "s": 2.3,
+   "e": 2.84
+  },
+  {
+   "text": "Clara a douze ans,",
+   "s": 3.56,
+   "e": 4.46
+  },
+  {
+   "text": "le chalet est perdu dans la neige,",
+   "s": 4.92,
+   "e": 6.34
+  },
+  {
+   "text": "et dehors il fait moins quinze.",
+   "s": 6.34,
+   "e": 8.8
+  },
+  {
+   "text": "Elle ouvre aussi le placard sous l'\u00e9vier.",
+   "s": 8.8,
+   "e": 11.04
+  },
+  {
+   "text": "Son oncle Gaspard fronce le nez :",
+   "s": 11.04,
+   "e": 12.74
+  },
+  {
+   "text": "\u00ab Bravo,",
+   "s": 12.74,
+   "e": 13.38
+  },
+  {
+   "text": "Mademoiselle Gaspillage !",
+   "s": 13.38,
+   "e": 14.9
+  },
+  {
+   "text": "\u00bb Il pose un seau sous son robinet,",
+   "s": 14.9,
+   "e": 16.92
+  },
+  {
+   "text": "avec un papier \u00ab Facture \u00bb.",
+   "s": 17.3,
+   "e": 18.92
+  },
+  {
+   "text": "Le thermom\u00e8tre plonge.",
+   "s": 19.58,
+   "e": 20.6
+  },
+  {
+   "text": "Gaspard parie son croissant que ce robinet va geler.",
+   "s": 21.18,
+   "e": 23.46
+  },
+  {
+   "text": "Il tra\u00eene un fauteuil devant l'\u00e9vier pour assister au spectacle.",
+   "s": 24.2,
+   "e": 26.44
+  },
+  {
+   "text": "Le vent hurle,",
+   "s": 26.96,
+   "e": 28.14
+  },
+  {
+   "text": "les murs craquent,",
+   "s": 28.7,
+   "e": 29.52
+  },
+  {
+   "text": "et Clara se mord la l\u00e8vre.",
+   "s": 29.52,
+   "e": 31.44
+  },
+  {
+   "text": "Ce que Gaspard ignore,",
+   "s": 32.12,
+   "e": 32.98
+  },
+  {
+   "text": "c'est que l'eau qui coule g\u00e8le bien plus tard que l'eau qui dort.",
+   "s": 32.98,
+   "e": 36.44
+  },
+  {
+   "text": "Comme une rivi\u00e8re encore libre quand l'\u00e9tang est d\u00e9j\u00e0 pris.",
+   "s": 37.16,
+   "e": 39.54
+  },
+  {
+   "text": "Et le placard ouvert laisse entrer la chaleur de la maison.",
+   "s": 40.54,
+   "e": 42.78
+  },
+  {
+   "text": "Au matin,",
+   "s": 43.8,
+   "e": 44.22
+  },
+  {
+   "text": "le robinet de Clara goutte toujours.",
+   "s": 44.72,
+   "e": 46.22
+  },
+  {
+   "text": "Chez Gaspard,",
+   "s": 47.04,
+   "e": 47.64
+  },
+  {
+   "text": "le tuyau a \u00e9clat\u00e9 :",
+   "s": 47.74,
+   "e": 49.34
+  },
+  {
+   "text": "de l'eau partout,",
+   "s": 49.34,
+   "e": 49.96
+  },
+  {
+   "text": "son placard ferm\u00e9.",
+   "s": 50.34,
+   "e": 51.14
+  },
+  {
+   "text": "Il remplit sa bouilloire au seul robinet qui marche :",
+   "s": 51.74,
+   "e": 54.4
+  },
+  {
+   "text": "celui de Clara.",
+   "s": 54.4,
+   "e": 54.96
+  }
+ ]
+}
