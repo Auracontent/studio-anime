@@ -282,6 +282,20 @@ const STYLES = {
       return { bureau: [0, 0, K.Z0 + 0.9], visiteur: [0.4, 0, K.Z0 + 3.2] };
     },
   },
+  classe: {   // salle de classe d'école primaire : tables et tabourets, étagères de livres, cartes au mur ; tableau, horloge, fenêtre et porte se posent dans l'épisode (mur du fond libre)
+    w: 10, d: 8, h: 3.6, murs: { haut: '#f7e4b2', bas: '#2f78b0', liseré: '#ffffff' }, sol: 'parquet', solCol: ['#cf9358', '#b0733f'], motif: 'rayures', abatJour: '#e8872a', lambris: 1.0,
+    build(K) {
+      const rows = [[-3.4, -0.6], [-1.2, -0.6], [1.2, -0.6], [3.4, -0.6], [-3.4, 1.3], [3.4, 1.3]];
+      rows.forEach(([x, z], i) => { const t = K.put('meubles/table_small', x, z, { s: 0.95, yaw: 0 }); K.put('meubles/chair_stool', x + (i % 2 ? 0.1 : -0.1), z + 0.75, { s: 0.9, yaw: i * 20 });
+        if (i % 2 === 0) K.sur('meubles/book_set', t, 0, 0, { s: 0.55, yaw: 10 * i }); else K.sur('meubles/book_single', t, 0.1, 0, { s: 0.7, yaw: 30 }); });
+      K.gauche('meubles/shelf_A_big', -1.2, { y: 1.5 }); K.gauche('meubles/cabinet_medium', -1.2); K.gauche('meubles/shelf_B_large_decorated', 1.4, { y: 1.5 }); K.gauche('meubles/cabinet_medium_decorated', 1.4);
+      K.gauche('meubles/pictureframe_large_A', -0.1, { y: 1.7 }); K.gauche('meubles/cactus_medium_A', 3.0, { s: 0.9 });
+      K.droite('meubles/shelf_A_big', -1.2, { y: 1.5 }); K.droite('meubles/cabinet_medium', -1.2); K.droite('meubles/pictureframe_medium', 0.5, { y: 1.8 }); K.droite('meubles/pictureframe_small_B', 1.4, { y: 1.9 });
+      K.droite('meubles/lamp_standing', 2.4); K.droite('meubles/cactus_small_B', -2.6, { y: 1.5 });
+      K.put('meubles/rug_rectangle_stripes_B', 0, 0.3, { s: 0.9 });
+      return { tableau: [-3.0, 0, K.Z0 + 1.2], horloge: [-0.5, 0, K.Z0 + 1.1], porte: [3.9, 0, K.Z0 + 1.2] };
+    },
+  },
   salle: {   // salle des fêtes d'une école aménagée en théâtre : estrade, rideau rouge, rangées de chaises, affiche, sapin, lampes (décembre)
     w: 12, d: 9, h: 3.8, murs: { haut: '#f4dcae', bas: '#2f6f9a', liseré: '#fff0cc' }, sol: 'carreaux', solCol: ['#a8cce0', '#e8dcc0'], motif: 'pois', rideaux: '#d8342e', abatJour: '#e8872a', lambris: 1.1, lampe: false,
     build(K) {

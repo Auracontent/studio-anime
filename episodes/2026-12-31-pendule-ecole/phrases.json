@@ -1,0 +1,308 @@
+{
+ "duration": 53.58,
+ "frames30": 1607,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.0475
+  ],
+  [
+   3.6625,
+   4.494208
+  ],
+  [
+   5.095292,
+   7.344833
+  ],
+  [
+   7.961417,
+   9.223208
+  ],
+  [
+   9.923458,
+   11.579125
+  ],
+  [
+   12.393833,
+   12.985917
+  ],
+  [
+   13.507292,
+   14.382792
+  ],
+  [
+   15.241125,
+   16.849208
+  ],
+  [
+   17.243417,
+   18.029042
+  ],
+  [
+   18.760292,
+   20.000167
+  ],
+  [
+   20.723625,
+   21.282208
+  ],
+  [
+   21.62325,
+   22.497417
+  ],
+  [
+   22.678333,
+   23.5745
+  ],
+  [
+   24.084292,
+   24.642625
+  ],
+  [
+   25.284292,
+   26.092583
+  ],
+  [
+   26.791833,
+   28.322875
+  ],
+  [
+   28.75,
+   29.976042
+  ],
+  [
+   30.743625,
+   34.210625
+  ],
+  [
+   34.974375,
+   37.640958
+  ],
+  [
+   38.409125,
+   39.643708
+  ],
+  [
+   39.9505,
+   41.051625
+  ],
+  [
+   41.919125,
+   42.585417
+  ],
+  [
+   42.974958,
+   43.653083
+  ],
+  [
+   43.782375,
+   43.926333
+  ],
+  [
+   44.098542,
+   45.220375
+  ],
+  [
+   46.044917,
+   47.462125
+  ],
+  [
+   47.582458,
+   48.196417
+  ],
+  [
+   48.597417,
+   49.294042
+  ],
+  [
+   49.708792,
+   50.363917
+  ],
+  [
+   51.163667,
+   52.342708
+  ],
+  [
+   52.625583,
+   53.58
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille monte sur une chaise pour reculer la pendule de l'\u00e9cole.",
+   "s": 0.0,
+   "e": 3.68
+  },
+  {
+   "text": "Ana\u00efs a onze ans.",
+   "s": 3.68,
+   "e": 4.48
+  },
+  {
+   "text": "Chaque matin,",
+   "s": 5.14,
+   "e": 5.62
+  },
+  {
+   "text": "elle pousse l'aiguille de cinq minutes,",
+   "s": 5.84,
+   "e": 7.24
+  },
+  {
+   "text": "puis guette l'arr\u00eat de bus par la fen\u00eatre.",
+   "s": 7.54,
+   "e": 9.22
+  },
+  {
+   "text": "Basile,",
+   "s": 9.22,
+   "e": 10.44
+  },
+  {
+   "text": "le d\u00e9l\u00e9gu\u00e9 de classe,",
+   "s": 10.44,
+   "e": 11.06
+  },
+  {
+   "text": "la surprend :",
+   "s": 11.18,
+   "e": 12.44
+  },
+  {
+   "text": "\u00ab Madame Pendule !",
+   "s": 12.44,
+   "e": 13.44
+  },
+  {
+   "text": "Tu fabriques du temps ?",
+   "s": 13.44,
+   "e": 15.08
+  },
+  {
+   "text": "\u00bb Le lendemain,",
+   "s": 15.08,
+   "e": 15.66
+  },
+  {
+   "text": "il \u00e9crit au tableau \u00ab Heure d'Ana\u00efs \u00bb.",
+   "s": 16.02,
+   "e": 18.66
+  },
+  {
+   "text": "Le jeudi,",
+   "s": 18.66,
+   "e": 19.18
+  },
+  {
+   "text": "il parie son go\u00fbter.",
+   "s": 19.28,
+   "e": 19.96
+  },
+  {
+   "text": "Le vendredi,",
+   "s": 20.66,
+   "e": 21.24
+  },
+  {
+   "text": "il am\u00e8ne la ma\u00eetresse,",
+   "s": 21.7,
+   "e": 22.42
+  },
+  {
+   "text": "qui regarde la pendule,",
+   "s": 22.66,
+   "e": 23.52
+  },
+  {
+   "text": "puis la fen\u00eatre,",
+   "s": 23.8,
+   "e": 24.62
+  },
+  {
+   "text": "et referme son carnet.",
+   "s": 24.62,
+   "e": 26.08
+  },
+  {
+   "text": "Un moteur gronde au loin,",
+   "s": 26.48,
+   "e": 28.08
+  },
+  {
+   "text": "et Ana\u00efs serre les poings.",
+   "s": 28.8,
+   "e": 30.7
+  },
+  {
+   "text": "Ce que personne ne savait,",
+   "s": 30.7,
+   "e": 31.7
+  },
+  {
+   "text": "c'est que le bus du nouveau arrive \u00e0 huit heures trente-trois.",
+   "s": 31.7,
+   "e": 34.9
+  },
+  {
+   "text": "Or la ma\u00eetresse ferme la porte quand cette pendule dit huit heures trente.",
+   "s": 34.9,
+   "e": 38.165
+  },
+  {
+   "text": "Cinq minutes de pendule,",
+   "s": 38.165,
+   "e": 39.38
+  },
+  {
+   "text": "c'est une porte encore ouverte.",
+   "s": 39.38,
+   "e": 41.04
+  },
+  {
+   "text": "Le bus freine,",
+   "s": 41.74,
+   "e": 42.52
+  },
+  {
+   "text": "le nouveau court,",
+   "s": 42.98,
+   "e": 43.58
+  },
+  {
+   "text": "et il passe la porte juste \u00e0 temps.",
+   "s": 44.14,
+   "e": 45.22
+  },
+  {
+   "text": "Basile entre \u00e0 huit heures trente-deux,",
+   "s": 45.22,
+   "e": 48.12
+  },
+  {
+   "text": "essouffl\u00e9,",
+   "s": 48.12,
+   "e": 48.62
+  },
+  {
+   "text": "et lit la pendule :",
+   "s": 48.62,
+   "e": 49.67
+  },
+  {
+   "text": "huit heures vingt-sept.",
+   "s": 49.67,
+   "e": 51.02
+  },
+  {
+   "text": "Il pousse la chaise sous l'horloge,",
+   "s": 51.02,
+   "e": 52.36
+  },
+  {
+   "text": "pour qu'Ana\u00efs puisse monter.",
+   "s": 52.36,
+   "e": 53.46
+  }
+ ]
+}
