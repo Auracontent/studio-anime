@@ -1,0 +1,307 @@
+{
+ "duration": 52.11,
+ "frames30": 1563,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.29475
+  ],
+  [
+   2.734333,
+   4.449208
+  ],
+  [
+   4.650167,
+   5.005833
+  ],
+  [
+   5.906833,
+   6.35475
+  ],
+  [
+   6.595125,
+   9.374958
+  ],
+  [
+   9.977583,
+   10.789625
+  ],
+  [
+   11.039167,
+   11.617125
+  ],
+  [
+   12.555667,
+   13.413542
+  ],
+  [
+   14.032292,
+   15.247292
+  ],
+  [
+   16.159375,
+   17.018708
+  ],
+  [
+   17.404375,
+   18.900458
+  ],
+  [
+   19.288,
+   20.571833
+  ],
+  [
+   20.748458,
+   21.081958
+  ],
+  [
+   21.997917,
+   22.781833
+  ],
+  [
+   23.243667,
+   25.054583
+  ],
+  [
+   25.812,
+   27.246208
+  ],
+  [
+   27.463333,
+   27.735958
+  ],
+  [
+   28.63,
+   30.737292
+  ],
+  [
+   31.139042,
+   32.292875
+  ],
+  [
+   32.945333,
+   33.569125
+  ],
+  [
+   33.828375,
+   35.085875
+  ],
+  [
+   35.441417,
+   36.274125
+  ],
+  [
+   36.479208,
+   36.849042
+  ],
+  [
+   37.183792,
+   38.827708
+  ],
+  [
+   39.415292,
+   41.160667
+  ],
+  [
+   42.17025,
+   43.235208
+  ],
+  [
+   43.406625,
+   43.790667
+  ],
+  [
+   44.112167,
+   45.355125
+  ],
+  [
+   46.310208,
+   47.586792
+  ],
+  [
+   48.021583,
+   48.856167
+  ],
+  [
+   49.415417,
+   50.867875
+  ],
+  [
+   51.034958,
+   52.11
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ces charpentiers d\u00e9montent un temple intact\u2026 pour en reconstruire un identique \u00e0 c\u00f4t\u00e9.",
+   "s": 0.0,
+   "e": 4.92
+  },
+  {
+   "text": "Au Japon,",
+   "s": 5.88,
+   "e": 6.24
+  },
+  {
+   "text": "le grand sanctuaire d'Ise a \u00e9t\u00e9 fond\u00e9 il y a plus de mille ans.",
+   "s": 6.64,
+   "e": 9.38
+  },
+  {
+   "text": "Et tous les vingt ans,",
+   "s": 9.74,
+   "e": 10.8
+  },
+  {
+   "text": "il est ras\u00e9.",
+   "s": 10.96,
+   "e": 11.62
+  },
+  {
+   "text": "Un visiteur l\u00e8ve les bras :",
+   "s": 12.54,
+   "e": 14.0
+  },
+  {
+   "text": "\u00ab Vous d\u00e9truisez un chef-d'\u0153uvre !",
+   "s": 14.0,
+   "e": 15.72
+  },
+  {
+   "text": "\u00bb Les charpentiers,",
+   "s": 15.72,
+   "e": 16.7
+  },
+  {
+   "text": "eux,",
+   "s": 16.72,
+   "e": 16.98
+  },
+  {
+   "text": "sortent d'\u00e9normes troncs de cypr\u00e8s,",
+   "s": 17.5,
+   "e": 18.96
+  },
+  {
+   "text": "et ils taillent chaque pi\u00e8ce \u00e0 la main.",
+   "s": 19.28,
+   "e": 21.06
+  },
+  {
+   "text": "Le visiteur insiste :",
+   "s": 21.78,
+   "e": 23.22
+  },
+  {
+   "text": "tout ce travail,",
+   "s": 23.22,
+   "e": 23.84
+  },
+  {
+   "text": "pour finir en tas de bois ?",
+   "s": 23.84,
+   "e": 25.74
+  },
+  {
+   "text": "Il prend une photo de la vieille charpente,",
+   "s": 25.74,
+   "e": 27.22
+  },
+  {
+   "text": "au cas o\u00f9.",
+   "s": 27.38,
+   "e": 27.74
+  },
+  {
+   "text": "Et \u00e0 c\u00f4t\u00e9,",
+   "s": 28.26,
+   "e": 29.04
+  },
+  {
+   "text": "sur le grand carr\u00e9 de gravier vide,",
+   "s": 29.34,
+   "e": 30.72
+  },
+  {
+   "text": "ils posent la premi\u00e8re poutre.",
+   "s": 30.72,
+   "e": 32.28
+  },
+  {
+   "text": "En fait,",
+   "s": 33.12,
+   "e": 33.4
+  },
+  {
+   "text": "le bois finit toujours par pourrir.",
+   "s": 33.8,
+   "e": 35.04
+  },
+  {
+   "text": "Mais les gestes,",
+   "s": 35.38,
+   "e": 36.12
+  },
+  {
+   "text": "eux,",
+   "s": 36.12,
+   "e": 36.22
+  },
+  {
+   "text": "restent,",
+   "s": 36.48,
+   "e": 37.02
+  },
+  {
+   "text": "tant que chaque g\u00e9n\u00e9ration les refait.",
+   "s": 37.2,
+   "e": 38.82
+  },
+  {
+   "text": "Comme une recette qu'on cuisine pour ne pas l'oublier.",
+   "s": 39.32,
+   "e": 42.1
+  },
+  {
+   "text": "Le temple neuf se dresse,",
+   "s": 42.1,
+   "e": 43.1
+  },
+  {
+   "text": "tout p\u00e2le,",
+   "s": 43.44,
+   "e": 43.8
+  },
+  {
+   "text": "aussi frais que le premier jour.",
+   "s": 44.08,
+   "e": 45.34
+  },
+  {
+   "text": "Le visiteur repart avec sa photo,",
+   "s": 46.24,
+   "e": 47.52
+  },
+  {
+   "text": "et elle date d\u00e9j\u00e0.",
+   "s": 48.04,
+   "e": 48.76
+  },
+  {
+   "text": "Le carr\u00e9 de gravier vide,",
+   "s": 49.7,
+   "e": 50.58
+  },
+  {
+   "text": "lui,",
+   "s": 50.58,
+   "e": 50.76
+  },
+  {
+   "text": "attend les prochains charpentiers.",
+   "s": 51.08,
+   "e": 52.08
+  }
+ ]
+}
