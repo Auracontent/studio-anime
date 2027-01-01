@@ -1,0 +1,296 @@
+{
+ "duration": 49.51,
+ "frames30": 1485,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.14375
+  ],
+  [
+   3.872458,
+   5.073833
+  ],
+  [
+   5.511333,
+   6.650917
+  ],
+  [
+   6.811542,
+   8.242417
+  ],
+  [
+   9.194375,
+   10.640875
+  ],
+  [
+   11.231375,
+   12.145
+  ],
+  [
+   12.871208,
+   14.301417
+  ],
+  [
+   14.472875,
+   15.423958
+  ],
+  [
+   16.089875,
+   17.894583
+  ],
+  [
+   18.85275,
+   19.391208
+  ],
+  [
+   19.551458,
+   20.03625
+  ],
+  [
+   20.186292,
+   21.08225
+  ],
+  [
+   21.69375,
+   23.318208
+  ],
+  [
+   24.264917,
+   24.850167
+  ],
+  [
+   25.593833,
+   25.860458
+  ],
+  [
+   26.368167,
+   27.163458
+  ],
+  [
+   27.89075,
+   28.948083
+  ],
+  [
+   29.189167,
+   30.106167
+  ],
+  [
+   31.073792,
+   31.582792
+  ],
+  [
+   32.43625,
+   34.719
+  ],
+  [
+   35.688792,
+   37.491875
+  ],
+  [
+   37.893125,
+   39.005292
+  ],
+  [
+   39.871042,
+   42.349417
+  ],
+  [
+   43.307375,
+   44.574667
+  ],
+  [
+   44.731875,
+   45.201292
+  ],
+  [
+   46.038042,
+   47.08825
+  ],
+  [
+   47.618,
+   48.152042
+  ],
+  [
+   48.705708,
+   49.51
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Chaque matin \u00e0 cinq heures,",
+   "s": 0.0,
+   "e": 1.25
+  },
+  {
+   "text": "cette apprentie accroche une baguette chaude \u00e0 la grille.",
+   "s": 1.25,
+   "e": 3.02
+  },
+  {
+   "text": "In\u00e8s la glisse dans un sac,",
+   "s": 3.84,
+   "e": 4.98
+  },
+  {
+   "text": "et le lendemain le sac est vide,",
+   "s": 5.54,
+   "e": 6.58
+  },
+  {
+   "text": "avec un tournevis rouge qui d\u00e9passe.",
+   "s": 6.76,
+   "e": 9.26
+  },
+  {
+   "text": "Rom\u00e9o,",
+   "s": 9.26,
+   "e": 9.54
+  },
+  {
+   "text": "l'autre apprenti,",
+   "s": 9.54,
+   "e": 10.22
+  },
+  {
+   "text": "rigole :",
+   "s": 10.22,
+   "e": 11.22
+  },
+  {
+   "text": "\u00ab Tu nourris les fant\u00f4mes ?",
+   "s": 11.22,
+   "e": 12.84
+  },
+  {
+   "text": "\u00bb Le lundi,",
+   "s": 12.84,
+   "e": 13.38
+  },
+  {
+   "text": "il \u00e9crit sur la grille \u00ab Restaurant des fant\u00f4mes \u00bb.",
+   "s": 13.46,
+   "e": 16.24
+  },
+  {
+   "text": "Le mardi,",
+   "s": 16.24,
+   "e": 16.5
+  },
+  {
+   "text": "il parie son croissant que c'est un chat.",
+   "s": 16.62,
+   "e": 17.84
+  },
+  {
+   "text": "Le mercredi,",
+   "s": 18.76,
+   "e": 19.34
+  },
+  {
+   "text": "\u00e0 six heures,",
+   "s": 19.52,
+   "e": 20.2
+  },
+  {
+   "text": "le four s'\u00e9teint net,",
+   "s": 20.2,
+   "e": 21.04
+  },
+  {
+   "text": "et deux cents pains de mariage restent crus.",
+   "s": 21.64,
+   "e": 24.1
+  },
+  {
+   "text": "Rom\u00e9o bl\u00eamit :",
+   "s": 24.1,
+   "e": 25.233
+  },
+  {
+   "text": "\u00ab Parfait,",
+   "s": 25.233,
+   "e": 25.98
+  },
+  {
+   "text": "on les servira en p\u00e2te.",
+   "s": 26.34,
+   "e": 27.14
+  },
+  {
+   "text": "\u00bb Pour la premi\u00e8re fois,",
+   "s": 27.14,
+   "e": 28.9
+  },
+  {
+   "text": "In\u00e8s a l'air inqui\u00e8te.",
+   "s": 29.18,
+   "e": 30.88
+  },
+  {
+   "text": "Quelqu'un frappe.",
+   "s": 30.88,
+   "e": 31.6
+  },
+  {
+   "text": "Le vieux monsieur du bout de la rue a r\u00e9par\u00e9 des fours pendant trente ans.",
+   "s": 32.34,
+   "e": 34.7
+  },
+  {
+   "text": "Chaque matin,",
+   "s": 35.64,
+   "e": 36.18
+  },
+  {
+   "text": "en venant chercher sa baguette,",
+   "s": 36.58,
+   "e": 37.48
+  },
+  {
+   "text": "il entendait celui-ci tousser.",
+   "s": 37.9,
+   "e": 38.98
+  },
+  {
+   "text": "Il sort son tournevis rouge,",
+   "s": 39.74,
+   "e": 40.88
+  },
+  {
+   "text": "et dix minutes plus tard,",
+   "s": 40.94,
+   "e": 41.64
+  },
+  {
+   "text": "la flamme revient.",
+   "s": 41.72,
+   "e": 42.34
+  },
+  {
+   "text": "Les deux cents pains sortent dor\u00e9s,",
+   "s": 43.24,
+   "e": 44.58
+  },
+  {
+   "text": "juste \u00e0 temps.",
+   "s": 44.68,
+   "e": 45.2
+  },
+  {
+   "text": "Rom\u00e9o efface la grille,",
+   "s": 46.0,
+   "e": 47.0
+  },
+  {
+   "text": "prend la baguette,",
+   "s": 47.52,
+   "e": 48.16
+  },
+  {
+   "text": "et c'est lui qui l'accroche.",
+   "s": 48.72,
+   "e": 49.48
+  }
+ ]
+}
