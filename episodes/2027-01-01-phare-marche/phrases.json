@@ -1,0 +1,241 @@
+{
+ "duration": 43.28,
+ "frames30": 1298,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   0.804792
+  ],
+  [
+   1.347125,
+   2.963
+  ],
+  [
+   3.676792,
+   6.628833
+  ],
+  [
+   7.027458,
+   8.613417
+  ],
+  [
+   9.297167,
+   11.501875
+  ],
+  [
+   11.979958,
+   12.991667
+  ],
+  [
+   13.7065,
+   16.678917
+  ],
+  [
+   18.028458,
+   18.835625
+  ],
+  [
+   19.358583,
+   19.852125
+  ],
+  [
+   20.10925,
+   20.478083
+  ],
+  [
+   21.254,
+   22.288333
+  ],
+  [
+   23.297417,
+   24.870917
+  ],
+  [
+   25.097417,
+   25.682208
+  ],
+  [
+   26.58325,
+   26.947875
+  ],
+  [
+   27.312167,
+   28.848375
+  ],
+  [
+   29.622583,
+   30.750208
+  ],
+  [
+   31.45925,
+   32.072958
+  ],
+  [
+   32.436625,
+   33.088042
+  ],
+  [
+   33.878417,
+   34.666417
+  ],
+  [
+   35.063708,
+   36.635792
+  ],
+  [
+   36.907458,
+   37.327833
+  ],
+  [
+   38.0755,
+   39.388375
+  ],
+  [
+   40.184542,
+   43.152625
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ce phare de briques,",
+   "s": 0.0,
+   "e": 0.82
+  },
+  {
+   "text": "haut comme un immeuble,",
+   "s": 1.12,
+   "e": 2.16
+  },
+  {
+   "text": "se met \u00e0 marcher.",
+   "s": 2.28,
+   "e": 2.94
+  },
+  {
+   "text": "Sur la c\u00f4te am\u00e9ricaine,",
+   "s": 3.64,
+   "e": 4.6
+  },
+  {
+   "text": "il p\u00e8se quatre mille huit cents tonnes,",
+   "s": 4.98,
+   "e": 6.56
+  },
+  {
+   "text": "et la mer grignote la plage \u00e0 ses pieds.",
+   "s": 6.92,
+   "e": 9.2
+  },
+  {
+   "text": "Alors des ouvriers glissent des poutres d'acier sous lui,",
+   "s": 9.2,
+   "e": 11.48
+  },
+  {
+   "text": "pos\u00e9es sur de petits rouleaux.",
+   "s": 11.48,
+   "e": 13.02
+  },
+  {
+   "text": "Les habitants s'\u00e9nervent :",
+   "s": 13.66,
+   "e": 14.653
+  },
+  {
+   "text": "\u00ab Vous allez le casser en deux,",
+   "s": 14.653,
+   "e": 16.04
+  },
+  {
+   "text": "votre phare !",
+   "s": 16.04,
+   "e": 17.18
+  },
+  {
+   "text": "\u00bb Les v\u00e9rins le soul\u00e8vent,",
+   "s": 17.18,
+   "e": 18.8
+  },
+  {
+   "text": "puis le poussent,",
+   "s": 19.28,
+   "e": 19.86
+  },
+  {
+   "text": "pas \u00e0 pas.",
+   "s": 20.1,
+   "e": 20.46
+  },
+  {
+   "text": "Un jour,",
+   "s": 21.22,
+   "e": 21.5
+  },
+  {
+   "text": "il n'avance m\u00eame pas.",
+   "s": 21.5,
+   "e": 22.28
+  },
+  {
+   "text": "Les curieux guettent la premi\u00e8re fissure,",
+   "s": 23.26,
+   "e": 24.84
+  },
+  {
+   "text": "jumelles \u00e0 la main.",
+   "s": 25.08,
+   "e": 25.68
+  },
+  {
+   "text": "Regarde :",
+   "s": 26.5,
+   "e": 27.36
+  },
+  {
+   "text": "tout son poids repose sur les rouleaux.",
+   "s": 27.36,
+   "e": 28.88
+  },
+  {
+   "text": "Comme un piano sur des roulettes :",
+   "s": 29.42,
+   "e": 31.4
+  },
+  {
+   "text": "une fois qu'il roule,",
+   "s": 31.4,
+   "e": 32.06
+  },
+  {
+   "text": "un petit coup suffit.",
+   "s": 32.44,
+   "e": 33.08
+  },
+  {
+   "text": "Trois semaines plus tard,",
+   "s": 33.78,
+   "e": 34.6
+  },
+  {
+   "text": "il s'est \u00e9loign\u00e9 de presque neuf cents m\u00e8tres,",
+   "s": 35.04,
+   "e": 36.72
+  },
+  {
+   "text": "toujours droit.",
+   "s": 36.96,
+   "e": 37.32
+  },
+  {
+   "text": "Les habitants n'ont plus rien \u00e0 dire.",
+   "s": 38.04,
+   "e": 39.34
+  },
+  {
+   "text": "Et il est \u00e0 peu pr\u00e8s aussi loin de la mer que le jour de son inauguration.",
+   "s": 40.08,
+   "e": 42.98
+  }
+ ]
+}
