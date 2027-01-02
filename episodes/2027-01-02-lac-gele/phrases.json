@@ -1,0 +1,307 @@
+{
+ "duration": 50.13,
+ "frames30": 1504,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   2.384292
+  ],
+  [
+   2.542375,
+   3.450542
+  ],
+  [
+   4.345708,
+   5.055708
+  ],
+  [
+   5.472167,
+   5.90075
+  ],
+  [
+   6.162167,
+   8.416167
+  ],
+  [
+   9.027708,
+   10.357917
+  ],
+  [
+   10.99625,
+   11.775583
+  ],
+  [
+   12.181875,
+   12.991208
+  ],
+  [
+   13.744292,
+   15.763417
+  ],
+  [
+   16.368708,
+   18.617167
+  ],
+  [
+   19.375208,
+   19.508125
+  ],
+  [
+   19.762125,
+   20.878792
+  ],
+  [
+   21.103,
+   21.964792
+  ],
+  [
+   22.792167,
+   24.542833
+  ],
+  [
+   25.140542,
+   25.967792
+  ],
+  [
+   26.813417,
+   27.189958
+  ],
+  [
+   27.390083,
+   27.738708
+  ],
+  [
+   28.0865,
+   29.791958
+  ],
+  [
+   30.324333,
+   30.954292
+  ],
+  [
+   31.090917,
+   32.496458
+  ],
+  [
+   32.999667,
+   33.988917
+  ],
+  [
+   34.544167,
+   35.521458
+  ],
+  [
+   35.784417,
+   36.622208
+  ],
+  [
+   37.317917,
+   38.026583
+  ],
+  [
+   38.344333,
+   39.885167
+  ],
+  [
+   40.521917,
+   42.759542
+  ],
+  [
+   43.270958,
+   43.952792
+  ],
+  [
+   44.306,
+   44.722458
+  ],
+  [
+   45.039458,
+   45.473458
+  ],
+  [
+   46.164417,
+   46.67125
+  ],
+  [
+   47.114917,
+   48.601167
+  ],
+  [
+   49.262542,
+   50.13
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cette fille s'allonge \u00e0 plat ventre sur un lac gel\u00e9,",
+   "s": 0.0,
+   "e": 2.3
+  },
+  {
+   "text": "devant tout le monde.",
+   "s": 2.3,
+   "e": 3.36
+  },
+  {
+   "text": "In\u00e8s a douze ans.",
+   "s": 4.18,
+   "e": 5.04
+  },
+  {
+   "text": "Elle rampe,",
+   "s": 5.42,
+   "e": 5.9
+  },
+  {
+   "text": "un tra\u00eeneau devant elle,",
+   "s": 5.9,
+   "e": 7.02
+  },
+  {
+   "text": "avec une corde enroul\u00e9e dessus.",
+   "s": 7.02,
+   "e": 8.28
+  },
+  {
+   "text": "Son cousin Th\u00e9o patine \u00e0 c\u00f4t\u00e9 :",
+   "s": 9.06,
+   "e": 11.04
+  },
+  {
+   "text": "\u00ab H\u00e9,",
+   "s": 11.04,
+   "e": 11.456
+  },
+  {
+   "text": "la limace !",
+   "s": 11.456,
+   "e": 12.08
+  },
+  {
+   "text": "Tu cherches des tr\u00e9sors ?",
+   "s": 12.08,
+   "e": 13.4
+  },
+  {
+   "text": "\u00bb Il saute \u00e0 pieds joints pour prouver que la glace est solide.",
+   "s": 13.4,
+   "e": 15.72
+  },
+  {
+   "text": "Il d\u00e9plie une chaise au milieu du lac pour la regarder ramper.",
+   "s": 16.3,
+   "e": 18.58
+  },
+  {
+   "text": "Puis il s'\u00e9loigne vers le centre,",
+   "s": 19.22,
+   "e": 20.82
+  },
+  {
+   "text": "o\u00f9 la glace est plus noire.",
+   "s": 20.82,
+   "e": 21.94
+  },
+  {
+   "text": "Un craquement sourd traverse le lac,",
+   "s": 22.76,
+   "e": 24.5
+  },
+  {
+   "text": "et Th\u00e9o arr\u00eate de rire.",
+   "s": 25.04,
+   "e": 25.94
+  },
+  {
+   "text": "En fait,",
+   "s": 26.54,
+   "e": 27.08
+  },
+  {
+   "text": "debout,",
+   "s": 27.52,
+   "e": 27.72
+  },
+  {
+   "text": "tout ton poids repose sur deux semelles.",
+   "s": 28.06,
+   "e": 29.72
+  },
+  {
+   "text": "\u00c0 plat ventre,",
+   "s": 30.24,
+   "e": 30.84
+  },
+  {
+   "text": "il se r\u00e9partit sur tout ton corps.",
+   "s": 31.1,
+   "e": 32.42
+  },
+  {
+   "text": "C'est comme les raquettes dans la neige :",
+   "s": 32.42,
+   "e": 34.5
+  },
+  {
+   "text": "plus la surface est grande,",
+   "s": 34.5,
+   "e": 35.44
+  },
+  {
+   "text": "moins tu t'enfonces.",
+   "s": 35.78,
+   "e": 37.28
+  },
+  {
+   "text": "La glace c\u00e8de,",
+   "s": 37.28,
+   "e": 38.0
+  },
+  {
+   "text": "et l'eau monte jusqu'\u00e0 la poitrine de Th\u00e9o.",
+   "s": 38.0,
+   "e": 39.88
+  },
+  {
+   "text": "In\u00e8s glisse le tra\u00eeneau vers lui et jette la corde.",
+   "s": 40.48,
+   "e": 42.78
+  },
+  {
+   "text": "Il s'y accroche,",
+   "s": 43.22,
+   "e": 43.92
+  },
+  {
+   "text": "elle tire,",
+   "s": 44.28,
+   "e": 44.6
+  },
+  {
+   "text": "et il sort.",
+   "s": 44.6,
+   "e": 45.44
+  },
+  {
+   "text": "Tremp\u00e9,",
+   "s": 45.44,
+   "e": 47.14
+  },
+  {
+   "text": "il s'allonge sur la glace et demande :",
+   "s": 47.14,
+   "e": 49.2
+  },
+  {
+   "text": "\u00ab Tu m'apprends \u00e0 ramper ?",
+   "s": 49.2,
+   "e": 50.1
+  },
+  {
+   "text": "\u00bb",
+   "s": 50.1,
+   "e": 50.1
+  }
+ ]
+}
